@@ -36,6 +36,11 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 #subnav button{flex:0 0 auto;font-size:12.5px;font-family:inherit;padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:var(--acc2);color:var(--acc);cursor:pointer;white-space:nowrap}
 #subnav:empty{display:none}
 .searchnote{font-size:12px;color:var(--mut);margin-top:6px}
+.brandhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:16px 0 0}
+.brandhead img.brandlogo{height:36px;width:auto;max-width:160px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 8px}
+.brandhead span{font-weight:700;font-size:15px}
+.pri-alta{background:#c62828;color:#fff}.pri-media{background:#b26a00;color:#fff}.pri-baja{background:#2e7d32;color:#fff}.chk{display:block;margin:5px 0;cursor:pointer}.chk input{width:18px;height:18px;vertical-align:-3px;margin-right:6px;accent-color:#1b3a6e}.resetbtn{font-size:13px;font-family:inherit;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--acc2);color:var(--acc);cursor:pointer}
+.brandlogo-inline{height:26px;width:auto;max-width:110px;vertical-align:middle;margin-right:6px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px 5px}
 </style></head><body>
 <header><h1>Guía Alarmas CRA</h1>
 <p>Centrales de alarmas y grabadores — modelos, parámetros y puertos. Manuales de usuario, apps remotas y centrales de PCI. Programación paso a paso de comunicación, códigos y calendarios, con fotos de las pantallas. Guía completa, offline, con fotos de ejemplo de cada equipo.</p>
@@ -49,6 +54,8 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <button class="tab" data-tab="apps" style="--tc:#2e7d32" role="tab"><span class="dot"></span>Apps</button>
 <button class="tab" data-tab="pci" style="--tc:#c62828" role="tab"><span class="dot"></span>PCI</button>
 <button class="tab" data-tab="programacion" style="--tc:#455a64" role="tab"><span class="dot"></span>Programación</button>
+<button class="tab" data-tab="cra-tecnico" style="--tc:#1b3a6e" role="tab"><span class="dot"></span>CRA · Técnico</button>
+<button class="tab" data-tab="incidencias" style="--tc:#ad1457" role="tab"><span class="dot"></span>Incidencias</button>
 </div>
 <div id="subnav" aria-label="Subsecciones"></div>
 <div class="searchnote" id="searchnote"></div></header>
@@ -85,7 +92,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <section class="card" id="p2" data-tab="centrales" data-search="Ajax Hub Hub 2 Hub 2 Plus Hub Hybrid Hikvision AX PRO DS-PWA64-L-WE DS-PWA96-M-WE AX Hybrid PRO DS-PHA64 Dahua AirShield ARC3800H ARC">
 <h2>2 · Modelos por fabricante I: radio y ecosistemas con app</h2>
 <p class="imgnote">Fotos de ejemplo para identificar el equipo en el cliente. Toca una imagen para ampliarla.</p>
-<h3>Ajax Systems — inalámbrico Jeweller / Fibra cableado — Grado 2 (Fibra y gama Superior, grado 3 en modelos concretos)</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-ajax.png" alt="Logo de Ajax Systems" title="Logo de Ajax Systems"><span>Ajax Systems</span></div><h3>Ajax Systems — inalámbrico Jeweller / Fibra cableado — Grado 2 (Fibra y gama Superior, grado 3 en modelos concretos)</h3>
 <table><tr><th>Modelo</th><th>Dispositivos</th><th>Características clave</th></tr>
 <tr><td>Hub (1.ª gen.)</td><td>100</td><td>Ethernet + SIM 2G. Sin verificación fotográfica. En descatalogación.</td></tr>
 <tr><td>Hub 2 / Hub 2 (4G)</td><td>100</td><td>Ethernet + 2 SIM (2G o 2G/3G/4G según versión), 9 grupos, 50 usuarios, 25 cámaras, admite MotionCam (foto bajo demanda y por alarma, protocolo Wings).</td></tr>
@@ -94,7 +101,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <tr><td>Hub BP / gamas especiales</td><td>100</td><td>Alimentación a batería / 6 V para ubicaciones sin red eléctrica estable.</td></tr>
 </table>
 <p><b>Configuración:</b> 100% desde Ajax PRO / PRO Desktop y app Ajax. Sin teclado de programación clásico. Repetidores ReX / ReX 2 (hasta 5 por hub).</p><div class="figrow"><figure><img src="img/ajax-hub2-plus.jpg" alt="Ajax Hub 2 Plus (blanco): hub radio con Ethernet, WiFi y 2 SIM; sin teclado físico, todo d" loading="lazy"><figcaption><b>Ajax Hub 2 Plus (blanco)</b> — hub radio con Ethernet, WiFi y 2 SIM; sin teclado físico, todo desde la app Ajax. <span class="src">Foto: www.vonmag.ro</span></figcaption></figure><figure><img src="img/ajax-hub-hybrid.jpg" alt="Ajax Hub Hybrid (negro): como el Hub 2 pero con bus Fibra para zonas cableadas." loading="lazy"><figcaption><b>Ajax Hub Hybrid (negro)</b> — como el Hub 2 pero con bus Fibra para zonas cableadas. <span class="src">Foto: skillos.systems</span></figcaption></figure></div>
-<h3>Hikvision — AX PRO inalámbrico y AX Hybrid PRO — Grado 2</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-hikvision.png" alt="Logo de Hikvision" title="Logo de Hikvision"><span>Hikvision</span></div><h3>Hikvision — AX PRO inalámbrico y AX Hybrid PRO — Grado 2</h3>
 <table><tr><th>Modelo</th><th>Zonas</th><th>Características clave</th></tr>
 <tr><td>AX PRO DS-PWA32 (serie anterior)</td><td>32 radio</td><td>LAN + WiFi + GPRS. Generación previa a AX PRO actual.</td></tr>
 <tr><td>AX PRO DS-PWA64-L-WE</td><td>64 radio</td><td>LAN + WiFi 2,4 GHz + GPRS 2G (1 SIM), 16 áreas, 32 usuarios, radio Tri-X 868 MHz AES-128, hasta 2.000 m en campo abierto, PIRCAM y cámaras IP para verificación.</td></tr>
@@ -102,7 +109,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <tr><td>AX Hybrid PRO DS-PHA64 / PHA96</td><td>64 / 96 mixtas</td><td>Zonas cableadas en placa + expansores + radio. Para instalaciones grado 2 con cableado.</td></tr>
 </table>
 <p><b>Configuración:</b> Hik-Connect, Hik-ProConnect, iVMS-4200 y portal web del panel. Protocolos a CRA: SIA DC-09, Contact ID sobre IP, ISUP / Hik-IP.</p><div class="figrow"><figure><img src="img/hikvision-ax-pro.jpg" alt="Hikvision AX PRO DS-PWA96-M-WE: central radio con antenas; se gestiona desde Hik-Connect /" loading="lazy"><figcaption><b>Hikvision AX PRO DS-PWA96-M-WE</b> — central radio con antenas; se gestiona desde Hik-Connect / Hik-ProConnect. <span class="src">Foto: can.ua</span></figcaption></figure><figure><img src="img/hikvision-ax-hybrid.jpg" alt="Hikvision AX Hybrid PRO con su teclado: central y teclado con pantalla; zonas cableadas en" loading="lazy"><figcaption><b>Hikvision AX Hybrid PRO con su teclado</b> — central y teclado con pantalla; zonas cableadas en placa + radio. <span class="src">Foto: justit.vn</span></figcaption></figure></div>
-<h3>Dahua — AirShield inalámbrico y ARC cableado/híbrido</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-dahua.png" alt="Logo de Dahua" title="Logo de Dahua"><span>Dahua</span></div><h3>Dahua — AirShield inalámbrico y ARC cableado/híbrido</h3>
 <table><tr><th>Modelo / serie</th><th>Capacidad</th><th>Características clave</th></tr>
 <tr><td>AirShield Hub ARC3800H-W2</td><td>Hasta 150 periféricos</td><td>Ethernet + WiFi + 4G, hasta 8 cámaras IP para verificación, app DMSS. Kit típico DHI-ART-ARC3800H-03-W2(868).</td></tr>
 <tr><td>ARC2xxx / ARC9xxx (cableadas)</td><td>8 a 256 zonas según modelo</td><td>Paneles cableados e híbridos con expansores de bus, comunicadores IP/4G, integración con CCTV Dahua.</td></tr>
@@ -111,21 +118,21 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 
 <section class="card" id="p3" data-tab="centrales" data-search="DSC PowerSeries Neo HS2016 HS2032 HS2064 HS2128 PowerSeries Pro HS3032 HS3128 HS3248 PC1832 PC1864 Qolsys Paradox Spectra SP4000 SP5500 SP6000 SP7000 Magellan MG5000 MG5050 EVO192 EVOHD Honeywell Vista Galaxy Flex Dimension ProSeries PROA7">
 <h2>3 · Modelos por fabricante II: cableado e híbrido clásico</h2>
-<h3>DSC (Johnson Controls / Tyco) — PowerG</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-dsc.png" alt="Logo de DSC" title="Logo de DSC"><span>DSC</span></div><h3>DSC (Johnson Controls / Tyco) — PowerG</h3>
 <table><tr><th>Modelo</th><th>Zonas</th><th>Características clave</th></tr>
 <tr><td>PowerSeries Neo HS2016 / HS2032 / HS2064 / HS2128</td><td>16 / 32 / 64 / 128</td><td>Híbrida clásica de CRA. Particiones: 4 a 8 según modelo. Radio PowerG con expansor HSM2HOST. Comunicadores TL280 (IP) y TL880 / 3G/4G celular.</td></tr>
 <tr><td>PowerSeries Pro HS3032 / HS3128 / HS3248</td><td>32 / 128 / 248</td><td>Gama alta, AES-128, PowerG nativo, pensada para comercial grande.</td></tr>
 <tr><td>PowerSeries PC1832 / PC1864 (legado)</td><td>32 / 64</td><td>Parque antiguo muy extendido. Sin IP nativo: añade comunicador IP/celular externo si se conecta a CRA moderna.</td></tr>
 <tr><td>Qolsys IQ Panel (grupo JCI)</td><td>Radio</td><td>Panel táctil todo en uno con PowerG, muy usado en residencial en América; presencia menor en España.</td></tr>
 </table>
-<h3>Paradox — Spectra, Magellan y EVO</h3><div class="figrow"><figure><img src="img/dsc-neo-hs2lcd.jpg" alt="DSC PowerSeries Neo, teclado HS2LCD: pantalla de mensajes completos y teclas de armado y e" loading="lazy"><figcaption><b>DSC PowerSeries Neo, teclado HS2LCD</b> — pantalla de mensajes completos y teclas de armado y emergencia. <span class="src">Foto: store.tremtech.com</span></figcaption></figure><figure><img src="img/dsc-powerseries-pc1832.jpg" alt="DSC PowerSeries PC1832: placa y teclado del parque legado más extendido; sin IP nativo, ne" loading="lazy"><figcaption><b>DSC PowerSeries PC1832</b> — placa y teclado del parque legado más extendido; sin IP nativo, necesita comunicador externo para la CRA. <span class="src">Foto: zds.com.uy</span></figcaption></figure></div>
+<div class="brandhead"><img class="brandlogo" src="img/logo-paradox.png" alt="Logo de Paradox" title="Logo de Paradox"><span>Paradox</span></div><h3>Paradox — Spectra, Magellan y EVO</h3><div class="figrow"><figure><img src="img/dsc-neo-hs2lcd.jpg" alt="DSC PowerSeries Neo, teclado HS2LCD: pantalla de mensajes completos y teclas de armado y e" loading="lazy"><figcaption><b>DSC PowerSeries Neo, teclado HS2LCD</b> — pantalla de mensajes completos y teclas de armado y emergencia. <span class="src">Foto: store.tremtech.com</span></figcaption></figure><figure><img src="img/dsc-powerseries-pc1832.jpg" alt="DSC PowerSeries PC1832: placa y teclado del parque legado más extendido; sin IP nativo, ne" loading="lazy"><figcaption><b>DSC PowerSeries PC1832</b> — placa y teclado del parque legado más extendido; sin IP nativo, necesita comunicador externo para la CRA. <span class="src">Foto: zds.com.uy</span></figcaption></figure></div>
 <table><tr><th>Modelo</th><th>Zonas</th><th>Características clave</th></tr>
 <tr><td>Spectra SP4000 / SP5500 / SP6000 / SP7000</td><td>4 a 32</td><td>Cableada gama media, ampliable con radio RTX3. Muy extendida en vivienda y comercio.</td></tr>
 <tr><td>Magellan MG5000 / MG5050 / MG5050+</td><td>32 radio</td><td>Híbrida con receptor radio integrado (5 zonas cableadas en placa en MG5050).</td></tr>
 <tr><td>EVO192 / EVOHD</td><td>192</td><td>Gama alta, 8 particiones, bus Digiplex, control de accesos integrado. Grado 3 en instalaciones comerciales.</td></tr>
 </table>
 <p><b>Comunicación Paradox:</b> módulo IP150/IP150+ (IP), PCS250/PCS265 (GPRS/4G según versión). Programación con BabyWare / InField y teclado.</p><div class="figrow"><figure><img src="img/paradox-magellan.jpg" alt="Paradox Magellan MG5050: teclado con pantalla LCD y teclas de armado; central híbrida radi" loading="lazy"><figcaption><b>Paradox Magellan MG5050</b> — teclado con pantalla LCD y teclas de armado; central híbrida radio muy común de Paradox. <span class="src">Foto: www.istoric-preturi.info</span></figcaption></figure><figure><img src="img/paradox-evo.jpg" alt="Paradox Digiplex EVO, teclado K641R: bus Digiplex, hasta 8 particiones; se programa con Ba" loading="lazy"><figcaption><b>Paradox Digiplex EVO, teclado K641R</b> — bus Digiplex, hasta 8 particiones; se programa con BabyWare. <span class="src">Foto: www.istoric-preturi.info</span></figcaption></figure></div>
-<h3>Honeywell / Resideo — Vista, Galaxy y ProSeries</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-honeywell.png" alt="Logo de Honeywell / Resideo" title="Logo de Honeywell / Resideo"><span>Honeywell / Resideo</span></div><h3>Honeywell / Resideo — Vista, Galaxy y ProSeries</h3>
 <table><tr><th>Modelo</th><th>Zonas</th><th>Características clave</th></tr>
 <tr><td>Vista-12D / Vista-20P / Vista-48 (Ademco)</td><td>12 a 48+</td><td>Clásica cableada residencial/comercial. Contact ID nativo por RTC; IP/GSM con módulos añadidos.</td></tr>
 <tr><td>Galaxy Flex FX020 / FX050 / FX100</td><td>20 / 50 / 100</td><td>Híbrida grado 2/3, muy usada en España en comercio. Grupos múltiples, comunicación IP/GSM.</td></tr>
@@ -137,13 +144,13 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <section class="card" id="p4" data-tab="centrales" data-search="RISCO LightSYS ProSYS Plus Agility WiComm Texecom Premier Elite Veritas Pyronix Enforcer Euro Jablotron JA-100 Visonic PowerMaster PowerMax Bosch B4512 B5512 B8512G B9512G AMAX Vanderbilt SPC Vesta Bentel Ksenia Satel Integra">
 <h2>4 · Modelos por fabricante III: grado 3 y resto de gamas</h2>
 <table><tr><th>Fabricante / serie</th><th>Modelos tipo</th><th>Perfil y configuración</th></tr>
-<tr><td>RISCO Group</td><td>LightSYS+ (RP432), ProSYS Plus, Agility 4, WiComm Pro</td><td>LightSYS+ y ProSYS Plus: híbridas hasta 512 zonas y 32 particiones en gamas altas, bus rápido, IP/4G, muy orientadas a CRA y comercial. Agility/WiComm: radio residencial.</td></tr>
-<tr><td>Texecom</td><td>Premier Elite 24 / 48 / 64-W / 88 / 168 / 640, Veritas (básica)</td><td>Referencia en Reino Unido y muy presente en España en grado 2/3. Radio Ricochet en versiones -W. Comunicadores SmartCom IP/WiFi.</td></tr>
-<tr><td>Pyronix (Hikvision)</td><td>Enforcer V11, Euro 46 / Euro 280</td><td>Enforcer: híbrida radio Enforcer de 32 zonas, app HomeControl2. Euro: cableada comercial hasta 280 zonas en el modelo mayor.</td></tr>
-<tr><td>Jablotron</td><td>JA-100+ / JA-103K / JA-107K</td><td>Sistema de bus propietario + radio 868 MHz, fuerte en Europa central. Configuración con F-Link. Grado 2.</td></tr>
-<tr><td>Visonic (JCI)</td><td>PowerMaster-10 / -30 / -33, PowerMax (legado)</td><td>Radio PowerG bidireccional, residencial y pequeño comercial. Comunicadores IP/4G PowerLink / módulos celulares.</td></tr>
-<tr><td>Bosch</td><td>Serie B / G (B4512, B5512, B8512G, B9512G), AMAX 2100/3000/4000</td><td>Serie G: misión crítica, banca y gobierno en América, integra intrusión y accesos. AMAX: gama media internacional.</td></tr>
-<tr><td>Siemens / Vanderbilt</td><td>SPC 4000 / 5000 / 6000</td><td>Híbrida grado 3, muy usada en banca y retail en Europa. Bus X-BUS, IP nativo, FlexC (SIA DC-09 / Contact ID IP).</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-risco.png" alt="Logo de RISCO" title="Logo de RISCO">RISCO Group</td><td>LightSYS+ (RP432), ProSYS Plus, Agility 4, WiComm Pro</td><td>LightSYS+ y ProSYS Plus: híbridas hasta 512 zonas y 32 particiones en gamas altas, bus rápido, IP/4G, muy orientadas a CRA y comercial. Agility/WiComm: radio residencial.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-texecom.png" alt="Logo de Texecom" title="Logo de Texecom">Texecom</td><td>Premier Elite 24 / 48 / 64-W / 88 / 168 / 640, Veritas (básica)</td><td>Referencia en Reino Unido y muy presente en España en grado 2/3. Radio Ricochet en versiones -W. Comunicadores SmartCom IP/WiFi.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-pyronix.png" alt="Logo de Pyronix" title="Logo de Pyronix">Pyronix (Hikvision)</td><td>Enforcer V11, Euro 46 / Euro 280</td><td>Enforcer: híbrida radio Enforcer de 32 zonas, app HomeControl2. Euro: cableada comercial hasta 280 zonas en el modelo mayor.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-jablotron.png" alt="Logo de Jablotron" title="Logo de Jablotron">Jablotron</td><td>JA-100+ / JA-103K / JA-107K</td><td>Sistema de bus propietario + radio 868 MHz, fuerte en Europa central. Configuración con F-Link. Grado 2.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-visonic.png" alt="Logo de Visonic" title="Logo de Visonic">Visonic (JCI)</td><td>PowerMaster-10 / -30 / -33, PowerMax (legado)</td><td>Radio PowerG bidireccional, residencial y pequeño comercial. Comunicadores IP/4G PowerLink / módulos celulares.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-bosch.png" alt="Logo de Bosch" title="Logo de Bosch">Bosch</td><td>Serie B / G (B4512, B5512, B8512G, B9512G), AMAX 2100/3000/4000</td><td>Serie G: misión crítica, banca y gobierno en América, integra intrusión y accesos. AMAX: gama media internacional.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-siemens.png" alt="Logo de Siemens" title="Logo de Siemens">Siemens / Vanderbilt</td><td>SPC 4000 / 5000 / 6000</td><td>Híbrida grado 3, muy usada en banca y retail en Europa. Bus X-BUS, IP nativo, FlexC (SIA DC-09 / Contact ID IP).</td></tr>
 <tr><td>Vesta (Climax)</td><td>VESTA-XXX híbridas y radio</td><td>Paneles híbridos con radio F1 868 MHz de largo alcance, IP + 4G, muy distribuidos por mayoristas en España para CRA.</td></tr>
 <tr><td>Bentel / Ksenia / Satel / AMC y otros</td><td>Absoluta, lares 4.0, Integra, X64 y similares</td><td>Gamas regionales europeas cableadas/híbridas grado 2/3. Mismo esquema de programación: zonas, áreas, comunicador IP/4G a CRA.</td></tr>
 </table>
@@ -213,14 +220,14 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <section class="card" id="p8" data-tab="grabadores" data-search="Hikvision DS-71xx DS-72xx Turbo HD DS-76xx DS-77xx DS-96xx NVR Dahua XVR 5xxx NVR 4xxx NVR 5xxx Uniview NVR301 Ezviz Imou VIGI Reolink Provision Safire">
 <h2>8 · Modelos de grabadores por fabricante</h2>
 <p class="imgnote">Fotos de ejemplo para identificar el grabador. Toca una imagen para ampliarla.</p>
-<h3>Hikvision</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-hikvision.png" alt="Logo de Hikvision" title="Logo de Hikvision"><span>Hikvision</span></div><h3>Hikvision</h3>
 <table><tr><th>Serie</th><th>Tipo y perfil</th></tr>
 <tr><td>DS-71xx / DS-72xx Turbo HD (HQHI, HUHI)</td><td>DVR/XVR de 4, 8 y 16 canales. Residencial y comercio. Versiones AcuSense (iDS-72xx) con detección de personas/vehículos.</td></tr>
 <tr><td>DS-73xx / DS-81xx / DS-90xx Turbo HD</td><td>DVR gama alta, más discos, más resolución y salidas. Comercio grande.</td></tr>
 <tr><td>DS-76xx NXI / K / Q — NVR</td><td>NVR de 4 a 32 canales, con y sin PoE (sufijo -P). Series Q básica, K media, NXI con AcuSense / IA.</td></tr>
 <tr><td>DS-77xx / DS-96xx — NVR</td><td>NVR profesional de 32 a 256 canales, RAID en gamas altas, múltiples bahías de disco.</td></tr>
 </table>
-<h3>Dahua</h3><div class="figrow"><figure><img src="img/hikvision-nvr.jpg" alt="Hikvision NVR DS-7616NI: frontal con LED de estado, USB y bahías de disco; gestiona cámara" loading="lazy"><figcaption><b>Hikvision NVR DS-7616NI</b> — frontal con LED de estado, USB y bahías de disco; gestiona cámaras IP. <span class="src">Foto: cctvcamera.com.sg</span></figcaption></figure><figure><img src="img/hikvision-dvr-turbo.jpg" alt="Hikvision DVR Turbo HD DS-7208: frontal con LED POWER/STATUS y puerto USB; graba cámaras p" loading="lazy"><figcaption><b>Hikvision DVR Turbo HD DS-7208</b> — frontal con LED POWER/STATUS y puerto USB; graba cámaras por coaxial. <span class="src">Foto: www.handleidi.ng</span></figcaption></figure></div>
+<div class="brandhead"><img class="brandlogo" src="img/logo-dahua.png" alt="Logo de Dahua" title="Logo de Dahua"><span>Dahua</span></div><h3>Dahua</h3><div class="figrow"><figure><img src="img/hikvision-nvr.jpg" alt="Hikvision NVR DS-7616NI: frontal con LED de estado, USB y bahías de disco; gestiona cámara" loading="lazy"><figcaption><b>Hikvision NVR DS-7616NI</b> — frontal con LED de estado, USB y bahías de disco; gestiona cámaras IP. <span class="src">Foto: cctvcamera.com.sg</span></figcaption></figure><figure><img src="img/hikvision-dvr-turbo.jpg" alt="Hikvision DVR Turbo HD DS-7208: frontal con LED POWER/STATUS y puerto USB; graba cámaras p" loading="lazy"><figcaption><b>Hikvision DVR Turbo HD DS-7208</b> — frontal con LED POWER/STATUS y puerto USB; graba cámaras por coaxial. <span class="src">Foto: www.handleidi.ng</span></figcaption></figure></div>
 <table><tr><th>Serie</th><th>Tipo y perfil</th></tr>
 <tr><td>XVR 5xxx (5104 / 5108 / 5116, I3, 4KL etc.)</td><td>XVR pentahíbrido de 4, 8, 16 y 32 canales coaxiales + canales IP añadidos. WizSense con IA en series recientes.</td></tr>
 <tr><td>NVR 4xxx (4104 / 4108 / 4116, -P PoE, -EI)</td><td>NVR de 4 a 16 canales. Serie EI con analítica IA (WizSense).</td></tr>
@@ -228,7 +235,9 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 </table>
 <h3>Otras marcas habituales</h3><div class="figrow"><figure><img src="img/dahua-xvr-nvr.jpg" alt="Dahua XVR: frontal negro con LED y USB; pentahíbrido (HDCVI/AHD/TVI/CVBS + IP)." loading="lazy"><figcaption><b>Dahua XVR</b> — frontal negro con LED y USB; pentahíbrido (HDCVI/AHD/TVI/CVBS + IP). <span class="src">Foto: www.cctvdahuajakarta.com</span></figcaption></figure></div>
 <table><tr><th>Marca</th><th>Gamas tipo</th></tr>
-<tr><td>Uniview (UNV)</td><td>NVR serie NVR301 / 302 / 304 y XVR serie XVR301. Muy extendida como alternativa IP con ONVIF limpio.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-uniview.png" alt="Logo de Uniview" title="Logo de Uniview">Uniview (UNV)</td><td>NVR serie NVR301 / 302 / 304 y XVR serie XVR301. Muy extendida como alternativa IP con ONVIF limpio.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-hanwha.png" alt="Logo de Hanwha" title="Logo de Hanwha">Hanwha Wisenet</td><td>NVR serie XRN / PNR y kits PoE; app Wisenet Mobile y cliente Wisenet SSM. Muy presente en instalaciones profesionales con analítica en cámara.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-axis.png" alt="Logo de Axis" title="Logo de Axis">Axis Communications</td><td>Grabador S3008 y software Axis Camera Station; cámaras y NVR con ONVIF y analítica. Gama profesional, muy usado en empresa y retail.</td></tr>
 <tr><td>Ezviz / Imou / TP-Link VIGI / Reolink</td><td>NVR y kits residenciales con app propia. VIGI es la línea profesional de TP-Link; Reolink destaca en kits PoE y a batería.</td></tr>
 <tr><td>Provision-ISR, Nivian, Safire, X-Security</td><td>Marcas de distribución en España (OEM de plataformas Dahua/Hikvision en muchos modelos). Comprueba plataforma real: define app, puertos y cliente de PC.</td></tr>
 </table>
@@ -318,19 +327,19 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <li><b>Ante una avería:</b> anotar qué LED o mensaje muestra el teclado, no desarmar la instalación entera «para que deje de pitar» y avisar al instalador o a la CRA. Si hay humo o fuego real, evacuar y llamar al 112.</li>
 </ul>
 <table><tr><th>Marca / modelo</th><th>Manual de referencia</th><th>Uso diario (resumen)</th></tr>
-<tr><td><b>DSC PowerSeries Neo</b> HS2016 / HS2032 / HS2064 / HS2128</td><td>Guía de usuario V1.1, Johnson Controls / DSC (docs.johnsoncontrols.com)</td><td>Modos Ausencia, Presencia y Nocturno desde el teclado; exclusión de zona con [*][1]; códigos maestro, supervisor, usuario y de uso único; teclas de emergencia de fuego, auxilio y pánico; alarma de fuego: 3 pitidos-pausa; intrusión: sirena continua. Códigos de fábrica: instalador 5555, maestro 1234 (cambiar siempre).</td></tr>
-<tr><td><b>DSC PowerSeries</b> PC1616 / PC1832 / PC1864 (legado)</td><td>Guía de usuario PowerSeries, DSC / ManualsLib</td><td>Misma lógica que Neo: armado con código, [*][1] para anular zona, [*][2] para ver averías, [*][6] funciones de usuario. Sin IP nativo: la app remota exige comunicador añadido.</td></tr>
-<tr><td><b>Paradox</b> Spectra SP4000/5500/6000/7000 y Magellan MG5000/MG5050</td><td>Manual del usuario MG5000/MG5050/SP (ManualsLib)</td><td>Armado Normal: [ARM] + código (+ tecla de partición si hay dos). Armado Noche: [NOCHE] + código. Armado En Casa: [EN CASA] + código. StayD: el sistema rearma solo al salir. Anulación: al intentar armar con una zona abierta, el teclado pide la zona a anular. Código de coacción disponible.</td></tr>
-<tr><td><b>Paradox EVO</b> EVO48 / EVO192 / EVOHD</td><td>Manual del usuario Digiplex EVO, Paradox / ManualsLib</td><td>Como Spectra/Magellan, con hasta 8 particiones y armado por área desde teclados DGP2. Programación con BabyWare; el usuario solo toca armado, anulación y códigos.</td></tr>
-<tr><td><b>Honeywell / Resideo Vista</b> Vista-12D / 20P / 48</td><td>Guía de usuario Vista, Resideo / ManualsLib</td><td>[código] + 2 = armado total (Away); + 3 = parcial (Stay); + 4 = máximo; + 7 = instantáneo; + 1 = desarmar. Anular zona: [código] + 6 + nº de zona. [*] = ver estado y averías. Teclas de pánico A/B/C según teclado.</td></tr>
-<tr><td><b>Honeywell Galaxy</b> Flex FX020/050/100 y Dimension GD-48/96/264/520</td><td>Guía de usuario Galaxy Flex / Dimension, Honeywell / ManualsLib</td><td>Teclas A (armado total) y B (parcial) + código o tag; grupos independientes por teclado; anulación de zona desde el menú de usuario; registro de eventos consultable en el teclado.</td></tr>
-<tr><td><b>RISCO</b> LightSYS+ / ProSYS Plus / Agility 4</td><td>Guía de usuario LightSYS / ProSYS Plus, RISCO / ManualsLib</td><td>Armado total, parcial y por grupos desde teclado, mando o app; anulación de zona desde el menú; códigos por usuario con particiones asignadas; estado por LED y voz en teclados con audio.</td></tr>
-<tr><td><b>Satel</b> Versa 5/10/15 e Integra 24/32/64/128/256 Plus</td><td>Manual de usuario Versa / Integra, Satel (programa DLOADX para instalador)</td><td>Armado total, de día y de noche por teclado LCD; anulación temporal o permanente de zona (según permiso del usuario); códigos de 4 a 8 dígitos; tiempo de entrada/salida visible en el teclado.</td></tr>
-<tr><td><b>Hikvision AX PRO / AX Hybrid PRO</b></td><td>Manual de usuario AX PRO, Hikvision</td><td>Todo desde la app Hik-Connect o el teclado: armado total, parcial y por áreas; anulación de zona desde la app; PIRCAM con foto al armar/desarmar y al saltar la alarma.</td></tr>
-<tr><td><b>Ajax</b> Hub / Hub 2 / Hub 2 Plus / Hub Hybrid</td><td>Ayuda oficial Ajax (ajax.systems) y app Ajax Security System</td><td>Armar/desarmar desde la app, el teclado KeyPad, el mando SpaceControl o el botón Button; armado total, parcial y nocturno por grupos; anulación de un detector desde su ficha en la app; código de coacción configurable.</td></tr>
-<tr><td><b>Visonic PowerMaster</b> 10 / 30 / 33 (y PowerMax legado)</td><td>Guía de usuario PowerMaster, Visonic / JCI</td><td>Armado total, parcial (Home) y desarmado con código, mando o tag; anulación de zona desde el menú; avisos de voz en el panel; app PowerManage para el instalador.</td></tr>
-<tr><td><b>Bosch</b> AMAX 2100/3000/4000 y serie B/G</td><td>Manual de instalación y de usuario AMAX / serie B/G, Bosch</td><td>Armado total y parcial por teclado con código; anulación de zona desde el menú; comunicación a CRA por IP (Conettix) o RTC; app RSC para control remoto.</td></tr>
-<tr><td><b>Texecom Premier Elite y Pyronix Enforcer</b></td><td>Guías de usuario Premier Elite / Enforcer, Texecom / Pyronix</td><td>Armado total, parcial y por áreas; anulación desde el menú; códigos por usuario; app Texecom Connect (Premier Elite) y HomeControl+ (Enforcer).</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-dsc.png" alt="Logo de DSC" title="Logo de DSC"><b>DSC PowerSeries Neo</b> HS2016 / HS2032 / HS2064 / HS2128</td><td>Guía de usuario V1.1, Johnson Controls / DSC (docs.johnsoncontrols.com)</td><td>Modos Ausencia, Presencia y Nocturno desde el teclado; exclusión de zona con [*][1]; códigos maestro, supervisor, usuario y de uso único; teclas de emergencia de fuego, auxilio y pánico; alarma de fuego: 3 pitidos-pausa; intrusión: sirena continua. Códigos de fábrica: instalador 5555, maestro 1234 (cambiar siempre).</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-dsc.png" alt="Logo de DSC" title="Logo de DSC"><b>DSC PowerSeries</b> PC1616 / PC1832 / PC1864 (legado)</td><td>Guía de usuario PowerSeries, DSC / ManualsLib</td><td>Misma lógica que Neo: armado con código, [*][1] para anular zona, [*][2] para ver averías, [*][6] funciones de usuario. Sin IP nativo: la app remota exige comunicador añadido.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-paradox.png" alt="Logo de Paradox" title="Logo de Paradox"><b>Paradox</b> Spectra SP4000/5500/6000/7000 y Magellan MG5000/MG5050</td><td>Manual del usuario MG5000/MG5050/SP (ManualsLib)</td><td>Armado Normal: [ARM] + código (+ tecla de partición si hay dos). Armado Noche: [NOCHE] + código. Armado En Casa: [EN CASA] + código. StayD: el sistema rearma solo al salir. Anulación: al intentar armar con una zona abierta, el teclado pide la zona a anular. Código de coacción disponible.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-paradox.png" alt="Logo de Paradox" title="Logo de Paradox"><b>Paradox EVO</b> EVO48 / EVO192 / EVOHD</td><td>Manual del usuario Digiplex EVO, Paradox / ManualsLib</td><td>Como Spectra/Magellan, con hasta 8 particiones y armado por área desde teclados DGP2. Programación con BabyWare; el usuario solo toca armado, anulación y códigos.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-honeywell.png" alt="Logo de Honeywell" title="Logo de Honeywell"><b>Honeywell / Resideo Vista</b> Vista-12D / 20P / 48</td><td>Guía de usuario Vista, Resideo / ManualsLib</td><td>[código] + 2 = armado total (Away); + 3 = parcial (Stay); + 4 = máximo; + 7 = instantáneo; + 1 = desarmar. Anular zona: [código] + 6 + nº de zona. [*] = ver estado y averías. Teclas de pánico A/B/C según teclado.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-honeywell.png" alt="Logo de Honeywell" title="Logo de Honeywell"><b>Honeywell Galaxy</b> Flex FX020/050/100 y Dimension GD-48/96/264/520</td><td>Guía de usuario Galaxy Flex / Dimension, Honeywell / ManualsLib</td><td>Teclas A (armado total) y B (parcial) + código o tag; grupos independientes por teclado; anulación de zona desde el menú de usuario; registro de eventos consultable en el teclado.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-risco.png" alt="Logo de RISCO" title="Logo de RISCO"><b>RISCO</b> LightSYS+ / ProSYS Plus / Agility 4</td><td>Guía de usuario LightSYS / ProSYS Plus, RISCO / ManualsLib</td><td>Armado total, parcial y por grupos desde teclado, mando o app; anulación de zona desde el menú; códigos por usuario con particiones asignadas; estado por LED y voz en teclados con audio.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-satel.png" alt="Logo de Satel" title="Logo de Satel"><b>Satel</b> Versa 5/10/15 e Integra 24/32/64/128/256 Plus</td><td>Manual de usuario Versa / Integra, Satel (programa DLOADX para instalador)</td><td>Armado total, de día y de noche por teclado LCD; anulación temporal o permanente de zona (según permiso del usuario); códigos de 4 a 8 dígitos; tiempo de entrada/salida visible en el teclado.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-hikvision.png" alt="Logo de Hikvision" title="Logo de Hikvision"><b>Hikvision AX PRO / AX Hybrid PRO</b></td><td>Manual de usuario AX PRO, Hikvision</td><td>Todo desde la app Hik-Connect o el teclado: armado total, parcial y por áreas; anulación de zona desde la app; PIRCAM con foto al armar/desarmar y al saltar la alarma.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-ajax.png" alt="Logo de Ajax" title="Logo de Ajax"><b>Ajax</b> Hub / Hub 2 / Hub 2 Plus / Hub Hybrid</td><td>Ayuda oficial Ajax (ajax.systems) y app Ajax Security System</td><td>Armar/desarmar desde la app, el teclado KeyPad, el mando SpaceControl o el botón Button; armado total, parcial y nocturno por grupos; anulación de un detector desde su ficha en la app; código de coacción configurable.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-visonic.png" alt="Logo de Visonic" title="Logo de Visonic"><b>Visonic PowerMaster</b> 10 / 30 / 33 (y PowerMax legado)</td><td>Guía de usuario PowerMaster, Visonic / JCI</td><td>Armado total, parcial (Home) y desarmado con código, mando o tag; anulación de zona desde el menú; avisos de voz en el panel; app PowerManage para el instalador.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-bosch.png" alt="Logo de Bosch" title="Logo de Bosch"><b>Bosch</b> AMAX 2100/3000/4000 y serie B/G</td><td>Manual de instalación y de usuario AMAX / serie B/G, Bosch</td><td>Armado total y parcial por teclado con código; anulación de zona desde el menú; comunicación a CRA por IP (Conettix) o RTC; app RSC para control remoto.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-texecom.png" alt="Logo de Texecom" title="Logo de Texecom"><img class="brandlogo-inline" src="img/logo-pyronix.png" alt="Logo de Pyronix" title="Logo de Pyronix"><b>Texecom Premier Elite y Pyronix Enforcer</b></td><td>Guías de usuario Premier Elite / Enforcer, Texecom / Pyronix</td><td>Armado total, parcial y por áreas; anulación desde el menú; códigos por usuario; app Texecom Connect (Premier Elite) y HomeControl+ (Enforcer).</td></tr>
 </table>
 <p><b>Dónde buscar el manual oficial:</b> web del fabricante (sección de soporte o descargas, buscando el modelo exacto) o ManualsLib (manualslib.es — buscar «marca modelo manual de usuario»). Enlaces verificados en esta guía: Guía de usuario DSC PowerSeries Neo V1.1 en docs.johnsoncontrols.com y Manual del usuario Paradox MG5000/MG5050/SP en manualslib.es. El resto de manuales se localizan por modelo en esas dos fuentes; no se enlazan URL concretas no verificadas.</p>
 </section>
@@ -339,18 +348,18 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <h2>14 · Apps de uso remoto (usuario e instalador)</h2>
 <div class="warn"><strong>El acceso remoto no sustituye a la CRA.</strong> La app sirve para que el cliente arme, desarme y vea el estado. La CRA sigue recibiendo por su vía propia (Contact ID / SIA DC-09) y es la única que verifica y avisa a Policía. Si la app no conecta, la alarma a CRA puede seguir funcionando: son dos canales distintos.</div>
 <table><tr><th>App</th><th>Para qué central</th><th>Qué permite</th><th>Cómo se añade / qué necesita</th></tr>
-<tr><td><b>Ajax Security System</b></td><td>Ajax Hub, Hub 2, Hub 2 Plus, Hub Hybrid</td><td>Armar/desarmar por grupos, ver detectores y su estado, fotos MotionCam, notificaciones, códigos y escenarios.</td><td>Escanea el QR del hub o introduce su ID; el hub necesita Ethernet/WiFi o SIM con datos y cuenta Ajax. El instalador usa Ajax PRO.</td></tr>
-<tr><td><b>Hik-Connect</b> (usuario) / <b>Hik-ProConnect</b> (instalador)</td><td>Hikvision AX PRO / AX Hybrid PRO, cámaras y grabadores</td><td>Armar/desarmar por áreas, vídeo y verificación, eventos, compartir el equipo con otros usuarios. ProConnect: alta, configuración y mantenimiento remoto de todos los equipos del cliente.</td><td>En el panel: activar Hik-Connect y vincular con el código QR / nº de serie a la cuenta. Conexión P2P saliente (443); sin abrir puertos.</td></tr>
-<tr><td><b>Dahua DMSS</b></td><td>Dahua AirShield / ARC, cámaras y grabadores Dahua</td><td>Armar/desarmar, estado de zonas, vídeo en directo y reproducción, notificaciones de alarma.</td><td>Añadir por P2P (nº de serie + código de verificación) o por IP/dominio con puerto 37777. P2P recomendado.</td></tr>
-<tr><td><b>DSC ConnectAlarm</b></td><td>DSC PowerSeries Neo v1.3+ y PowerSeries Pro</td><td>Armar/desarmar, estado en tiempo real, gestión de usuarios, PGM, pánico remoto, anulación de zonas, fotoverificación con detectores con cámara, geocercas.</td><td>Comunicador TL280/TL280E (IP) o TL280LE (IP+4G) registrado en connect.tycomonitor.com; en el panel, sección [382] opción 5 (comunicador alterno) y DLS 5. Servidor ConnectAlarm: connect.tycomonitor.com.</td></tr>
-<tr><td><b>Paradox Insite Gold</b> / <b>BlueEye</b></td><td>Paradox Spectra, Magellan y EVO con IP150/IP150+</td><td>Armar/desarmar por partición, estado de zonas, PGM, notificaciones push, vídeo si hay cámaras asociadas.</td><td>Módulo IP150 en el panel, registrado en el receptor IP de Paradox (SWAN); en la app, añadir el sitio con la contraseña del IP150. Puerto de software del IP150: 10000 en LAN.</td></tr>
-<tr><td><b>RISCO iRISCO / RisControl</b></td><td>RISCO LightSYS+, ProSYS Plus, Agility, WiComm Pro</td><td>Armar/desarmar, estado, vídeo y fotoverificación, gestión de usuarios y códigos.</td><td>Panel con IP/4G dado de alta en RISCO Cloud; el instalador lo vincula con la cuenta del cliente en la app.</td></tr>
-<tr><td><b>Honeywell Total Connect / Resideo</b></td><td>Honeywell Vista, Galaxy y ProSeries</td><td>Armar/desarmar, estado, notificaciones, vídeo y domótica según el panel.</td><td>Módulo IP/GSM del panel registrado en la plataforma Total Connect por el instalador; el cliente entra con su cuenta.</td></tr>
-<tr><td><b>Bosch Remote Security Control (RSC)</b></td><td>Bosch serie B/G y AMAX con IP</td><td>Armar/desarmar por áreas, estado, eventos y control de salidas.</td><td>Panel con comunicador IP configurado hacia la nube de Bosch; alta por el instalador con los datos del panel.</td></tr>
-<tr><td><b>Satel Integra Control / Perfecta Control</b></td><td>Satel Integra y Perfecta</td><td>Armar/desarmar por partición, estado de zonas, salidas y notificaciones.</td><td>Módulo ETHM / INT-GSM del panel; conexión por IP local o por el servicio de Satel según la configuración del instalador.</td></tr>
-<tr><td><b>Visonic PowerManage</b> (instalador) / app de usuario</td><td>Visonic PowerMaster / PowerMax con PowerLink</td><td>Estado, armado/desarmado y gestión remota por el instalador; el usuario ve estado y eventos.</td><td>Módulo IP/4G PowerLink registrado en PowerManage; alta por el instalador.</td></tr>
-<tr><td><b>Pyronix HomeControl+</b></td><td>Pyronix Enforcer y Euro</td><td>Armar/desarmar por áreas, estado, notificaciones y control de salidas.</td><td>Panel con comunicador IP/WiFi dado de alta en la nube Pyronix; vincular por código en la app.</td></tr>
-<tr><td><b>Texecom Connect</b></td><td>Texecom Premier Elite con SmartCom</td><td>Armar/desarmar por áreas, estado, notificaciones push y control de salidas.</td><td>Comunicador SmartCom en el panel, vinculado a la cuenta Texecom Connect del cliente.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-ajax.png" alt="Logo de Ajax" title="Logo de Ajax"><b>Ajax Security System</b></td><td>Ajax Hub, Hub 2, Hub 2 Plus, Hub Hybrid</td><td>Armar/desarmar por grupos, ver detectores y su estado, fotos MotionCam, notificaciones, códigos y escenarios.</td><td>Escanea el QR del hub o introduce su ID; el hub necesita Ethernet/WiFi o SIM con datos y cuenta Ajax. El instalador usa Ajax PRO.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-hikvision.png" alt="Logo de Hikvision" title="Logo de Hikvision"><b>Hik-Connect</b> (usuario) / <b>Hik-ProConnect</b> (instalador)</td><td>Hikvision AX PRO / AX Hybrid PRO, cámaras y grabadores</td><td>Armar/desarmar por áreas, vídeo y verificación, eventos, compartir el equipo con otros usuarios. ProConnect: alta, configuración y mantenimiento remoto de todos los equipos del cliente.</td><td>En el panel: activar Hik-Connect y vincular con el código QR / nº de serie a la cuenta. Conexión P2P saliente (443); sin abrir puertos.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-dahua.png" alt="Logo de Dahua" title="Logo de Dahua"><b>Dahua DMSS</b></td><td>Dahua AirShield / ARC, cámaras y grabadores Dahua</td><td>Armar/desarmar, estado de zonas, vídeo en directo y reproducción, notificaciones de alarma.</td><td>Añadir por P2P (nº de serie + código de verificación) o por IP/dominio con puerto 37777. P2P recomendado.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-dsc.png" alt="Logo de DSC" title="Logo de DSC"><b>DSC ConnectAlarm</b></td><td>DSC PowerSeries Neo v1.3+ y PowerSeries Pro</td><td>Armar/desarmar, estado en tiempo real, gestión de usuarios, PGM, pánico remoto, anulación de zonas, fotoverificación con detectores con cámara, geocercas.</td><td>Comunicador TL280/TL280E (IP) o TL280LE (IP+4G) registrado en connect.tycomonitor.com; en el panel, sección [382] opción 5 (comunicador alterno) y DLS 5. Servidor ConnectAlarm: connect.tycomonitor.com.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-paradox.png" alt="Logo de Paradox" title="Logo de Paradox"><b>Paradox Insite Gold</b> / <b>BlueEye</b></td><td>Paradox Spectra, Magellan y EVO con IP150/IP150+</td><td>Armar/desarmar por partición, estado de zonas, PGM, notificaciones push, vídeo si hay cámaras asociadas.</td><td>Módulo IP150 en el panel, registrado en el receptor IP de Paradox (SWAN); en la app, añadir el sitio con la contraseña del IP150. Puerto de software del IP150: 10000 en LAN.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-risco.png" alt="Logo de RISCO" title="Logo de RISCO"><b>RISCO iRISCO / RisControl</b></td><td>RISCO LightSYS+, ProSYS Plus, Agility, WiComm Pro</td><td>Armar/desarmar, estado, vídeo y fotoverificación, gestión de usuarios y códigos.</td><td>Panel con IP/4G dado de alta en RISCO Cloud; el instalador lo vincula con la cuenta del cliente en la app.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-honeywell.png" alt="Logo de Honeywell" title="Logo de Honeywell"><b>Honeywell Total Connect / Resideo</b></td><td>Honeywell Vista, Galaxy y ProSeries</td><td>Armar/desarmar, estado, notificaciones, vídeo y domótica según el panel.</td><td>Módulo IP/GSM del panel registrado en la plataforma Total Connect por el instalador; el cliente entra con su cuenta.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-bosch.png" alt="Logo de Bosch" title="Logo de Bosch"><b>Bosch Remote Security Control (RSC)</b></td><td>Bosch serie B/G y AMAX con IP</td><td>Armar/desarmar por áreas, estado, eventos y control de salidas.</td><td>Panel con comunicador IP configurado hacia la nube de Bosch; alta por el instalador con los datos del panel.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-satel.png" alt="Logo de Satel" title="Logo de Satel"><b>Satel Integra Control / Perfecta Control</b></td><td>Satel Integra y Perfecta</td><td>Armar/desarmar por partición, estado de zonas, salidas y notificaciones.</td><td>Módulo ETHM / INT-GSM del panel; conexión por IP local o por el servicio de Satel según la configuración del instalador.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-visonic.png" alt="Logo de Visonic" title="Logo de Visonic"><b>Visonic PowerManage</b> (instalador) / app de usuario</td><td>Visonic PowerMaster / PowerMax con PowerLink</td><td>Estado, armado/desarmado y gestión remota por el instalador; el usuario ve estado y eventos.</td><td>Módulo IP/4G PowerLink registrado en PowerManage; alta por el instalador.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-pyronix.png" alt="Logo de Pyronix" title="Logo de Pyronix"><b>Pyronix HomeControl+</b></td><td>Pyronix Enforcer y Euro</td><td>Armar/desarmar por áreas, estado, notificaciones y control de salidas.</td><td>Panel con comunicador IP/WiFi dado de alta en la nube Pyronix; vincular por código en la app.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-texecom.png" alt="Logo de Texecom" title="Logo de Texecom"><b>Texecom Connect</b></td><td>Texecom Premier Elite con SmartCom</td><td>Armar/desarmar por áreas, estado, notificaciones push y control de salidas.</td><td>Comunicador SmartCom en el panel, vinculado a la cuenta Texecom Connect del cliente.</td></tr>
 </table>
 <p><b>Reglas de red para todas:</b> el equipo sale a Internet por su nube (normalmente 443 saliente); no abras puertos entrantes. Si el cliente está detrás de CGNAT o doble NAT, la app P2P sigue funcionando y el acceso directo por IP no. Cambia siempre la contraseña de la nube y activa la verificación en dos pasos cuando la app la ofrezca.</p>
 </section>
@@ -382,19 +391,19 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <section class="card" id="p16" data-tab="pci" data-search="centrales PCI Bosch AVENAR FPA-5000 FPA-1200 Notifier NFS2-3030 NFS2-640 NFS-320 Siemens Cerberus PRO FC2020 FC2060 FC721 FC2040 Cofem Zafir Lyon Detnov CAD-250 CAD-150 Aguilera AE/SA-C1 AE/SA-C2 AE/SA-C8 AE-PX2 Esser IQ8Control Kilsen KSA-700 Ziton Inim SmartLoop Advanced MxPro 5 Kentec Hochiki Morley DXc">
 <h2>16 · Centrales de PCI por fabricante y modelo</h2>
 <p class="imgnote">Fotos de ejemplo para identificar la central de incendios. Toca una imagen para ampliarla.</p>
-<h3>Bosch — AVENAR (LSN)</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-bosch.png" alt="Logo de Bosch" title="Logo de Bosch"><span>Bosch</span></div><h3>Bosch — AVENAR (LSN)</h3>
 <table><tr><th>Modelo</th><th>Lazos / puntos</th><th>Claves</th></tr>
 <tr><td><b>AVENAR FPA-5000</b></td><td>Hasta 4.096 puntos de detección por central independiente (512 por central en configuración redundante; 2.048 en red). Red de hasta 32 nodos.</td><td>Bus LSN (hasta 254 elementos LSN improved por lazo con módulo LSN 0300 A). Programación con FSP-5000-RPS en PC. Red Ethernet: IP 192.168.1.x (el último octeto es el nº de nodo físico), máscara 255.255.255.0, puerta 192.168.1.254, puertos 25001–25008, RSTP activado. Teclado remoto FMR-5000. Manual: AVENAR panel series FPA-5000/FPA-1200, Networking manual (ManualsLib).</td></tr>
 <tr><td><b>AVENAR FPA-1200</b></td><td>1–2 lazos LSN, pequeño y mediano tamaño.</td><td>Mismo software FSP-5000-RPS; hasta 3 teclados remotos; Ethernet a BMS/BIS por OPC. Manual: mismo manual AVENAR que la FPA-5000.</td></tr>
 </table>
-<h3>Honeywell Notifier — serie ONYX</h3><div class="figrow"><figure><img src="img/bosch-fpa5000.jpg" alt="Bosch AVENAR FPA-5000: pantalla con teclado, módulos de lazo LSN y fuente; hasta 4.096 pun" loading="lazy"><figcaption><b>Bosch AVENAR FPA-5000</b> — pantalla con teclado, módulos de lazo LSN y fuente; hasta 4.096 puntos. <span class="src">Foto: armo-training.ru</span></figcaption></figure><figure><img src="img/bosch-fpa1200.jpg" alt="Bosch AVENAR FPA-1200: versión compacta de 1–2 lazos LSN de la familia AVENAR." loading="lazy"><figcaption><b>Bosch AVENAR FPA-1200</b> — versión compacta de 1–2 lazos LSN de la familia AVENAR. <span class="src">Foto: piwonit.pl</span></figcaption></figure></div>
+<div class="brandhead"><img class="brandlogo" src="img/logo-notifier.png" alt="Logo de Honeywell Notifier" title="Logo de Honeywell Notifier"><span>Honeywell Notifier</span></div><h3>Honeywell Notifier — serie ONYX</h3><div class="figrow"><figure><img src="img/bosch-fpa5000.jpg" alt="Bosch AVENAR FPA-5000: pantalla con teclado, módulos de lazo LSN y fuente; hasta 4.096 pun" loading="lazy"><figcaption><b>Bosch AVENAR FPA-5000</b> — pantalla con teclado, módulos de lazo LSN y fuente; hasta 4.096 puntos. <span class="src">Foto: armo-training.ru</span></figcaption></figure><figure><img src="img/bosch-fpa1200.jpg" alt="Bosch AVENAR FPA-1200: versión compacta de 1–2 lazos LSN de la familia AVENAR." loading="lazy"><figcaption><b>Bosch AVENAR FPA-1200</b> — versión compacta de 1–2 lazos LSN de la familia AVENAR. <span class="src">Foto: piwonit.pl</span></figcaption></figure></div>
 <table><tr><th>Modelo</th><th>Lazos / puntos</th><th>Claves</th></tr>
 <tr><td><b>NFS-320</b></td><td>1 lazo SLC, 318 puntos (159 detectores + 159 módulos).</td><td>Protocolo FlashScan, 9 niveles de sensibilidad (día/noche), 4 NAC de sirenas, 4 relés, 99 zonas, histórico de 800 eventos. Pequeño y mediano.</td></tr>
 <tr><td><b>NFS2-640</b></td><td>1 lazo ampliable a 2, 636 puntos.</td><td>Como el NFS-320, con megafonía DVC opcional y red NOTI-FIRE-NET de hasta 103 nodos.</td></tr>
 <tr><td><b>NFS2-3030</b></td><td>1 a 10 lazos, hasta 3.180 puntos.</td><td>Gran instalación y campus. 2.000 zonas, megafonía y telefonía de bomberos, red de hasta 103 nodos (200 según ficha comercial).</td></tr>
 <tr><td><b>ID3000 / AM2020 / AM6000 / RP1R</b></td><td>Según modelo (ID3000: gama europea direccionable; AM2020/6000: gamas anteriores; RP1R: panel de extinción).</td><td>Presencia en parque instalado en España. Manuales: web de Notifier / Honeywell y ManualsLib por modelo.</td></tr>
 </table>
-<h3>Siemens — Cerberus PRO y Sinteso</h3><div class="figrow"><figure><img src="img/notifier-nfs23030.jpg" alt="Notifier NFS2-3030: panel ONYX de gran instalación, con pantalla y teclado; hasta 10 lazos" loading="lazy"><figcaption><b>Notifier NFS2-3030</b> — panel ONYX de gran instalación, con pantalla y teclado; hasta 10 lazos y 3.180 puntos. <span class="src">Foto: manualslib.com</span></figcaption></figure><figure><img src="img/notifier-nfs320.jpg" alt="Notifier NFS-320: panel ONYX compacto de 1 lazo SLC, 318 puntos." loading="lazy"><figcaption><b>Notifier NFS-320</b> — panel ONYX compacto de 1 lazo SLC, 318 puntos. <span class="src">Foto: www.syscom.mx</span></figcaption></figure></div>
+<div class="brandhead"><img class="brandlogo" src="img/logo-siemens.png" alt="Logo de Siemens" title="Logo de Siemens"><span>Siemens</span></div><h3>Siemens — Cerberus PRO y Sinteso</h3><div class="figrow"><figure><img src="img/notifier-nfs23030.jpg" alt="Notifier NFS2-3030: panel ONYX de gran instalación, con pantalla y teclado; hasta 10 lazos" loading="lazy"><figcaption><b>Notifier NFS2-3030</b> — panel ONYX de gran instalación, con pantalla y teclado; hasta 10 lazos y 3.180 puntos. <span class="src">Foto: manualslib.com</span></figcaption></figure><figure><img src="img/notifier-nfs320.jpg" alt="Notifier NFS-320: panel ONYX compacto de 1 lazo SLC, 318 puntos." loading="lazy"><figcaption><b>Notifier NFS-320</b> — panel ONYX compacto de 1 lazo SLC, 318 puntos. <span class="src">Foto: www.syscom.mx</span></figcaption></figure></div>
 <table><tr><th>Modelo</th><th>Lazos / puntos</th><th>Claves</th></tr>
 <tr><td><b>FC721 (Cerberus PRO)</b></td><td>1 lazo C-NET, 126 direcciones.</td><td>Compacta premontada, autoconfiguración, fuente 70 W, baterías hasta 7 Ah, hasta 13.000 eventos. Manual técnico de operación FC721 (ManualsLib / Siemens).</td></tr>
 <tr><td><b>FC722</b></td><td>2 lazos C-NET, 252 direcciones.</td><td>Como FC721, con 2 lazos. Gama compacta Cerberus PRO.</td></tr>
@@ -403,18 +412,18 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <tr><td><b>FC2060 (Sinteso)</b></td><td>Modular, hasta 1.512 direcciones.</td><td>Hasta 64 estaciones en red, nodo redundante, carga/descarga de configuración remota, tarjetas de línea y E/S hotplug, Cloud for Buildings.</td></tr>
 <tr><td><b>CS10 / CS11 (Cerberus, legado) y XC10</b></td><td>Según modelo.</td><td>Parque antiguo en España; XC10 es central compacta de extinción/detección. Manuales: Siemens / ManualsLib.</td></tr>
 </table>
-<h3>Cofem</h3><div class="figrow"><figure><img src="img/siemens-fc2060.jpg" alt="Siemens Cerberus PRO FC2060: central modular, hasta 1.512 direcciones." loading="lazy"><figcaption><b>Siemens Cerberus PRO FC2060</b> — central modular, hasta 1.512 direcciones. <span class="src">Foto: www.siemens.com</span></figcaption></figure></div>
+<div class="brandhead"><img class="brandlogo" src="img/logo-cofem.png" alt="Logo de Cofem" title="Logo de Cofem"><span>Cofem</span></div><h3>Cofem</h3><div class="figrow"><figure><img src="img/siemens-fc2060.jpg" alt="Siemens Cerberus PRO FC2060: central modular, hasta 1.512 direcciones." loading="lazy"><figcaption><b>Siemens Cerberus PRO FC2060</b> — central modular, hasta 1.512 direcciones. <span class="src">Foto: www.siemens.com</span></figcaption></figure></div>
 <table><tr><th>Modelo</th><th>Lazos / puntos</th><th>Claves</th></tr>
 <tr><td><b>Zafir</b></td><td>1–2 bucles, 199 puntos por bucle (hasta 398), 99 zonas, 64 relés configurables.</td><td>Analógica direccionable EN 54-2/4, puntos autoidentificables (sin codificación manual), histórico de 6.601 eventos, sirena S1 retardada 0–10 min, salida de alarma y de avería, hasta 15 repetidores y 15 centrales en red, Contact ID y Cofem Remote bajo demanda, puertos USB y RS485, software I-Link. Manual: DOCZFR (Cofem).</td></tr>
 <tr><td><b>Lyon</b></td><td>Convencional por zonas.</td><td>Central convencional de Cofem; los elementos de bucle son compatibles con el sistema Zafir en la parte de detección. Para locales pequeños con zonas cableadas.</td></tr>
 <tr><td><b>ZafirCO</b></td><td>2–4 zonas de ventilación, 25 sensores CO y/o 25 NO₂ por zona.</td><td>Detección de CO/NO₂ para aparcamientos, no es una central de incendios general: ventila por niveles y da alarma. Manual ZafirCO (Cofem).</td></tr>
 </table>
-<h3>Detnov — serie VESTA y CAD-150</h3><div class="figrow"><figure><img src="img/cofem-zafir.jpg" alt="Cofem Zafir: frontal con pantalla, teclas de menú y LED de zona; 1–2 bucles, 199 puntos po" loading="lazy"><figcaption><b>Cofem Zafir</b> — frontal con pantalla, teclas de menú y LED de zona; 1–2 bucles, 199 puntos por bucle. <span class="src">Foto: dijitalhoroz.com</span></figcaption></figure><figure><img src="img/cofem-lyon.jpg" alt="Cofem Lyon: central convencional; en la foto se lee el display con modo día, modo automáti" loading="lazy"><figcaption><b>Cofem Lyon</b> — central convencional; en la foto se lee el display con modo día, modo automático y hora, y las teclas ESC, MENÚ, ENTER y RESET. <span class="src">Foto: www.ssc.ro</span></figcaption></figure></div>
+<div class="brandhead"><img class="brandlogo" src="img/logo-detnov.png" alt="Logo de Detnov" title="Logo de Detnov"><span>Detnov</span></div><h3>Detnov — serie VESTA y CAD-150</h3><div class="figrow"><figure><img src="img/cofem-zafir.jpg" alt="Cofem Zafir: frontal con pantalla, teclas de menú y LED de zona; 1–2 bucles, 199 puntos po" loading="lazy"><figcaption><b>Cofem Zafir</b> — frontal con pantalla, teclas de menú y LED de zona; 1–2 bucles, 199 puntos por bucle. <span class="src">Foto: dijitalhoroz.com</span></figcaption></figure><figure><img src="img/cofem-lyon.jpg" alt="Cofem Lyon: central convencional; en la foto se lee el display con modo día, modo automáti" loading="lazy"><figcaption><b>Cofem Lyon</b> — central convencional; en la foto se lee el display con modo día, modo automático y hora, y las teclas ESC, MENÚ, ENTER y RESET. <span class="src">Foto: www.ssc.ro</span></figcaption></figure></div>
 <table><tr><th>Modelo</th><th>Lazos / puntos</th><th>Claves</th></tr>
 <tr><td><b>CAD-250 (VESTA)</b></td><td>2 a 32 lazos, 250 dispositivos por lazo; 2.048 zonas, 256 áreas, 1.024 grupos; histórico de 1.000.000 de eventos.</td><td>Pantalla táctil de 10", lazo cerrado recomendado, red T-Network de hasta 64 nodos (RS485 o fibra), puerto Ethernet nativo para programación y telemantenimiento, Modbus IP, Detnov Cloud, transmisión a CRA con TCD-109 (Contact ID), 2 salidas de sirena supervisadas y 2 relés. Guía de configuración CAD-250 (Detnov / ManualsLib).</td></tr>
 <tr><td><b>CAD-150 / CAD-151</b></td><td>Analógica compacta, 1 lazo.</td><td>Gama de entrada de Detnov para instalaciones pequeñas. Manuales: Detnov / ManualsLib.</td></tr>
 </table>
-<h3>Aguilera Electrónica — EASYDETECT SL</h3><div class="figrow"><figure><img src="img/detnov-cad250.jpg" alt="Detnov CAD-250 (VESTA): central analógica con pantalla táctil de 10"; hasta 250 dispositiv" loading="lazy"><figcaption><b>Detnov CAD-250 (VESTA)</b> — central analógica con pantalla táctil de 10"; hasta 250 dispositivos por lazo. <span class="src">Foto: smartmall.vn</span></figcaption></figure></div>
+<div class="brandhead"><img class="brandlogo" src="img/logo-aguilera.png" alt="Logo de Aguilera Electrónica" title="Logo de Aguilera Electrónica"><span>Aguilera Electrónica</span></div><h3>Aguilera Electrónica — EASYDETECT SL</h3><div class="figrow"><figure><img src="img/detnov-cad250.jpg" alt="Detnov CAD-250 (VESTA): central analógica con pantalla táctil de 10"; hasta 250 dispositiv" loading="lazy"><figcaption><b>Detnov CAD-250 (VESTA)</b> — central analógica con pantalla táctil de 10"; hasta 250 dispositivos por lazo. <span class="src">Foto: smartmall.vn</span></figcaption></figure></div>
 <table><tr><th>Modelo</th><th>Lazos / puntos</th><th>Claves</th></tr>
 <tr><td><b>AE/SA-C1</b></td><td>1 bucle, 125 equipos.</td><td>Fuente 27,2 Vcc 2 A, 2 baterías 12 V / 7 Ah, memoria de 4.000 eventos, modos día/noche por calendario, retardos según EN 54-2.</td></tr>
 <tr><td><b>AE/SA-C2</b></td><td>2 bucles, 125 equipos cada uno.</td><td>Tarjeta AE/SA-CTL de 2 bucles; resto como C1.</td></tr>
@@ -422,14 +431,14 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <tr><td><b>AE/SA-PX2 (extinción)</b></td><td>Panel de extinción EN 12094-1, 2 zonas de detección supervisadas.</td><td>Doble detección, detección cruzada o mixta; pulsadores de disparo y paro (incorporados y supervisados); tiempo de salida antes de la extinción programable de 0 a 60 s; llave auto/manual/desarmado; integrable en el sistema algorítmico.</td></tr>
 </table>
 <p><b>Conectividad Aguilera:</b><div class="figrow"><figure><img src="img/aguilera-ae-sa-c1.jpg" alt="Aguilera AE/SA-C1: central algorítmica de 1 bucle, 125 equipos; pantalla y teclado frontal" loading="lazy"><figcaption><b>Aguilera AE/SA-C1</b> — central algorítmica de 1 bucle, 125 equipos; pantalla y teclado frontal. <span class="src">Foto: store.emacs.es</span></figcaption></figure></div> puerto de red TCP opcional con tarjeta AE/SA-TCP para control remoto por Ethernet; puesto de control gráfico por PC con las centrales en red.</p>
-<h3>Esser by Honeywell, Kilsen/Ziton, Inim</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-esser.png" alt="Logo de Esser by Honeywell" title="Logo de Esser by Honeywell"><img class="brandlogo" src="img/logo-kilsen.png" alt="Logo de Kilsen" title="Logo de Kilsen"><img class="brandlogo" src="img/logo-inim.png" alt="Logo de Inim" title="Logo de Inim"><span>Esser by Honeywell · Kilsen · Inim</span></div><h3>Esser by Honeywell, Kilsen/Ziton, Inim</h3>
 <table><tr><th>Modelo</th><th>Lazos / puntos</th><th>Claves</th></tr>
 <tr><td><b>Esser IQ8Control C / M</b></td><td>1 a 5 lazos, 127 dispositivos por lazo (635 en central aislada; 508 en red essernet).</td><td>Hasta 1.000 zonas y 1.000 salidas, lazo de 2 hilos hasta 3,5 km, detectores multicriterio IQ8, sirenas con voz, red essernet (62,5 o 500 kBd), software de programación 789860. Manual de instalación IQ8Control C/M, doc. 798951.10.E0 (esser.es / ManualsLib).</td></tr>
 <tr><td><b>Kilsen (UTC/Carrier) KSA-700</b></td><td>Analógica direccionable.</td><td>Niveles de acceso 1–4; modo día retardado configurable por zona (las sirenas se retardan, los pulsadores siempre dan alarma inmediata); conexión/desconexión de teclado, relés y sirenas para pruebas. Manual de usuario KSA-700 (ManualsLib).</td></tr>
 <tr><td><b>Ziton ZP2 / ZP3</b></td><td>Analógica direccionable, según modelo.</td><td>Marca del grupo UTC/Carrier, muy presente en instalaciones con protocolo Ziton. Manuales: web del fabricante / distribuidor.</td></tr>
 <tr><td><b>Inim SmartLoop</b></td><td>Analógica modular, 1–2 lazos según modelo.</td><td>Red entre centrales, gestión por software SmartLeague. Manuales: Inim / ManualsLib.</td></tr>
 </table>
-<h3>Advanced, Kentec, Hochiki y Morley (Honeywell)</h3><div class="figrow"><figure><img src="img/esser-iq8control.jpg" alt="Esser IQ8Control: central de 1–5 lazos, 127 dispositivos por lazo." loading="lazy"><figcaption><b>Esser IQ8Control</b> — central de 1–5 lazos, 127 dispositivos por lazo. <span class="src">Foto: www.brandmelde-shop.de</span></figcaption></figure><figure><img src="img/kilsen-ksa700.jpg" alt="Kilsen KSA-700: central analógica con pantalla LCD y teclas de función." loading="lazy"><figcaption><b>Kilsen KSA-700</b> — central analógica con pantalla LCD y teclas de función. <span class="src">Foto: segudomo.es</span></figcaption></figure></div>
+<div class="brandhead"><img class="brandlogo" src="img/logo-advanced.png" alt="Logo de Advanced" title="Logo de Advanced"><img class="brandlogo" src="img/logo-kentec.png" alt="Logo de Kentec" title="Logo de Kentec"><img class="brandlogo" src="img/logo-morley.png" alt="Logo de Morley" title="Logo de Morley"><span>Advanced · Kentec · Morley</span></div><h3>Advanced, Kentec, Hochiki y Morley (Honeywell)</h3><div class="figrow"><figure><img src="img/esser-iq8control.jpg" alt="Esser IQ8Control: central de 1–5 lazos, 127 dispositivos por lazo." loading="lazy"><figcaption><b>Esser IQ8Control</b> — central de 1–5 lazos, 127 dispositivos por lazo. <span class="src">Foto: www.brandmelde-shop.de</span></figcaption></figure><figure><img src="img/kilsen-ksa700.jpg" alt="Kilsen KSA-700: central analógica con pantalla LCD y teclas de función." loading="lazy"><figcaption><b>Kilsen KSA-700</b> — central analógica con pantalla LCD y teclas de función. <span class="src">Foto: segudomo.es</span></figcaption></figure></div>
 <table><tr><th>Modelo</th><th>Lazos / puntos</th><th>Claves</th></tr>
 <tr><td><b>Advanced MxPro 5</b> (MX-5101 / MX-5201 / MX-5401)</td><td>1, 2 o 4 lazos; MX-5101: hasta 127 dispositivos por lazo (según protocolo).</td><td>Multiprotocolo: Apollo XP95/Discovery/CoreProtocol, Hochiki ESP, Argus Vega, Nittan. Hasta 2.000 zonas de fuego (200 por panel), 5.000 eventos, RS232 y USB, programación por teclado o PC. Tarjeta de lazo MXP-568: hasta 240 puntos según protocolo.</td></tr>
 <tr><td><b>Kentec Syncro AS / Taktis</b></td><td>1–2 lazos (Syncro AS); Taktis modular de gran capacidad.</td><td>Protocolos Apollo y Hochiki; Taktis con pantalla táctil y red. Muy extendidas en Reino Unido; en España, por distribuidor.</td></tr>
@@ -494,7 +503,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <p class="imgnote">Antes de tocar nada: pide a la CRA por escrito la IP y el puerto del receptor (principal y respaldo), el formato (Contact ID o SIA DC-09), el número de abonado/cuenta y, si hay cifrado, la clave AES. Sin esos cuatro datos no se puede programar la comunicación. Las fotos son capturas reales del software o la app donde se rellenan esos campos; si la captura es de otra versión del software, los menús pueden cambiar de nombre: verifica en el manual de instalador de ese modelo.</p>
 <div class="warn"><strong>Regla de oro:</strong> programa primero en local, guarda, y haz la prueba al final: genera un evento de test (o una apertura/cierre) y comprueba en el software de la CRA que llega con el abonado, la partición y la hora correctos. Si no llega, no des la instalación por terminada.</div>
 
-<h3>DSC PowerSeries Neo — DLS 5 + comunicador TL280 / LE2080</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-dsc.png" alt="Logo de DSC" title="Logo de DSC"><span>DSC</span></div><h3>DSC PowerSeries Neo — DLS 5 + comunicador TL280 / LE2080</h3>
 <figure><img src="img/prog-dsc-dls.jpg" alt="DLS 5 v1.50: menú de la izquierda con Users, Partitions, Zones, Schedules, Communications, System, DLS, PGMs, Wireless, Keypad y Audio Options." loading="lazy"><figcaption><b>DLS 5 (DSC)</b> — la pantalla de programación: a la izquierda, el árbol con Communications (comunicaciones), Schedules y Users. Ahí se rellenan las rutas a la CRA y los horarios. <span class="src">Foto: bnt.ro</span></figcaption></figure>
 <ol>
 <li>En DLS 5, abre la cuenta del panel y conecta (por PC-Link, IP o a través del comunicador). Comprueba que el TL280 aparece detectado como comunicador.</li>
@@ -505,7 +514,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <li>Envía la programación al panel, sal de programación y haz la prueba: un test manual y una apertura/cierre. Confirma en la CRA que llegan con el abonado correcto.</li>
 </ol>
 
-<h3>DSC PowerSeries clásico — PC1616 / PC1832 / PC1864, desde el teclado</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-dsc.png" alt="Logo de DSC" title="Logo de DSC"><span>DSC</span></div><h3>DSC PowerSeries clásico — PC1616 / PC1832 / PC1864, desde el teclado</h3>
 <ol>
 <li>Entra en programación: <b>*8 + código de instalador</b> (de fábrica 5555; si se cambió, usa el de la instalación).</li>
 <li>Cuenta del sistema: sección <b>[310]</b>, número de cuenta (6 dígitos, completando con FF); cuenta por partición: <b>[311]</b> en adelante.</li>
@@ -515,7 +524,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <li>En el comunicador (por ejemplo TL260W/TL280, sección <b>[851]</b> desde el teclado o por DLS 5): <b>[001]</b> IP del comunicador, <b>[021]/[101]</b> número de cuenta, <b>[103]</b> IP de la CRA, <b>[106]</b> dominio si se usa, y <b>[999] → 55</b> para reiniciar y guardar. Prueba de test al final, como en Neo.</li>
 </ol>
 
-<h3>Paradox — BabyWare + IP150 / IP150+ / PCS250</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-paradox.png" alt="Logo de Paradox" title="Logo de Paradox"><span>Paradox</span></div><h3>Paradox — BabyWare + IP150 / IP150+ / PCS250</h3>
 <figure><img src="img/prog-paradox-babyware.jpg" alt="BabyWare V5.4.26 en pantalla: árbol con panel SP7000, módulos, zonas y áreas, y ventana de progreso de transferencia al panel." loading="lazy"><figcaption><b>BabyWare (Paradox)</b> — el software de PC: se programa el panel, se transfiere y se comprueba el progreso en pantalla. <span class="src">Foto: konekta.ba</span></figcaption></figure>
 <ol>
 <li>En BabyWare, abre la cuenta del panel (MG/SP o EVO) y conecta por IP150 o por cable.</li>
@@ -526,7 +535,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <li>Guarda y envía las credenciales al receptor: MG/SP <b>[935] / [942]</b>. Espera a que el IP150 se registre en el receptor (IPR512 o IPRS-7) y haz un evento de test.</li>
 </ol>
 
-<h3>Honeywell Vista — Vista-15P / Vista-20P, desde el teclado 6160</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-honeywell.png" alt="Logo de Honeywell" title="Logo de Honeywell"><span>Honeywell</span></div><h3>Honeywell Vista — Vista-15P / Vista-20P, desde el teclado 6160</h3>
 <ol>
 <li>Entra en programación: <b>código de instalador + 800</b> (de fábrica 4112; si se cambió, usa el de la instalación). Sal con <b>*99</b>.</li>
 <li>Teléfono principal: campo <b>*41</b>; teléfono secundario: <b>*42</b>. Si la comunicación es por IP/celular con comunicador, estos campos se dejan según indique el manual del comunicador.</li>
@@ -537,7 +546,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 </ol>
 <p><b>Galaxy Flex / Dimension:</b> se programa por menú en el teclado o con el software de instalador: Menú → Comunicaciones → receptor, IP/puerto, cuenta y formato. <b>Verificar en el manual de instalador de ese modelo</b> (los menús cambian entre Flex y Dimension). <b>ProSeries:</b> la comunicación a CRA se configura desde la app/web de Resideo, no por teclado: verifica la ruta en la ficha de la instalación.</p>
 
-<h3>Risco — LightSYS+ / ProSYS Plus, por Configuration Software o RISCO Cloud</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-risco.png" alt="Logo de Risco" title="Logo de Risco"><span>Risco</span></div><h3>Risco — LightSYS+ / ProSYS Plus, por Configuration Software o RISCO Cloud</h3>
 <figure><img src="img/prog-risco-cloud.jpg" alt="RISCO Cloud, panel de instalador en un portátil: menú de la izquierda con paneles, zonas y eventos, y vista general del sistema." loading="lazy"><figcaption><b>RISCO Cloud (panel de instalador)</b> — desde aquí se gestionan los paneles, sus zonas y sus vías de comunicación. <span class="src">Foto: riscogroup.com</span></figcaption></figure>
 <ol>
 <li>Abre el panel en RISCO Configuration Software (local) o en RISCO Cloud (instalador).</li>
@@ -546,7 +555,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <li>Guarda, envía la configuración al panel y haz el test. <b>Verificar en el manual de instalador de ese modelo</b> la ruta exacta del menú, que varía entre LightSYS+, ProSYS Plus y Agility.</li>
 </ol>
 
-<h3>Satel — Versa / Integra, con DLOADX</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-satel.png" alt="Logo de Satel" title="Logo de Satel"><span>Satel</span></div><h3>Satel — Versa / Integra, con DLOADX</h3>
 <figure><img src="img/prog-satel-dloadx.jpg" alt="DLOADX con una central VERSA Plus: ventana VERSA-ETH con el servidor DLOADX, IP 192.168.1.31 y puerto 7000, y ajustes de SIM y GPRS." loading="lazy"><figcaption><b>DLOADX (Satel)</b> — en la foto, la ventana del módulo Ethernet de una VERSA Plus: servidor DLOADX, IP y puerto. El reporte a la CRA está en la pestaña de Reporte. <span class="src">Foto: elektroda.pl</span></figcaption></figure>
 <ol>
 <li>Conecta con DLOADX por USB, RS-232 o Ethernet (módulo ETHM) y lee la configuración del panel.</li>
@@ -556,7 +565,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <li>Escribe la configuración en la central y haz el test. En Integra, el reporte y los temporizadores están en las mismas pestañas de DLOADX.</li>
 </ol>
 
-<h3>Hikvision AX PRO / AX Hybrid PRO — app, web o iVMS-4200</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-hikvision.png" alt="Logo de Hikvision" title="Logo de Hikvision"><span>Hikvision</span></div><h3>Hikvision AX PRO / AX Hybrid PRO — app, web o iVMS-4200</h3>
 <figure><img src="img/prog-ivms4200.jpg" alt="iVMS-4200: pantalla de gestión de dispositivos, con la lista de equipos y sus estados." loading="lazy"><figcaption><b>iVMS-4200 (Hikvision)</b> — cliente de PC para gestionar paneles y grabadores; el ARC se configura también desde la app o el portal web del panel. <span class="src">Foto: exvist.com</span></figcaption></figure>
 <ol>
 <li>Entra en el panel (app Hik-Connect / Hik-ProConnect, portal web o iVMS-4200) con la cuenta de instalador.</li>
@@ -566,7 +575,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <li>Si la CRA lo exige, activa el cifrado y la autenticación del servidor, guarda y haz un evento de test; comprueba que la CRA recibe el evento y el vídeo de verificación si hay PIRCAM.</li>
 </ol>
 
-<h3>Ajax — app Ajax, sin software de PC</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-ajax.png" alt="Logo de Ajax" title="Logo de Ajax"><span>Ajax</span></div><h3>Ajax — app Ajax, sin software de PC</h3>
 <figure><img src="img/prog-ajax-cra.jpg" alt="App Ajax, pantalla Monitoring station: protocolo SIA DC-09 (SIA-DCS), canales Ethernet y Cellular data activados, y campos de IP primaria y secundaria y puerto." loading="lazy"><figcaption><b>App Ajax — Central receptora</b> — aquí se ven los campos que hay que rellenar: protocolo SIA DC-09, canales, IP primaria y secundaria y puerto. <span class="src">Foto: ajax.systems</span></figcaption></figure>
 <ol>
 <li>En la app Ajax, abre la configuración del espacio (engranaje) → <b>Empresas de seguridad → Central receptora</b>. Necesitas ser administrador del espacio o usuario PRO con permiso.</li>
@@ -576,7 +585,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <li>Guarda y genera un evento de test. En la app, el estado de la central receptora debe aparecer como <b>Conectada</b>.</li>
 </ol>
 
-<h3>Bosch — serie G / B, con RPS (Remote Programming Software)</h3>
+<div class="brandhead"><img class="brandlogo" src="img/logo-bosch.png" alt="Logo de Bosch" title="Logo de Bosch"><span>Bosch</span></div><h3>Bosch — serie G / B, con RPS (Remote Programming Software)</h3>
 <figure><img src="img/prog-bosch-rps.jpg" alt="RPS Panel View de un panel Bosch B9512G: árbol con Panel Wide Parameters, Keypads, User Configuration, Points y Schedules, y la ficha Automation / Remote App." loading="lazy"><figcaption><b>RPS — Panel View (Bosch B9512G)</b> — el árbol de programación: parámetros del panel, teclados, usuarios, puntos y horarios. La comunicación a CRA se programa en los parámetros de comunicación / Conettix. <span class="src">Foto: answers.openeye.net</span></figcaption></figure>
 <ol>
 <li>Abre RPS, conecta con el panel (IP, USB o módem) y lee su programación.</li>
@@ -601,15 +610,15 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <div class="warn"><strong>Nunca compartas el código de instalador con el usuario final</strong>, ni lo dejes anotado en la central o en el manual del cliente. Si el cliente lo conoce, puede cambiar la comunicación a la CRA sin que nadie lo sepa. El código maestro sí es del cliente; el de instalador, no.</div>
 <h3>Crear, cambiar o borrar un código, por marca</h3>
 <table><tr><th>Marca</th><th>Crear un código</th><th>Cambiarlo / borrarlo</th></tr>
-<tr><td><b>DSC Neo y PowerSeries</b></td><td>Teclado: <b>*5 + código maestro + número de usuario (01, 02…) + nuevo código de 4 dígitos</b>. En DLS 5: Users → nuevo usuario, código y particiones.</td><td>Igual que crear, con el mismo número de usuario; para borrar, *5 + maestro + nº de usuario + [*] (o desde DLS). Verifica en la guía de usuario Neo V1.1.</td></tr>
-<tr><td><b>Paradox</b></td><td>En BabyWare: Users → nuevo usuario, código y particiones. Desde el teclado, en el menú de usuario con el código maestro.</td><td>Desde BabyWare o teclado, con el código maestro. <b>Verificar en el manual de instalador de ese modelo</b> la secuencia exacta de teclas.</td></tr>
-<tr><td><b>Honeywell Vista</b></td><td>Teclado: <b>código maestro + 8 + número de usuario (2 dígitos) + nuevo código</b>. Ejemplo: maestro 1234, usuario 03, código 5678 → 1234 + 8 + 03 + 5678.</td><td>Igual, con el mismo número de usuario; para borrar: maestro + 8 + nº de usuario + [#] + 0 (según manual). El instalador (usuario 01, de fábrica 4112) no se toca desde aquí.</td></tr>
-<tr><td><b>Risco</b></td><td>Teclado con el código maestro → Usuarios → nuevo usuario y código; o en RISCO Cloud / Configuration Software.</td><td>Desde el mismo menú o desde la nube, con el código maestro. <b>Verificar en el manual de instalador de ese modelo.</b></td></tr>
-<tr><td><b>Satel</b></td><td>En DLOADX: Usuarios → nuevo usuario, código, tarjeta o llavero y particiones. Desde el teclado LCD, en modo de servicio.</td><td>Desde DLOADX o teclado, con el código de servicio. En Versa Plus, hasta 30 usuarios.</td></tr>
-<tr><td><b>Hikvision AX PRO</b></td><td>Web/app: Gestión de usuarios → nuevo usuario operador (hasta 14 usuarios normales, además de 1 instalador y 1 administrador), con su código y sus áreas.</td><td>Desde la misma pantalla de usuarios; el cambio se guarda al pulsar Guardar. La app avisa si el código ya existe.</td></tr>
-<tr><td><b>Ajax</b></td><td>App: Espacio → Usuarios → <b>Invitar usuario</b> (por correo o enlace). Cada usuario tiene su cuenta, su código de teclado y sus permisos (armar, ver cámaras, etc.).</td><td>Desde la misma pantalla: cambiar permisos o eliminar al usuario. El administrador ve en el registro quién armó o desarmó y a qué hora.</td></tr>
-<tr><td><b>Bosch</b></td><td>En RPS: <b>User Configuration</b> (se ve en la foto de la sección 19) → nuevo usuario, código y áreas.</td><td>Desde RPS o desde el teclado con el código maestro, según el modelo. <b>Verificar en el manual de instalador de ese modelo.</b></td></tr>
-<tr><td><b>Visonic / Texecom / Pyronix</b></td><td>Desde su teclado o su app, con el código maestro: menú Usuarios → nuevo usuario y código.</td><td>Desde el mismo menú. <b>Verificar en el manual de instalador de ese modelo</b> la secuencia exacta.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-dsc.png" alt="Logo de DSC" title="Logo de DSC"><b>DSC Neo y PowerSeries</b></td><td>Teclado: <b>*5 + código maestro + número de usuario (01, 02…) + nuevo código de 4 dígitos</b>. En DLS 5: Users → nuevo usuario, código y particiones.</td><td>Igual que crear, con el mismo número de usuario; para borrar, *5 + maestro + nº de usuario + [*] (o desde DLS). Verifica en la guía de usuario Neo V1.1.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-paradox.png" alt="Logo de Paradox" title="Logo de Paradox"><b>Paradox</b></td><td>En BabyWare: Users → nuevo usuario, código y particiones. Desde el teclado, en el menú de usuario con el código maestro.</td><td>Desde BabyWare o teclado, con el código maestro. <b>Verificar en el manual de instalador de ese modelo</b> la secuencia exacta de teclas.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-honeywell.png" alt="Logo de Honeywell" title="Logo de Honeywell"><b>Honeywell Vista</b></td><td>Teclado: <b>código maestro + 8 + número de usuario (2 dígitos) + nuevo código</b>. Ejemplo: maestro 1234, usuario 03, código 5678 → 1234 + 8 + 03 + 5678.</td><td>Igual, con el mismo número de usuario; para borrar: maestro + 8 + nº de usuario + [#] + 0 (según manual). El instalador (usuario 01, de fábrica 4112) no se toca desde aquí.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-risco.png" alt="Logo de Risco" title="Logo de Risco"><b>Risco</b></td><td>Teclado con el código maestro → Usuarios → nuevo usuario y código; o en RISCO Cloud / Configuration Software.</td><td>Desde el mismo menú o desde la nube, con el código maestro. <b>Verificar en el manual de instalador de ese modelo.</b></td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-satel.png" alt="Logo de Satel" title="Logo de Satel"><b>Satel</b></td><td>En DLOADX: Usuarios → nuevo usuario, código, tarjeta o llavero y particiones. Desde el teclado LCD, en modo de servicio.</td><td>Desde DLOADX o teclado, con el código de servicio. En Versa Plus, hasta 30 usuarios.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-hikvision.png" alt="Logo de Hikvision" title="Logo de Hikvision"><b>Hikvision AX PRO</b></td><td>Web/app: Gestión de usuarios → nuevo usuario operador (hasta 14 usuarios normales, además de 1 instalador y 1 administrador), con su código y sus áreas.</td><td>Desde la misma pantalla de usuarios; el cambio se guarda al pulsar Guardar. La app avisa si el código ya existe.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-ajax.png" alt="Logo de Ajax" title="Logo de Ajax"><b>Ajax</b></td><td>App: Espacio → Usuarios → <b>Invitar usuario</b> (por correo o enlace). Cada usuario tiene su cuenta, su código de teclado y sus permisos (armar, ver cámaras, etc.).</td><td>Desde la misma pantalla: cambiar permisos o eliminar al usuario. El administrador ve en el registro quién armó o desarmó y a qué hora.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-bosch.png" alt="Logo de Bosch" title="Logo de Bosch"><b>Bosch</b></td><td>En RPS: <b>User Configuration</b> (se ve en la foto de la sección 19) → nuevo usuario, código y áreas.</td><td>Desde RPS o desde el teclado con el código maestro, según el modelo. <b>Verificar en el manual de instalador de ese modelo.</b></td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-visonic.png" alt="Logo de Visonic" title="Logo de Visonic"><img class="brandlogo-inline" src="img/logo-texecom.png" alt="Logo de Texecom" title="Logo de Texecom"><img class="brandlogo-inline" src="img/logo-pyronix.png" alt="Logo de Pyronix" title="Logo de Pyronix"><b>Visonic / Texecom / Pyronix</b></td><td>Desde su teclado o su app, con el código maestro: menú Usuarios → nuevo usuario y código.</td><td>Desde el mismo menú. <b>Verificar en el manual de instalador de ese modelo</b> la secuencia exacta.</td></tr>
 </table>
 <h3>Después de crear un código, comprueba</h3>
 <ol>
@@ -637,15 +646,15 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 
 <h3>Armado / desarmado automático y horarios, por marca</h3>
 <table><tr><th>Marca</th><th>Dónde se programa</th><th>Pasos</th></tr>
-<tr><td><b>DSC Neo</b></td><td>DLS 5 → Schedules, o teclado, secciones <b>[601] a [604]</b></td><td>En cada programa (1 a 4): intervalo 1, hora de inicio [101], hora de fin [102] y días [103] (01 domingo … 07 sábado). Hasta 4 intervalos por programa. Los festivos van en los grupos de feriados (fecha en formato MMDD AA). Asigna el programa a la partición que debe armar/desarmar y comprueba en el registro que el armado automático se produce a la hora prevista.</td></tr>
-<tr><td><b>DSC PowerSeries clásico</b></td><td>Teclado, secciones [601]-[604]</td><td>Igual que en Neo: inicio, fin y días por intervalo. <b>Verificar en el manual de instalador de ese modelo</b> el número de programas que admite.</td></tr>
-<tr><td><b>Paradox</b></td><td>BabyWare → Schedules / Horarios</td><td>Crea el horario con días y horas, y asígnalo al armado automático de la partición o a una salida PGM. <b>Verificar en el manual de instalador de ese modelo</b> la ruta exacta del menú.</td></tr>
-<tr><td><b>Honeywell Vista</b></td><td>Teclado, programación de eventos por horario</td><td>Los eventos por horario (armado, salidas) se programan en el menú de programación de salidas/eventos. <b>Verificar en el manual de programación Vista-20P/15P</b> la secuencia exacta, que cambia según el firmware.</td></tr>
-<tr><td><b>Risco</b></td><td>Configuration Software / RISCO Cloud → Horarios</td><td>Crea el horario (días, inicio, fin) y asígnalo al armado automático o a una salida. <b>Verificar en el manual de instalador de ese modelo.</b></td></tr>
-<tr><td><b>Satel</b></td><td>DLOADX → Temporizadores</td><td>En Versa Plus hay <b>4 temporizadores</b> para armar/desarmar particiones automáticamente o controlar salidas (luces, riego). En cada uno: hora de inicio y fin, días de la semana y qué partición o salida controla. En Integra, los temporizadores están en la misma zona de DLOADX.</td></tr>
-<tr><td><b>Hikvision AX PRO</b></td><td>App / web → Horarios de armado</td><td>Activa el <b>armado y desarmado automático por horario</b>: elige el área, los días y las horas. También hay horarios para automatizaciones (interruptores, relés y enchufes). Comprueba en el registro de 5.000 eventos que el armado se hizo a la hora prevista.</td></tr>
-<tr><td><b>Ajax</b></td><td>App → Automatización / Horarios</td><td>Crea una automatización por horario (por ejemplo, armar de noche y desarmar por la mañana) y elige el grupo y los días. <b>Verificar en la app de ese firmware</b> el nombre exacto del menú, que cambia entre versiones.</td></tr>
-<tr><td><b>Bosch</b></td><td>RPS → Schedules</td><td>En el árbol de RPS (se ve en la foto de la sección 19) está <b>Schedules</b>: crea el horario con días y horas y asígnalo al armado o a una salida. <b>Verificar en el manual de instalador de ese modelo.</b></td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-dsc.png" alt="Logo de DSC" title="Logo de DSC"><b>DSC Neo</b></td><td>DLS 5 → Schedules, o teclado, secciones <b>[601] a [604]</b></td><td>En cada programa (1 a 4): intervalo 1, hora de inicio [101], hora de fin [102] y días [103] (01 domingo … 07 sábado). Hasta 4 intervalos por programa. Los festivos van en los grupos de feriados (fecha en formato MMDD AA). Asigna el programa a la partición que debe armar/desarmar y comprueba en el registro que el armado automático se produce a la hora prevista.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-dsc.png" alt="Logo de DSC" title="Logo de DSC"><b>DSC PowerSeries clásico</b></td><td>Teclado, secciones [601]-[604]</td><td>Igual que en Neo: inicio, fin y días por intervalo. <b>Verificar en el manual de instalador de ese modelo</b> el número de programas que admite.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-paradox.png" alt="Logo de Paradox" title="Logo de Paradox"><b>Paradox</b></td><td>BabyWare → Schedules / Horarios</td><td>Crea el horario con días y horas, y asígnalo al armado automático de la partición o a una salida PGM. <b>Verificar en el manual de instalador de ese modelo</b> la ruta exacta del menú.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-honeywell.png" alt="Logo de Honeywell" title="Logo de Honeywell"><b>Honeywell Vista</b></td><td>Teclado, programación de eventos por horario</td><td>Los eventos por horario (armado, salidas) se programan en el menú de programación de salidas/eventos. <b>Verificar en el manual de programación Vista-20P/15P</b> la secuencia exacta, que cambia según el firmware.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-risco.png" alt="Logo de Risco" title="Logo de Risco"><b>Risco</b></td><td>Configuration Software / RISCO Cloud → Horarios</td><td>Crea el horario (días, inicio, fin) y asígnalo al armado automático o a una salida. <b>Verificar en el manual de instalador de ese modelo.</b></td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-satel.png" alt="Logo de Satel" title="Logo de Satel"><b>Satel</b></td><td>DLOADX → Temporizadores</td><td>En Versa Plus hay <b>4 temporizadores</b> para armar/desarmar particiones automáticamente o controlar salidas (luces, riego). En cada uno: hora de inicio y fin, días de la semana y qué partición o salida controla. En Integra, los temporizadores están en la misma zona de DLOADX.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-hikvision.png" alt="Logo de Hikvision" title="Logo de Hikvision"><b>Hikvision AX PRO</b></td><td>App / web → Horarios de armado</td><td>Activa el <b>armado y desarmado automático por horario</b>: elige el área, los días y las horas. También hay horarios para automatizaciones (interruptores, relés y enchufes). Comprueba en el registro de 5.000 eventos que el armado se hizo a la hora prevista.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-ajax.png" alt="Logo de Ajax" title="Logo de Ajax"><b>Ajax</b></td><td>App → Automatización / Horarios</td><td>Crea una automatización por horario (por ejemplo, armar de noche y desarmar por la mañana) y elige el grupo y los días. <b>Verificar en la app de ese firmware</b> el nombre exacto del menú, que cambia entre versiones.</td></tr>
+<tr><td><img class="brandlogo-inline" src="img/logo-bosch.png" alt="Logo de Bosch" title="Logo de Bosch"><b>Bosch</b></td><td>RPS → Schedules</td><td>En el árbol de RPS (se ve en la foto de la sección 19) está <b>Schedules</b>: crea el horario con días y horas y asígnalo al armado o a una salida. <b>Verificar en el manual de instalador de ese modelo.</b></td></tr>
 </table>
 
 <h3>Calendarios en PCI: modo día / noche</h3>
@@ -685,9 +694,415 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <p><i>Documento de consulta técnica. No sustituye a los manuales oficiales de cada fabricante ni a las instrucciones de la CRA a la que se conecte cada instalación.</i></p>
 <p><span class="tag">Guía técnica — Diciembre 2026</span> · App v1.4 · Ampliación: manuales de usuario, apps remotas y centrales de PCI. Fotos de ejemplo de cada familia (v1.2).</p>
 </section>
+<section class="card" id="p25" data-tab="cra-tecnico" data-search="lector eventos descifrar código SIA Contact ID CID BA 130 602 350 110 120 descodificar interpretar señal">
+<h2>25 · Lector de eventos: descifrar un código</h2>
+<p>Escribe o pega el código que entra en la CRA y pulsa <b>Descifrar</b>. Acepta códigos SIA (<code>BA</code>, <code>FA</code>, <code>PA</code>, <code>CL</code>, <code>RP</code>…), Contact ID (<code>130</code>, <code>110</code>, <code>350</code>, <code>602</code>…), con prefijo de evento/restauración (<code>E130</code>, <code>R130</code>) o con calificador (<code>1-130</code>, <code>3-130</code>), y con zona o partición (<code>E130 01 003</code>, <code>1 130 01 003</code>).</p>
+<p><input id="evq" type="text" inputmode="text" autocomplete="off" placeholder="Ej.: BA, E130, 1-130, 602, E130 01 003" style="width:100%;padding:11px 12px;font-size:16px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)">
+<button type="button" id="evgo" class="resetbtn" style="margin-top:8px">Descifrar</button> <button type="button" id="evclear" class="resetbtn" style="margin-top:8px">Limpiar</button></p>
+<div id="evres" aria-live="polite"></div>
+</section>
+
+<section class="card" id="p22" data-tab="cra-tecnico" data-search="CRA técnico eventos SIA Contact ID CID tabla prioridades acción alarma intrusión pánico coacción incendio tamper batería fallo comunicación test 602">
+<h2>22 · Tabla de eventos que entran en la CRA</h2>
+<div class="warn"><strong>Sobre todo para el departamento técnico.</strong> Cada CRA aplica <strong>sus propias consignas internas</strong> de actuación, prioridades y escalado. Lo que sigue es una <strong>plantilla orientativa a adaptar</strong> a las consignas de cada receptora: las prioridades y las acciones en CRA son orientativas y deben validarse con el responsable de la CRA antes de usarlas en turno. Los códigos SIA y Contact ID (CID) citados son los habituales del estándar Ademco Contact ID y de SIA-DCS / SIA DC-09. <strong>Cada fabricante puede programar códigos distintos</strong> para un mismo evento, y algunos modelos usan códigos propios o no estándar. Ante cualquier duda, manda siempre el <strong>manual de programación de la central concreta</strong> y su tabla de códigos de reporte. No se incluye ningún código de instalador ni ninguna credencial por defecto.</div>
+<h3>Cómo leer la tabla</h3><ul>
+<li><b>CID — calificador:</b> en Contact ID el dígito que precede al código indica si es evento nuevo (<code>1</code>) o restauración (<code>3</code>). Ejemplo: <code>1-130</code> = alarma de intrusión nueva; <code>3-130</code> = restauración de esa zona. En SIA la restauración suele ser un código propio (p. ej. <code>BA</code> alarma / <code>BR</code> restauración).</li>
+<li><b>Prioridad:</b> orientativa. La prioridad real la fija cada CRA en sus consignas.</li>
+<li><b>Acción en CRA:</b> orientativa. Cada CRA tiene su protocolo de verificación, llamadas y aviso a policía/bomberos.</li>
+<li><b>Causa técnica / qué revisar:</b> es la parte de departamento técnico: lo que hay que comprobar en la instalación cuando ese evento se repite o no cuadra.</li></ul>
+<p class="imgnote">El buscador filtra también esta tabla: escribe un código (p. ej. <code>130</code>, <code>602</code>, <code>BA</code>) o un síntoma (p. ej. batería, tamper, pánico) para ir directo a la fila.</p>
+<table><tr><th>Evento</th><th>SIA</th><th>CID</th><th>Significado</th><th>Prioridad</th><th>Acción recomendada en CRA (orientativa)</th><th>Causa técnica más probable</th><th>Qué revisar en la instalación</th></tr>
+<tr><td><b>Alarma de intrusión por zona (genérica)</b></td><td>BA / BR</td><td>130</td><td>Alarma de robo en una zona</td><td><span class="tag pri-alta">Alta</span></td><td>Verificar (doble señal si la hay, vídeo si está disponible), llamar al cliente, avisar a policía si se confirma o según consigna</td><td>Intrusión real, detector mal ajustado, mascota, corriente de aire, vibración</td><td>Detector de esa zona (PIR, contacto, volumétrico): orientación, sensibilidad, lentes, suciedad; cableado y conexiones; zona bien definida en la central</td></tr>
+<tr><td><b>Alarma perimetral</b></td><td>BA / BR</td><td>131</td><td>Alarma en zona de perímetro (puertas, ventanas, valla)</td><td><span class="tag pri-alta">Alta</span></td><td>Como la anterior; comprobar si es perímetro exterior o interior</td><td>Contacto magnético desalineado, imán flojo, puerta/ventana que no cierra bien, detector exterior por lluvia o animales</td><td>Alineación imán-contacto y distancia, holgura de la puerta/ventana, estanqueidad del detector exterior, cableado del perímetro</td></tr>
+<tr><td><b>Alarma interior</b></td><td>BA / BR</td><td>132</td><td>Alarma en zona interior</td><td><span class="tag pri-alta">Alta</span></td><td>Como la anterior</td><td>PIR con campo de visión obstruido o con fuentes de calor (radiador, sol directo), mascotas</td><td>Ubicación y orientación del PIR, fuentes de calor en su campo, sensibilidad, lentes, modo mascota si procede</td></tr>
+<tr><td><b>Alarma 24 horas</b></td><td>BA / BR</td><td>133</td><td>Alarma en zona 24 h (siempre activa, p. ej. caja fuerte, almacén)</td><td><span class="tag pri-alta">Alta</span></td><td>Verificar y avisar según consigna; no depende del armado</td><td>Zona 24 h disparada por uso legítimo no comunicado, detector defectuoso</td><td>Tipo de zona programado (24 h), detector asignado, avisar al cliente de que esa zona no se desarma con el resto</td></tr>
+<tr><td><b>Entrada/salida con retardo</b></td><td>BA / BR</td><td>134</td><td>Alarma en zona de entrada/salida (puerta principal con retardo)</td><td><span class="tag pri-alta">Alta</span></td><td>Verificar; si es al entrar, comprobar que el cliente desarmó a tiempo</td><td>Retardo de entrada demasiado corto, teclado lejos de la puerta, cliente que no desarma</td><td>Tiempos de retardo de entrada/salida programados, ubicación del teclado, código de usuario, avisar al cliente del tiempo disponible</td></tr>
+<tr><td><b>Alarma de pánico</b></td><td>PA / PR</td><td>120</td><td>Alarma de pánico (botón, mando o tecla)</td><td><span class="tag pri-alta">Alta</span></td><td>Avisar a policía según consigna (normalmente sin llamar antes al cliente si es pánico silencioso); seguir el protocolo de la CRA</td><td>Pulsación accidental, botón deteriorado, mando con pila baja que se dispara</td><td>Botón/mando: pila, contactos, ubicación; si fue accidental, registrarlo y revisar la consigna con el cliente</td></tr>
+<tr><td><b>Coacción (duress)</b></td><td>HA</td><td>121</td><td>Desarmado con código de coacción: el cliente desarma bajo amenaza</td><td><span class="tag pri-alta">Alta</span></td><td>Tratar como atraco: avisar a policía según consigna, sin alertar al intruso; no llamar al cliente</td><td>Código de coacción usado por error, cliente que confunde el código</td><td>Código de coacción programado y distinto del normal, formación al cliente, comprobar que la central lo reporta como coacción y no como desarmado normal</td></tr>
+<tr><td><b>Pánico silencioso / audible</b></td><td>PA / PR</td><td>122 / 123</td><td>Pánico silencioso (122) o audible (123)</td><td><span class="tag pri-alta">Alta</span></td><td>Silencioso: como pánico. Audible: sirena, verificar y avisar según consigna</td><td>Igual que pánico</td><td>Igual que pánico; comprobar si el pánico es silencioso o audible en la programación</td></tr>
+<tr><td><b>Incendio</b></td><td>FA / FR</td><td>110</td><td>Alarma de fuego</td><td><span class="tag pri-alta">Alta</span></td><td>Avisar a bomberos según consigna, verificar si hay humo/llama; no rearmar desde la CRA</td><td>Incendio real, detector de humo sucio o caducado, vapor/cocina, detector mal ubicado</td><td>Detector de humo/calor: limpieza, fecha de caducidad, ubicación (cocina, baño), cableado y base; ver la sección PCI de la guía</td></tr>
+<tr><td><b>Humo / combustión / calor</b></td><td>FA / FR</td><td>111 / 112 / 114</td><td>Humo (111), combustión (112), calor (114)</td><td><span class="tag pri-alta">Alta</span></td><td>Como incendio</td><td>Detector sucio, polvo, insectos, temperatura ambiente alta</td><td>Limpieza del detector, sustitución si está caducado, ubicación alejada de fuentes de vapor y calor</td></tr>
+<tr><td><b>Prealarma de incendio</b></td><td>FA / FR</td><td>118</td><td>Prealarma (aviso previo, no alarma plena)</td><td><span class="tag pri-media">Media</span></td><td>Registrar y avisar al cliente/mantenimiento; vigilar si se repite</td><td>Detector al límite, suciedad incipiente</td><td>Limpieza y test del detector, revisar si la central lo trata como prealarma o como alarma</td></tr>
+<tr><td><b>Sabotaje / tamper</b></td><td>TA / TR</td><td>137</td><td>Tamper: apertura de tapa, arrancado de la base o manipulación</td><td><span class="tag pri-alta">Alta</span></td><td>Verificar, llamar al cliente; si hay intrusión, avisar según consigna</td><td>Tapa mal cerrada, tornillo flojo, detector caído, manipulación real</td><td>Tamper de la central, teclados, detectores y sirena: tapas bien cerradas, tornillos, bases fijadas, cableado del circuito antisabotaje</td></tr>
+<tr><td><b>Sabotaje de sensor</b></td><td>TA / TR</td><td>383</td><td>Tamper de un sensor concreto</td><td><span class="tag pri-alta">Alta</span></td><td>Como sabotaje</td><td>Sensor desmontado, pila o base suelta</td><td>El sensor indicado en el evento: base, tamper y fijación</td></tr>
+<tr><td><b>Fallo de sensor / circuito</b></td><td>— *</td><td>382 / 370</td><td>Fallo de sensor (382) o del circuito de protección (370)</td><td><span class="tag pri-media">Media</span></td><td>Registrar y dar parte a mantenimiento; si es zona de alarma, vigilar</td><td>Sensor defectuoso, cable cortado, resistencia de fin de línea (EOL) mal, humedad</td><td>Cableado de la zona, resistencia EOL, conexiones, sustituir el sensor si falla el test</td></tr>
+<tr><td><b>Circuito abierto / cortocircuito</b></td><td>— *</td><td>371 / 372</td><td>Circuito de protección abierto (371) o en cortocircuito (372)</td><td><span class="tag pri-media">Media</span></td><td>Registrar y dar parte a mantenimiento</td><td>Cable cortado o pelado, conexión suelta, humedad, roedores</td><td>Continuidad del circuito, conexiones en central y detectores, resistencia EOL, tramo de cable dañado</td></tr>
+<tr><td><b>Fallo de comunicación</b></td><td>— *</td><td>350</td><td>La central no consigue comunicar con la CRA</td><td><span class="tag pri-alta">Alta</span></td><td>Seguir el protocolo de fallo de comunicación (sección 23); no es una falsa alarma, es una pérdida de supervisión</td><td>SIM sin datos, Ethernet caída, IP/puerto mal, router, DNS, firmware (ver sección 23)</td><td>Ver la sección 23 completa antes de tocar la instalación</td></tr>
+<tr><td><b>Fallo de Telco / fallo al comunicar</b></td><td>— *</td><td>351 / 354</td><td>Fallo de la línea telefónica (351) o fallo al comunicar (354)</td><td><span class="tag pri-alta">Alta</span></td><td>Como fallo de comunicación</td><td>Línea RTC cortada o sin tono, línea sustituida por VoIP sin adaptar, comunicador sin cobertura</td><td>Línea telefónica, adaptador VoIP, comunicador GSM/IP, cobertura y SIM</td></tr>
+<tr><td><b>Fallo de alimentación AC</b></td><td>AT / AR</td><td>301</td><td>Pérdida de corriente alterna (la central pasa a batería)</td><td><span class="tag pri-media">Media</span></td><td>Registrar; si dura, avisar al cliente; si es general, valorar aviso a mantenimiento</td><td>Corte de luz en el local, enchufe o transformador desconectado, fusible</td><td>Alimentación de la central, transformador, fusible, enchufe, tensión de salida</td></tr>
+<tr><td><b>Batería baja del sistema</b></td><td>YT / YR *</td><td>302</td><td>Batería de la central baja</td><td><span class="tag pri-media">Media</span></td><td>Registrar y dar parte a mantenimiento para sustituirla</td><td>Batería agotada o caducada, central sin AC durante horas, cargador defectuoso</td><td>Tensión de la batería en carga y sin carga, fecha de la batería, cargador de la central; sustituir si no mantiene la carga</td></tr>
+<tr><td><b>Fallo en test de batería</b></td><td>— *</td><td>309</td><td>La batería no pasa el test automático</td><td><span class="tag pri-media">Media</span></td><td>Registrar y dar parte a mantenimiento</td><td>Batería envejecida</td><td>Test de batería en la central, sustitución de la batería</td></tr>
+<tr><td><b>Fallo de sirena / relé de sonido</b></td><td>— *</td><td>320 / 323</td><td>Fallo del relé de sonido (320) o del relé de alarma (323)</td><td><span class="tag pri-media">Media</span></td><td>Registrar y dar parte a mantenimiento; comprobar que la sirena suena en la próxima prueba</td><td>Sirena defectuosa, cableado, fusible de sirena, salida de la central</td><td>Sirena y su cableado, fusible, salida programable, probar la sirena en el test</td></tr>
+<tr><td><b>Armado / desarmado por usuario</b></td><td>CL / OP</td><td>401</td><td>Armado (CL) o desarmado (OP) por un usuario concreto</td><td><span class="tag pri-baja">Baja</span></td><td>Solo registrar (salvo fuera de horario o por usuario no esperado: entonces verificar según consigna)</td><td>Uso normal</td><td>Nada, salvo que el horario o el usuario no cuadren: revisar calendario y códigos de usuario</td></tr>
+<tr><td><b>Armado / desarmado de grupo o partición</b></td><td>CL / OP</td><td>402</td><td>Armado/desarmado de un grupo o partición</td><td><span class="tag pri-baja">Baja</span></td><td>Solo registrar</td><td>Uso normal</td><td>Nada, salvo incoherencia de horarios: revisar particiones y grupos</td></tr>
+<tr><td><b>Armado / desarmado automático</b></td><td>CA / OA</td><td>403</td><td>Armado/desarmado por horario automático</td><td><span class="tag pri-baja">Baja</span></td><td>Solo registrar; si no se produce, revisar calendario</td><td>Calendario mal programado, festivo no contemplado, hora de la central mal</td><td>Calendario y horarios de la central, hora/fecha, festivos</td></tr>
+<tr><td><b>Tarde para armar / desarmar</b></td><td>— *</td><td>404</td><td>No se armó o desarmó a la hora prevista</td><td><span class="tag pri-media">Media</span></td><td>Llamar al cliente para confirmar; registrar</td><td>Cliente que se retrasa, calendario mal, central sin hora</td><td>Calendario, hora de la central, contacto con el cliente</td></tr>
+<tr><td><b>Apertura de puerta con retardo (ver 134)</b></td><td>BA / BR</td><td>134</td><td>Ver fila de entrada/salida con retardo</td><td><span class="tag pri-alta">Alta</span></td><td>Ver fila 134</td><td>Ver fila 134</td><td>Ver fila 134</td></tr>
+<tr><td><b>Anulación de zona (bypass)</b></td><td>BB / BU *</td><td>570</td><td>Una zona queda anulada (bypass)</td><td><span class="tag pri-media">Media</span></td><td>Registrar; verificar que la anulación es intencionada y temporal; si es zona crítica, avisar</td><td>Anulación manual por el cliente, zona con fallo que se anula para poder armar</td><td>Qué zona se anuló y por qué, detector de esa zona, quitar la anulación cuando se repare</td></tr>
+<tr><td><b>Anulación de grupo</b></td><td>BB / BU *</td><td>574</td><td>Anulación de un grupo completo</td><td><span class="tag pri-media">Media</span></td><td>Como anulación de zona; más atención si es un grupo entero</td><td>Como anulación de zona</td><td>Como anulación de zona, para todo el grupo</td></tr>
+<tr><td><b>Test periódico</b></td><td>RP</td><td>602</td><td>Prueba periódica automática (latido de supervisión)</td><td><span class="tag pri-baja">Baja</span></td><td>Solo registrar; si falta, aplicar el protocolo de fallo de comunicación (sección 23)</td><td>La central no envía el test a tiempo, comunicación caída</td><td>Comunicación (sección 23), intervalo de test programado en la central</td></tr>
+<tr><td><b>Prueba manual</b></td><td>RX *</td><td>601</td><td>Prueba manual activada por el usuario o el técnico</td><td><span class="tag pri-baja">Baja</span></td><td>Solo registrar</td><td>Prueba realizada</td><td>Nada; es la prueba que se pide en el alta y en el mantenimiento</td></tr>
+<tr><td><b>Prueba periódica RF / de fuego</b></td><td>— *</td><td>603 / 604</td><td>Test periódico inalámbrico (603) o test de fuego (604)</td><td><span class="tag pri-baja">Baja</span></td><td>Solo registrar</td><td>Prueba realizada</td><td>Nada</td></tr>
+<tr><td><b>Restauración de un evento</b></td><td>(código R)</td><td>3-xxx</td><td>El evento anterior se restaura (zona cerrada, AC recuperada, tamper cerrado)</td><td><span class="tag pri-baja">Baja</span></td><td>Solo registrar; cierra el evento abierto</td><td>El fallo desaparece o se repara</td><td>Comprobar que la restauración llega tras la reparación, no antes</td></tr>
+</table>
+<p><b>Total: 32 filas</b> (contando la fila de restauración como fila de cierre; la fila de apertura con retardo remite a la fila 134 para no duplicarla).</p>
+<h3>Reglas de lectura para el técnico</h3><ul>
+<li>Un evento con calificador <code>1</code> (CID) es nuevo; con <code>3</code> es su restauración. No trates una restauración como una alarma nueva.</li>
+<li>Si un mismo evento se repite varias veces en pocas horas, no es casualidad: es un detector, un cable o una programación que hay que revisar. Apúntalo en el parte.</li>
+<li>Si el código que entra no está en esta tabla, busca en el manual de programación de esa central: algunos fabricantes reasignan códigos (p. ej. usan 130 para todo, o códigos propios para pánico y coacción).</li></ul>
+<h3>Qué quedó como orientativo / sin verificar</h3><ul>
+<li>Las <b>prioridades y acciones en CRA</b> de la tabla son orientativas: cada CRA fija las suyas en sus consignas internas. No se verificaron contra la consigna de ninguna CRA concreta.</li>
+<li>Los códigos SIA marcados con «*» (restauración de batería YT/YR, fallo de sensor/circuito, fallo de comunicación 350, bypass BB/BU, tarde para armar, prueba manual RX) son orientativos: el código SIA exacto varía según el fabricante y el modelo, y debe confirmarse en el manual de programación de cada central.</li>
+<li>No se ha verificado ningún protocolo de aviso a policía o bomberos: depende de la normativa y de la consigna de cada CRA.</li>
+<li>Los códigos CID de la tabla se verificaron en las tablas de códigos Contact ID de los manuales de programación Paradox (MG5000, Spectra 1728, Digiplex EVO48) y en la tabla de conversión CID → SIA de Trikdis G16; los códigos SIA (BA, FA, PA, HA, TA, AT/AR y restauraciones), según Vanderbilt SPC y Tecnoseguro (SIA DC-09). Aun así, cada fabricante puede reasignarlos en su programación, por lo que la tabla no sustituye al manual de la central concreta.</li></ul>
+</section>
+
+<section class="card" id="p23" data-tab="cra-tecnico" data-search="protocolo fallo comunicación test periódico 602 RP no comunica SIM Ethernet IP puerto DNS dual path parte técnico escalado">
+<h2>23 · Protocolo ante fallo de comunicación</h2>
+<p>Para cuando una central <b>deja de comunicar con la CRA</b> o <b>no llega el test periódico (602 / RP)</b>. Enfocado a la diagnosis técnica y a recoger los datos del parte.</p>
+<h3>2.1. Qué hacer en la CRA antes de salir (operador + técnico de guardia)</h3>
+<ol start="1">
+<li><b>Confirmar el fallo en el software de la CRA:</b> última señal recibida (fecha y hora exactas), vía por la que llegaba (IP, GPRS/4G, RTC, dual path), número de cuenta del abonado y si hay otros eventos pendientes sin restaurar.</li>
+<li><b>Comprobar si es un fallo puntual o general:</b> ¿han dejado de comunicar varias centrales a la vez (posible caída del receptor, de la red o del operador) o solo esta? Si es general, escalar al responsable de la CRA antes de llamar a clientes.</li>
+<li><b>Mirar el historial del abonado:</b> ¿ha fallado antes? ¿Cada cuánto llega su test periódico? ¿Cambió algo recientemente (cambio de operador, de router, obra, corte de luz)?</li>
+<li><b>No dar por perdida la instalación:</b> una central sin comunicación sigue protegiendo en local (sirena, detectores). El riesgo es que la CRA no recibe sus alarmas. Anótalo en el parte y en la ficha del abonado.</li>
+</ol>
+<h3>2.2. Contacto con el cliente (qué preguntar)</h3>
+<ol start="5">
+<li><b>Llamar al cliente</b> y preguntar, en este orden: ¿hay luz en el local? ¿Funciona internet / el teléfono? ¿Han cambiado el router, la contraseña del Wi-Fi o de operador? ¿Ha habido obras, cortes o tormenta? ¿Suena la central o muestra algún fallo en el teclado?</li>
+<li><b>Pedir al cliente que mire el teclado o el hub:</b> qué leds están encendidos, si hay algún mensaje de fallo y si la hora de la central es correcta. Anotar lo que dice, tal cual.</li>
+<li><b>Si el cliente no contesta:</b> dejar constancia del intento (hora, número llamado) y reintentarlo según la consigna de la CRA. No cerrar el parte sin dejar constancia.</li>
+</ol>
+<h3>2.3. Diagnosis técnica en la instalación (o en remoto, si se puede)</h3>
+<ol start="8">
+<li><b>Alimentación:</b> comprobar que la central tiene AC (301 restaurado o no) y que la batería no está baja (302). Una central sin AC y con batería agotada deja de comunicar.</li>
+<li><b>Vía IP / Ethernet:</b> comprobar que el cable Ethernet está conectado y con link, que el router tiene internet, que la IP de la central es la correcta (fija o DHCP) y que la central responde a ping desde la red local. Si la central está por Wi-Fi, comprobar señal y contraseña.</li>
+<li><b>Vía móvil (GPRS / 4G):</b> comprobar la SIM (que esté activa, con datos y sin PIN), la cobertura en el lugar (señal en el comunicador), el APN del operador y que la SIM no se haya cambiado. Probar con otra SIM si se puede.</li>
+<li><b>Parámetros de comunicación de la central:</b> revisar en la programación (sin cambiar nada sin autorización) la IP y el puerto de la CRA, el número de cuenta, el protocolo (SIA DC-09 / Contact ID), el intervalo de test periódico y los reintentos. Comparar con la ficha del abonado en la CRA: si la IP o el puerto no coinciden, ahí está el fallo.</li>
+<li><b>DNS y router:</b> si la central conecta por nombre de dominio, comprobar que resuelve DNS; si conecta por IP, comprobar que la IP de la CRA no ha cambiado. Revisar en el router si hay algún bloqueo, cambio de puerto o regla nueva. Reiniciar el router solo si la consigna lo permite y avisando al cliente.</li>
+<li><b>Doble vía (dual path):</b> si la instalación tiene IP + GPRS, comprobar las dos vías por separado. Si falla una, la otra debe seguir reportando; si fallan las dos, el problema es común (alimentación, central o configuración).</li>
+<li><b>Firmware y supervisión:</b> comprobar la versión de firmware del comunicador/central y si hay alguna actualización pendiente del fabricante. Revisar el registro de eventos de la central: ¿cuándo fue el último envío con éxito?</li>
+<li><b>Prueba de comunicación:</b> forzar un test manual (601) desde la central o el teclado y comprobar en el software de la CRA que llega. Si llega, el fallo era transitorio; si no llega, seguir en el paso 16.</li>
+</ol>
+<h3>2.4. Cierre del parte y escalado</h3>
+<ol start="16">
+<li><b>Si se recupera:</b> anotar la hora de recuperación, la causa encontrada y qué se hizo. Pedir al cliente que avise si vuelve a fallar. Cerrar el parte con la causa.</li>
+<li><b>Si no se recupera:</b> dar parte a mantenimiento/instalador con todos los datos recogidos (ver 2.5). No dejar la instalación sin supervisión sin avisar al cliente y al responsable de la CRA.</li>
+<li><b>Escalar</b> al responsable de la CRA cuando: el fallo afecta a varias instalaciones, la instalación es de alto riesgo (banco, joyería, PCI con transmisión), el fallo dura más del tiempo que fije la consigna de la CRA, o el cliente no colabora y no se puede acceder a la instalación.</li>
+</ol>
+<h3>2.5. Datos a recoger para el parte técnico</h3><ul>
+<li>Abonado (nº de cuenta), dirección, contacto y teléfono.</li>
+<li>Fecha y hora de la última señal recibida y del primer test perdido.</li>
+<li>Vía(s) de comunicación y cuál falla (IP, GPRS, RTC, dual path).</li>
+<li>IP y puerto programados en la central frente a los de la ficha de la CRA.</li>
+<li>Estado de alimentación (AC, batería) y de la SIM (operador, cobertura, APN).</li>
+<li>Mensajes de fallo en el teclado o en el registro de eventos de la central.</li>
+<li>Qué se comprobó, en qué orden, y resultado de cada prueba (incluido el test manual 601).</li>
+<li>Causa encontrada o, si no se encontró, hipótesis y siguiente paso.</li>
+</ul>
+<h3>2.6. Lista de comprobación rápida (fallo de comunicación)</h3>
+<label class="chk"><input type="checkbox"> Última señal y hora confirmadas en el software de la CRA</label>
+<label class="chk"><input type="checkbox"> Fallo puntual o general comprobado</label>
+<label class="chk"><input type="checkbox"> Cliente contactado y preguntas hechas</label>
+<label class="chk"><input type="checkbox"> Alimentación AC y batería comprobadas</label>
+<label class="chk"><input type="checkbox"> Ethernet / Wi-Fi y router comprobados</label>
+<label class="chk"><input type="checkbox"> SIM, cobertura y APN comprobados</label>
+<label class="chk"><input type="checkbox"> IP, puerto, cuenta y protocolo comparados con la ficha de la CRA</label>
+<label class="chk"><input type="checkbox"> DNS y bloqueos del router revisados</label>
+<label class="chk"><input type="checkbox"> Doble vía comprobada por separado</label>
+<label class="chk"><input type="checkbox"> Test manual (601) forzado y resultado anotado</label>
+<label class="chk"><input type="checkbox"> Parte técnico redactado con los datos de 2.5</label>
+<label class="chk"><input type="checkbox"> Cliente y responsable de la CRA avisados si no se recupera</label>
+<h3>2.7. Tiempos orientativos entre reintentos</h3><ul>
+<li>Entre un test perdido y el siguiente: esperar al menos <b>un intervalo de test periódico</b> antes de darlo por fallido (si el test es cada 24 h, un solo test perdido no es un fallo confirmado).</li>
+<li>Entre intentos de contacto con el cliente: seguir la consigna de la CRA; orientativamente, reintentar a los <b>30 minutos</b> y de nuevo a las <b>2 horas</b>.</li>
+<li>Si la central tiene reintentos automáticos programados, no forzar pruebas cada pocos minutos: se saturan la central y el receptor. Dejar al menos <b>10–15 minutos</b> entre pruebas manuales de comunicación.</li>
+</ul>
+<p><b>Total del protocolo: 18 pasos numerados + lista de comprobación de 12 puntos.</b> Los tiempos de la sección 2.7 son orientativos: cada CRA fija los suyos.</p>
+</section>
+
+<section class="card" id="p24" data-tab="cra-tecnico" data-search="checklist alta abonado CRA dar de alta instalación zonas detectores tamper sirena comunicación dual path test alarma real pánico coacción calendario festivos">
+<h2>24 · Checklist de alta de abonado en CRA</h2>
+<p>Lista de verificación completa antes de dar de alta una instalación en la CRA. <b>No dar de alta hasta que todos los puntos estén marcados o justificados en el parte.</b> Las casillas se pueden marcar en la app y quedan guardadas en el propio teléfono; usa el botón de abajo para desmarcarlas todas al empezar un alta nueva.</p>
+<p><button type="button" id="chkreset" class="resetbtn">Desmarcar todo el checklist</button> <span id="chkcount" class="imgnote"></span></p>
+<h3>3.1. Datos del abonado y contactos</h3>
+<label class="chk"><input type="checkbox"> Nombre del titular y dirección de la instalación</label>
+<label class="chk"><input type="checkbox"> Número de cuenta en la CRA asignado y sin duplicar</label>
+<label class="chk"><input type="checkbox"> Teléfonos de contacto (titular y al menos un contacto alternativo) verificados llamando</label>
+<label class="chk"><input type="checkbox"> Personas autorizadas y clave verbal / consigna de identificación</label>
+<label class="chk"><input type="checkbox"> Consignas especiales (animales, horarios, accesos, personas con llave)</label>
+<label class="chk"><input type="checkbox"> Instalador y empresa mantenedora, con teléfono</label>
+<h3>3.2. Verificación técnica de la instalación</h3>
+<label class="chk"><input type="checkbox"> Todas las zonas y detectores probados <b>uno a uno</b> (PIR, contactos, volumétricos, detectores de humo si los hay): cada uno genera su evento y su restauración</label>
+<label class="chk"><input type="checkbox"> Sabotajes (tamper) probados en central, teclados, detectores y sirena</label>
+<label class="chk"><input type="checkbox"> Alimentación: AC correcta, tensión de batería en carga y sin carga, batería con fecha vigente</label>
+<label class="chk"><input type="checkbox"> Sirenas probadas (interior y exterior) y audibles</label>
+<label class="chk"><input type="checkbox"> Teclados y mandos probados; códigos de usuario creados y distintos por persona</label>
+<label class="chk"><input type="checkbox"> Código de coacción programado y distinto del código normal (si procede)</label>
+<label class="chk"><input type="checkbox"> Particiones y grupos programados como se pidió</label>
+<label class="chk"><input type="checkbox"> Retardos de entrada/salida comprobados en la puerta principal</label>
+<h3>3.3. Comunicación con la CRA</h3>
+<label class="chk"><input type="checkbox"> Comunicación por la vía principal probada (IP o GPRS): eventos llegan con el número de cuenta correcto</label>
+<label class="chk"><input type="checkbox"> Comunicación por la segunda vía probada (dual path), si la hay, por separado</label>
+<label class="chk"><input type="checkbox"> IP, puerto, número de cuenta y protocolo (SIA DC-09 / Contact ID) coinciden con la ficha de la CRA</label>
+<label class="chk"><input type="checkbox"> Test periódico (602) programado con el intervalo que pide la CRA y comprobado que llega</label>
+<label class="chk"><input type="checkbox"> Supervisión activa en el software de la CRA (la central aparece como supervisada)</label>
+<h3>3.4. Programación y calendario</h3>
+<label class="chk"><input type="checkbox"> Zonas con nombre y tipo correctos (perímetro, interior, 24 h, entrada/salida, incendio)</label>
+<label class="chk"><input type="checkbox"> Códigos de usuario, de coacción y de pánico programados y entregados al cliente por escrito</label>
+<label class="chk"><input type="checkbox"> Calendario y horarios de armado/desarmado automático programados</label>
+<label class="chk"><input type="checkbox"> Festivos y horarios especiales contemplados</label>
+<label class="chk"><input type="checkbox"> Hora y fecha de la central correctas</label>
+<label class="chk"><input type="checkbox"> Anulaciones (bypass) quitadas: ninguna zona anulada al dar de alta, salvo justificación escrita</label>
+<h3>3.5. Pruebas reales antes del alta</h3>
+<label class="chk"><input type="checkbox"> Test de alarma real: disparo de una zona con la central armada y llegada del evento a la CRA</label>
+<label class="chk"><input type="checkbox"> Test de pánico/coacción, si procede, con llegada del evento a la CRA</label>
+<label class="chk"><input type="checkbox"> Test de restablecimiento: tras desarmar, llega la restauración del evento</label>
+<label class="chk"><input type="checkbox"> Test de fallo de comunicación simulado (desconectar la vía principal): llega el aviso por la segunda vía o se registra el fallo, según la configuración</label>
+<label class="chk"><input type="checkbox"> Registro en el software de la CRA completado (ficha, zonas, contactos, consignas)</label>
+<label class="chk"><input type="checkbox"> Confirmación al cliente y al instalador de que el alta está activa, con fecha y hora</label>
+<p><b>Total del checklist: 31 puntos</b> (6 de datos del abonado + 8 de verificación técnica + 5 de comunicación + 6 de programación y calendario + 6 de pruebas reales y registro).</p>
+</section>
+<section class="card" id="p26" data-tab="incidencias" data-search="incidencias resolución averías no comunica test arma">
+<h2>26 · Incidencias de comunicación y armado</h2>
+<p>Escribe lo que le pasa a la instalación y se filtran las incidencias. También puedes usar el buscador general de arriba, que busca en toda la guía.</p>
+<p><input id="incq" type="search" placeholder="¿Qué le pasa? Ej.: no comunica, no arma, sirena, sin imagen…" autocomplete="off" style="width:100%;padding:11px 12px;font-size:16px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)"> <span id="inccount" class="imgnote"></span></p>
+<p id="incnores" class="imgnote" style="display:none">Ninguna incidencia coincide. Prueba con otra palabra (p. ej. comunica, zona, batería, imagen, PCI).</p>
+<div class="inc" data-kw="no comunica test 602 RP fallo comunicación supervisión sin señal">
+<h3>La central no comunica / no llega el test periódico</h3>
+<p><b>Síntomas:</b> En la CRA no entra ninguna señal de esa instalación, o falta el test periódico (602 / RP). La central puede seguir protegiendo en local.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Confirmar en el software de la CRA la última señal recibida y su hora, la vía (IP, GPRS/4G, RTC, dual path) y si el fallo afecta a una o a varias instalaciones.</li>
+<li>Comprobar la alimentación: que la central tiene AC y que la batería no está baja (301/302). Sin AC y con batería agotada, deja de comunicar.</li>
+<li>Vía IP/Ethernet: cable conectado y con link, router con internet, IP correcta (fija o DHCP) y que la central responde a ping en la red local.</li>
+<li>Vía móvil: SIM activa, con datos y sin PIN, cobertura en el lugar, APN correcto y que la SIM no se haya cambiado.</li>
+<li>Comparar los parámetros programados (IP y puerto de la CRA, número de cuenta, protocolo SIA DC-09 / Contact ID, intervalo de test) con la ficha del abonado en la CRA.</li>
+<li>Comprobar DNS (si conecta por nombre de dominio) y bloqueos o cambios recientes en el router. Reiniciar el router solo si la consigna lo permite y avisando al cliente.</li>
+<li>Forzar un test manual (601) desde la central o el teclado y comprobar en la CRA que llega.</li>
+</ol>
+<p><b>Solución:</b> Si el test llega, el fallo era transitorio: anotar la hora de recuperación y la causa. Si no llega, dejar constancia y dar parte a mantenimiento/instalador con todos los datos recogidos (ver protocolo de fallo de comunicación, sección 23).</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si el fallo afecta a varias instalaciones, si la instalación es de alto riesgo, si dura más del tiempo que fije la consigna de la CRA, o si el cliente no colabora y no se puede acceder.</p>
+</div>
+<div class="inc" data-kw="no arma no se puede armar zona abierta pita armado">
+<h3>La central no arma</h3>
+<p><b>Síntomas:</b> Al intentar armar, la central pita, muestra una zona abierta o se niega a armar; o arma y se dispara enseguida.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Mirar qué zona muestra abierta en el teclado y comprobar si esa puerta o ventana está realmente cerrada.</li>
+<li>Comprobar si hay alguna zona anulada (bypass) o en fallo que impide el armado forzado.</li>
+<li>Revisar el estado de los detectores de esa zona: tamper abierto, detector caído o con la tapa suelta.</li>
+<li>Comprobar los retardos de entrada/salida programados y que el usuario tiene permiso para armar esa partición.</li>
+<li>Si arma y se dispara al salir: revisar el retardo de salida (puede ser demasiado corto) y si hay un detector en el recorrido de salida que no sea seguidor.</li>
+<li>Revisar el registro de eventos de la central: qué zona disparó en el último intento.</li>
+</ol>
+<p><b>Solución:</b> Cerrar la zona abierta, quitar anulaciones que no procedan, fijar el detector con tamper abierto y ajustar el retardo de salida. Si una zona está en fallo, repararla o anularla temporalmente solo con consigna y parte.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si el fallo es de placa, de bus o de un expansor; si varias zonas fallan a la vez; o si la central no responde a ningún intento de armado.</p>
+</div>
+</section>
+
+<section class="card" id="p27" data-tab="incidencias" data-search="incidencias resolución averías zona alarma detector tamper supervisión RF">
+<h2>27 · Incidencias de zonas y detectores</h2>
+<div class="inc" data-kw="alarma sin motivo falsa alarma zona dispara sola detector">
+<h3>Una zona da alarma sin motivo</h3>
+<p><b>Síntomas:</b> La misma zona dispara alarmas repetidas sin intrusión: de noche, con viento, con calor o a horas fijas.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Anotar la hora y la frecuencia: si es siempre a la misma hora, sospecha de sol, calefacción o un aparato que se enciende.</li>
+<li>Revisar el detector: orientación, lente sucia o rayada, insectos dentro, corrientes de aire, radiador o ventana con sol directo en su campo.</li>
+<li>En contactos magnéticos: comprobar la alineación imán-contacto, la holgura de la puerta o ventana y que el imán no se ha movido.</li>
+<li>En detectores de exterior: lluvia, animales, vegetación que se mueve y estanqueidad de la carcasa.</li>
+<li>Comprobar la sensibilidad programada y el tipo de zona (instantánea, seguidora, 24 h) y si el detector es el adecuado para ese ambiente.</li>
+<li>Revisar el cableado de la zona: conexiones flojas, resistencia EOL correcta y humedad en las cajas.</li>
+</ol>
+<p><b>Solución:</b> Reorientar o reubicar el detector, limpiar la lente, ajustar la sensibilidad, fijar el imán o cambiar el detector por uno adecuado (antimascota, anti-enmascaramiento, exterior). Anotar la repetición en el parte: si se repite, no es casualidad.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si el detector es nuevo y sigue disparando tras reubicarlo y ajustar la sensibilidad; si el fallo es del cableado empotrado; o si la zona es de un establecimiento obligado y genera falsas alarmas a la CRA.</p>
+</div>
+<div class="inc" data-kw="zona no detecta no dispara no responde detector">
+<h3>Una zona no detecta</h3>
+<p><b>Síntomas:</b> Al pasar por delante del detector o abrir la puerta, la zona no se activa ni en prueba; la central no registra el evento.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Hacer la prueba andando por el campo del detector y mirando el LED del propio detector: si no se enciende, el problema es del detector o de su alimentación.</li>
+<li>Comprobar que la zona no está anulada (bypass) ni asignada a una partición distinta de la que se está probando.</li>
+<li>Revisar el cableado y la resistencia EOL de esa zona, y que la zona está dada de alta en la programación (tipo y partición correctos).</li>
+<li>En detectores radio: comprobar pila, supervisión y distancia al receptor o al hub; probar acercando el detector.</li>
+<li>En PIR: comprobar que no está tapado, pintado o con la lente puesta al revés, y que la altura de montaje es la del fabricante.</li>
+<li>Probar con otro detector en esa misma zona para descartar que el fallo sea de la entrada de la central.</li>
+</ol>
+<p><b>Solución:</b> Sustituir la pila, reponer la zona en la programación, corregir el cableado o la EOL, o sustituir el detector si no responde al test. Repetir la prueba zona por zona antes de cerrar el parte.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si la entrada de la central no responde con ningún detector; si fallan varias zonas a la vez; o si es una zona de un grado 3 con exigencias de supervisión.</p>
+</div>
+<div class="inc" data-kw="tamper sabotaje permanente tapa abierta manipulación">
+<h3>Sabotaje permanente (tamper)</h3>
+<p><b>Síntomas:</b> La central muestra tamper o sabotaje constante en la propia central, un teclado, un detector o la sirena, aunque todo parezca cerrado.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Identificar qué elemento reporta el tamper: la central indica la zona o el dispositivo en el registro de eventos.</li>
+<li>Abrir y cerrar la tapa de ese elemento: comprobar que el microinterruptor de tamper hace contacto y que la tapa asienta bien.</li>
+<li>Revisar tornillos, bases y fijaciones: una base floja o un detector caído deja el tamper abierto.</li>
+<li>En sirenas de exterior: comprobar la tapa, la base y el cableado del circuito antisabotaje, y que no ha entrado agua.</li>
+<li>Comprobar el cableado del circuito de tamper: continuidad, conexiones y que no haya un puente o una resistencia mal puesta.</li>
+<li>En radio: comprobar que el tamper no es un aviso de manipulación real (dispositivo desmontado).</li>
+</ol>
+<p><b>Solución:</b> Fijar la base, apretar tornillos, reponer el microinterruptor o el cable dañado y comprobar que el tamper se restaura (TR) al cerrar. Si el tamper es real (manipulación), tratarlo como posible intrusión y avisar según consigna.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si el tamper no se restaura tras fijar el elemento; si el circuito antisabotaje está dañado en la placa; o si hay indicios de manipulación real.</p>
+</div>
+<div class="inc" data-kw="supervisión RF radio fallo detector inalámbrico pila">
+<h3>Detector con fallo de supervisión RF</h3>
+<p><b>Síntomas:</b> Entra un fallo de supervisión de un detector inalámbrico: la central no recibe su señal periódica, o el detector aparece como no supervisado.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Comprobar la pila del detector: es la causa más habitual; sustituirla y comprobar que vuelve la supervisión.</li>
+<li>Comprobar la distancia y los obstáculos entre el detector y el hub o receptor (muros, metal, espejos, ascensores).</li>
+<li>Buscar interferencias: otros equipos radio en la misma banda, inhibidores o dispositivos que emiten en 868 MHz.</li>
+<li>Comprobar si el detector se ha movido de sitio o si ha cambiado algo en el local (una reforma, una estantería metálica nueva).</li>
+<li>Revisar la intensidad de señal que muestra el software o el hub para ese detector, si la marca la da.</li>
+<li>Probar a dar de baja y de alta el detector, y si se puede, añadir un repetidor (ReX, expansor radio) entre el detector y el hub.</li>
+</ol>
+<p><b>Solución:</b> Sustituir la pila, reubicar el detector o el repetidor, y confirmar que la supervisión vuelve y se mantiene al menos un ciclo de test. Registrar el cambio de pila con su fecha.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si varios detectores pierden la supervisión a la vez (posible fallo del receptor o del hub); si hay indicios de inhibición intencionada; o si la distancia no se puede salvar sin obra.</p>
+</div>
+</section>
+
+<section class="card" id="p28" data-tab="incidencias" data-search="incidencias resolución averías batería sirena teclado alimentación">
+<h2>28 · Incidencias de alimentación, sirena y teclado</h2>
+<div class="inc" data-kw="batería baja 302 fallo alimentación 301 sin luz AC">
+<h3>Batería baja o fallo de alimentación</h3>
+<p><b>Síntomas:</b> Entran eventos 301 (pérdida de AC) o 302 (batería baja), o la central se apaga al cortar la luz; el teclado muestra fallo de alimentación.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Comprobar si hay luz en el local: si es un corte general, la central debe aguantar con batería y el fallo es transitorio.</li>
+<li>Revisar el transformador y el enchufe de la central: que esté conectado, con tensión de salida correcta y fusible bien.</li>
+<li>Medir la tensión de la batería en carga y sin carga, y su fecha: una batería con más de 3-5 años (según fabricante) suele estar agotada.</li>
+<li>Comprobar que el cargador de la central carga: con AC presente, la tensión en bornes debe subir; si no sube, el cargador o la placa fallan.</li>
+<li>Revisar el consumo: detectores o módulos añadidos que sobrecargan la fuente y descargan la batería.</li>
+<li>Hacer el test de batería de la central (evento 309 si no lo pasa).</li>
+</ol>
+<p><b>Solución:</b> Sustituir la batería por una de igual tensión y capacidad (típico 12 V 7 Ah en panel cableado), reponer el fusible o el transformador si fallan, y comprobar que tras el cambio desaparecen los eventos 301/302.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si la placa no carga la batería nueva; si la central se apaga con batería nueva al cortar la AC; o si el fallo de alimentación afecta a varios equipos.</p>
+</div>
+<div class="inc" data-kw="sirena no suena suena sola sin motivo">
+<h3>Sirena que no suena o suena sin motivo</h3>
+<p><b>Síntomas:</b> En una alarma real la sirena no suena, o suena sola sin que haya alarma ni evento en la CRA.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Probar la sirena desde el test de la central: si no suena en el test, el problema es de sirena, cable o salida.</li>
+<li>Comprobar el fusible de sirena y la salida programable (PGM) que la activa, y que la sirena está asignada a la partición correcta.</li>
+<li>Revisar el cableado hasta la sirena: continuidad, conexiones y que no haya humedad en la sirena exterior.</li>
+<li>Si suena sin motivo: revisar si hay un evento de pánico, tamper o fallo que la activa, y el tiempo de sirena programado.</li>
+<li>Comprobar la alimentación de la sirena exterior: muchas llevan su propia batería, que también se agota y hay que sustituir.</li>
+<li>Verificar la ordenanza local: el tiempo de sirena programado debe respetarla (habitual 3-5 min).</li>
+</ol>
+<p><b>Solución:</b> Sustituir el fusible, la sirena o su batería, corregir la salida PGM y probar la sirena real al final de la intervención. Si sonaba sin motivo por una zona en fallo, resolver primero la zona.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si la salida de la central no da tensión con ninguna sirena; si la sirena exterior está dañada por agua o vandalismo; o si la instalación debe cumplir una ordenanza concreta y no se puede ajustar.</p>
+</div>
+<div class="inc" data-kw="teclado sin luz no responde display blanco">
+<h3>Teclado sin luz o sin respuesta</h3>
+<p><b>Síntomas:</b> El teclado no se ilumina, no responde a las teclas o muestra el display en blanco; la central puede seguir funcionando.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Comprobar que la central tiene alimentación: si la central está caída, el teclado también lo está.</li>
+<li>Revisar el cableado o bus del teclado: conexiones en la central y en el teclado, y que no haya un cable cortado o suelto.</li>
+<li>En teclados radio: comprobar pilas y supervisión, y acercar el teclado al hub o receptor.</li>
+<li>Probar con otro teclado en el mismo bus o puerto para descartar que el fallo sea del teclado o de la central.</li>
+<li>Comprobar la dirección del teclado en el bus (algunas marcas direccionan cada teclado) y que no haya dos teclados con la misma dirección.</li>
+<li>Si el teclado responde pero no acepta el código: comprobar que el código es el correcto y que el usuario tiene permiso en esa partición.</li>
+</ol>
+<p><b>Solución:</b> Reponer el cable o la conexión, cambiar las pilas, corregir la dirección del bus o sustituir el teclado. Dejar un teclado operativo antes de irse: el cliente debe poder armar y desarmar.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si el bus de la central no responde con ningún teclado; si la placa tiene la salida de bus dañada; o si no hay teclado de repuesto y el cliente se queda sin poder operar la alarma.</p>
+</div>
+</section>
+
+<section class="card" id="p29" data-tab="incidencias" data-search="incidencias resolución averías grabador cámara imagen graba acceso remoto">
+<h2>29 · Incidencias de grabadores</h2>
+<div class="inc" data-kw="grabador sin imagen cámara negro sin señal pérdida vídeo">
+<h3>Grabador sin imagen en una cámara</h3>
+<p><b>Síntomas:</b> Una cámara se ve en negro, con &#x27;sin señal&#x27; o &#x27;pérdida de vídeo&#x27; en el monitor o en la app; el resto de cámaras se ven bien.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Comprobar si la cámara tiene alimentación: LED, infrarrojos de noche, o si es PoE, que el puerto del switch o del NVR le da corriente.</li>
+<li>Revisar el cable: en coaxial, el BNC y que el formato (TVI/CVI/AHD/CVBS) sea el que acepta ese canal; en IP, el cable de red y el conector.</li>
+<li>En IP: comprobar la IP de la cámara, que responde a ping y que el usuario y la contraseña del grabador coinciden con los de la cámara.</li>
+<li>Comprobar en el grabador que el canal está habilitado y con el protocolo correcto (nativo u ONVIF, puerto 80).</li>
+<li>Probar la cámara en otro canal o puerto del grabador para descartar que el fallo sea del canal.</li>
+<li>Si la cámara es nueva o se actualizó el firmware: comprobar compatibilidad de códec y de resolución con el grabador.</li>
+</ol>
+<p><b>Solución:</b> Reponer el cable o el conector, corregir la IP o la contraseña, cambiar el canal o sustituir la cámara si no responde en ningún canal. Verificar la imagen de día y con los infrarrojos de noche.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si fallan varias cámaras a la vez (posible fallo del grabador, del switch PoE o de la fuente); si el cableado está empotrado y dañado; o si es una cámara de verificación de alarma de la CRA.</p>
+</div>
+<div class="inc" data-kw="grabador no graba sin disco error disco calendario">
+<h3>Grabador que no graba</h3>
+<p><b>Síntomas:</b> El grabador muestra imagen en directo pero no graba, no guarda las horas pedidas o dice &#x27;sin disco&#x27; o &#x27;error de disco&#x27;.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Comprobar el estado del disco en el menú del grabador: si aparece, si está inicializado y si tiene espacio libre.</li>
+<li>Revisar el calendario de grabación: que el horario y el tipo (continua, por movimiento, por evento) sean los que se pidieron.</li>
+<li>Comprobar la fecha y hora del grabador: con la hora mal puesta, las grabaciones no aparecen donde se buscan.</li>
+<li>En grabación por movimiento: comprobar la detección, la sensibilidad y la máscara de la cámara; probar andando delante de ella.</li>
+<li>Escuchar el disco: ruidos repetidos o clics indican disco dañado; revisar también el aviso de error de disco y la sobrescritura activada.</li>
+<li>Comprobar que el disco es específico para videovigilancia y que su capacidad da los días de retención pedidos.</li>
+</ol>
+<p><b>Solución:</b> Inicializar o formatear el disco desde el grabador, corregir el calendario y la hora (NTP), ajustar la detección por movimiento y, si el disco está dañado, sustituirlo por uno de videovigilancia. Comprobar después que graba y que se puede reproducir.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si el grabador no reconoce ningún disco nuevo; si el fallo es de la placa o de la fuente del grabador; o si hay que recuperar grabaciones para una investigación.</p>
+</div>
+<div class="inc" data-kw="grabador sin acceso remoto app no conecta P2P Hik-Connect DMSS">
+<h3>Grabador sin acceso remoto</h3>
+<p><b>Síntomas:</b> El grabador se ve en local pero no desde la app o el cliente de PC fuera de la red; o la nube P2P aparece como desconectada.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Comprobar en local que el grabador tiene IP, puerta de enlace y DNS correctos, y que responde a ping desde la red.</li>
+<li>Comprobar que la nube P2P está activada (Hik-Connect, DMSS, etc.) y que el equipo está vinculado a la cuenta correcta del cliente.</li>
+<li>Revisar el router: que tiene internet, que no ha cambiado la contraseña del Wi-Fi y que no hay un bloqueo nuevo.</li>
+<li>Si el acceso es por IP/dominio directo: comprobar los puertos (80, 8000, 37777 según marca), la IP pública y si hay doble NAT o CGNAT del operador.</li>
+<li>Comprobar el usuario y la contraseña del acceso remoto, y que ese usuario tiene permiso de visualización.</li>
+<li>Probar desde otra red (datos móviles) para descartar que el problema sea de la red desde la que se mira.</li>
+</ol>
+<p><b>Solución:</b> Corregir la red o el DNS, reactivar y revincular la nube P2P, o usar VPN (WireGuard, Tailscale o la del router) en vez de abrir puertos. Nunca dejar abiertos a Internet los puertos 80, 8000 o 37777.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si el grabador no sale a internet con ninguna configuración; si el operador aplica CGNAT y no hay P2P; o si hay que cambiar el router del cliente.</p>
+</div>
+</section>
+
+<section class="card" id="p30" data-tab="incidencias" data-search="incidencias resolución averías PCI avería detector fallo lazo incendios">
+<h2>30 · Incidencias de PCI</h2>
+<div class="inc" data-kw="PCI avería incendio lazo fallo central incendios">
+<h3>PCI en avería</h3>
+<p><b>Síntomas:</b> La central de incendios muestra avería general, fallo de lazo, fallo de alimentación o avería de sirenas; puede haber zumbador sonando.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Leer el display de la central: qué avería indica exactamente (lazo, alimentación, sirena, transmisión, punto concreto).</li>
+<li>Comprobar la alimentación: AC presente, batería y cargador, como en intrusión; una PCI sin batería es una avería grave.</li>
+<li>Si es fallo de lazo: revisar el lazo indicado (cortocircuito, circuito abierto, punto con fallo) y el último punto que responde en el lazo.</li>
+<li>Comprobar las sirenas y sus circuitos: fusible, cableado y que no haya una sirena en cortocircuito.</li>
+<li>Si es avería de transmisión a la CRA: aplicar el protocolo de fallo de comunicación (sección 23) para la vía de PCI.</li>
+<li>No silenciar la avería sin anotarla: la avería debe quedar registrada y con parte, aunque el zumbador se pueda silenciar (nivel de acceso 1).</li>
+</ol>
+<p><b>Solución:</b> Reponer el punto o el tramo de lazo en fallo, sustituir la batería o el fusible, y comprobar que la avería se restaura en el display. Dejar la central sin averías activas antes de irse.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si la avería es de la placa o del lazo y no se localiza el punto; si la instalación es de un edificio con ocupación y la PCI debe quedar operativa; o si hay que avisar a bomberos según la consigna.</p>
+</div>
+<div class="inc" data-kw="PCI detector fallo punto lazo sucio">
+<h3>PCI con detector en fallo</h3>
+<p><b>Síntomas:</b> La central PCI marca un detector o pulsador en fallo: sucio, sin comunicación en el lazo o con la base mal puesta.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Identificar el punto exacto en el display (dirección del lazo y etiqueta) y su ubicación en el plano de la instalación.</li>
+<li>Sacar el detector de su base y volver a ponerlo: comprobar que la base hace buen contacto y que no hay pines doblados.</li>
+<li>Limpiar el detector (polvo, insectos, suciedad en la cámara de humo) y comprobar su fecha de caducidad.</li>
+<li>Comprobar el lazo: que el punto responde al test de la central y que el lazo no tiene otros puntos en fallo.</li>
+<li>Si es un pulsador: comprobar que no está activado a medias y que el cristal o la tapa están bien.</li>
+<li>Hacer el test del punto desde la central y comprobar que pasa a estado normal y que su evento llega a la CRA si está transmitido.</li>
+</ol>
+<p><b>Solución:</b> Limpiar o sustituir el detector por uno igual (misma referencia y protocolo de lazo), reponer la base si está dañada y hacer el test del punto. Si el detector estaba caducado, anotarlo para el plan de sustitución.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si fallan varios puntos del mismo lazo (posible fallo del lazo o de la placa); si el detector es de un sistema de extinción o de evacuación; o si no hay repuesto de la misma referencia.</p>
+</div>
+</section>
+
+<section class="card" id="p31" data-tab="incidencias" data-search="incidencias resolución averías falsas alarmas repetidas patrón">
+<h2>31 · Falsas alarmas repetidas</h2>
+<div class="inc" data-kw="falsas alarmas repetidas siempre misma zona">
+<h3>Falsas alarmas repetidas</h3>
+<p><b>Síntomas:</b> La misma instalación genera alarmas repetidas a la CRA sin intrusión real: varias en una semana o siempre en las mismas circunstancias.</p>
+<p><b>Qué revisar, en orden:</b></p><ol>
+<li>Sacar el listado de eventos de la CRA: qué zona, a qué hora y con qué frecuencia. Buscar el patrón antes de tocar nada.</li>
+<li>Revisar cada zona que dispara con la guía de &#x27;zona da alarma sin motivo&#x27; y &#x27;zona no detecta&#x27;: detectores, cableado, sensibilidad y ambiente.</li>
+<li>Comprobar la programación: retardos de entrada demasiado cortos, zonas 24 h mal tipificadas, anulaciones que no se quitaron.</li>
+<li>Revisar la comunicación: un test o un evento que se repite por reintentos puede parecer una alarma repetida.</li>
+<li>Hablar con el cliente: qué hace antes de cada alarma (mascota nueva, obra, ventana abierta, calefacción) y si desarma a tiempo.</li>
+<li>Comprobar la verificación: si hay vídeo o PIRCAM, revisar las imágenes de cada salto para ver qué lo causó.</li>
+</ol>
+<p><b>Solución:</b> Corregir la causa (reubicar o sustituir el detector, ajustar retardos y sensibilidad, formar al cliente) y dejar la instalación en observación con un plazo. Anotar cada falsa alarma en el parte con su causa.</p>
+<p><b>Cuándo escalar a mantenimiento / instalador:</b> Si las falsas alarmas siguen tras corregir la causa; si la CRA o el cliente piden un informe técnico; o si hay que cambiar detectores o la programación de forma amplia.</p>
+</div>
+</section>
 <div id="nores" class="hidden">Sin resultados para esa búsqueda. Prueba con otra marca, modelo o puerto.</div>
 </main>
-<footer>Guía Alarmas CRA v1.4 — uso offline, por pestañas, con fotos. Los puertos son valores por defecto de fábrica; en centrales, la IP y el puerto del receptor los facilita siempre la CRA.</footer>
+<footer>Guía Alarmas CRA v1.6 — uso offline, por pestañas, con fotos. Los puertos son valores por defecto de fábrica; en centrales, la IP y el puerto del receptor los facilita siempre la CRA.</footer>
 <div id="zoom"><img id="zoomimg" alt="Imagen ampliada"></div>
 <script>
 var q=document.getElementById('q'),c=document.getElementById('count'),nores=document.getElementById('nores');
@@ -748,5 +1163,154 @@ applyView();
 
 document.querySelectorAll('figure img').forEach(function(im){im.addEventListener('click',function(){document.getElementById('zoomimg').src=im.src;document.getElementById('zoom').classList.add('open');});});
 document.getElementById('zoom').addEventListener('click',function(){this.classList.remove('open');});
+
+/* --- Checklist v1.6: casillas guardadas en el teléfono --- */
+(function(){
+  var boxes=Array.prototype.slice.call(document.querySelectorAll('.chk input[type=checkbox]'));
+  var altaBoxes=Array.prototype.slice.call(document.querySelectorAll('#p24 .chk input[type=checkbox]'));
+  var countEl=document.getElementById('chkcount');
+  function updateCount(){
+    if(!countEl)return;
+    var done=altaBoxes.filter(function(b){return b.checked;}).length;
+    countEl.textContent=done+' de '+altaBoxes.length+' puntos del alta marcados';
+  }
+  try{
+    var saved=JSON.parse(localStorage.getItem('cra16chk')||'[]');
+    boxes.forEach(function(b,i){if(saved[i])b.checked=true;});
+  }catch(e){}
+  updateCount();
+  boxes.forEach(function(b,i){
+    b.addEventListener('change',function(){
+      try{localStorage.setItem('cra16chk',JSON.stringify(boxes.map(function(x){return x.checked;})));}catch(e){}
+      updateCount();
+    });
+  });
+  var rb=document.getElementById('chkreset');
+  if(rb)rb.addEventListener('click',function(){
+    boxes.forEach(function(b){b.checked=false;});
+    try{localStorage.removeItem('cra16chk');}catch(e){}
+    updateCount();
+  });
+})();
+
+/* --- Lector de eventos v1.6 --- */
+var EV_SIA={"BA": {"evento": "Alarma de intrusión por zona (genérica)", "sia": ["BA", "BR"], "cid": ["130"], "signif": "Alarma de robo en una zona", "pri": "Alta", "accion": "Verificar (doble señal si la hay, vídeo si está disponible), llamar al cliente, avisar a policía si se confirma o según consigna", "causa": "Intrusión real, detector mal ajustado, mascota, corriente de aire, vibración", "revisar": "Detector de esa zona (PIR, contacto, volumétrico): orientación, sensibilidad, lentes, suciedad; cableado y conexiones; zona bien definida en la central"}, "BR": {"evento": "Alarma de intrusión por zona (genérica)", "sia": ["BA", "BR"], "cid": ["130"], "signif": "Alarma de robo en una zona", "pri": "Alta", "accion": "Verificar (doble señal si la hay, vídeo si está disponible), llamar al cliente, avisar a policía si se confirma o según consigna", "causa": "Intrusión real, detector mal ajustado, mascota, corriente de aire, vibración", "revisar": "Detector de esa zona (PIR, contacto, volumétrico): orientación, sensibilidad, lentes, suciedad; cableado y conexiones; zona bien definida en la central"}, "PA": {"evento": "Alarma de pánico", "sia": ["PA", "PR"], "cid": ["120"], "signif": "Alarma de pánico (botón, mando o tecla)", "pri": "Alta", "accion": "Avisar a policía según consigna (normalmente sin llamar antes al cliente si es pánico silencioso); seguir el protocolo de la CRA", "causa": "Pulsación accidental, botón deteriorado, mando con pila baja que se dispara", "revisar": "Botón/mando: pila, contactos, ubicación; si fue accidental, registrarlo y revisar la consigna con el cliente"}, "PR": {"evento": "Alarma de pánico", "sia": ["PA", "PR"], "cid": ["120"], "signif": "Alarma de pánico (botón, mando o tecla)", "pri": "Alta", "accion": "Avisar a policía según consigna (normalmente sin llamar antes al cliente si es pánico silencioso); seguir el protocolo de la CRA", "causa": "Pulsación accidental, botón deteriorado, mando con pila baja que se dispara", "revisar": "Botón/mando: pila, contactos, ubicación; si fue accidental, registrarlo y revisar la consigna con el cliente"}, "HA": {"evento": "Coacción (duress)", "sia": ["HA"], "cid": ["121"], "signif": "Desarmado con código de coacción: el cliente desarma bajo amenaza", "pri": "Alta", "accion": "Tratar como atraco: avisar a policía según consigna, sin alertar al intruso; no llamar al cliente", "causa": "Código de coacción usado por error, cliente que confunde el código", "revisar": "Código de coacción programado y distinto del normal, formación al cliente, comprobar que la central lo reporta como coacción y no como desarmado normal"}, "FA": {"evento": "Incendio", "sia": ["FA", "FR"], "cid": ["110"], "signif": "Alarma de fuego", "pri": "Alta", "accion": "Avisar a bomberos según consigna, verificar si hay humo/llama; no rearmar desde la CRA", "causa": "Incendio real, detector de humo sucio o caducado, vapor/cocina, detector mal ubicado", "revisar": "Detector de humo/calor: limpieza, fecha de caducidad, ubicación (cocina, baño), cableado y base; ver la sección PCI de la guía"}, "FR": {"evento": "Incendio", "sia": ["FA", "FR"], "cid": ["110"], "signif": "Alarma de fuego", "pri": "Alta", "accion": "Avisar a bomberos según consigna, verificar si hay humo/llama; no rearmar desde la CRA", "causa": "Incendio real, detector de humo sucio o caducado, vapor/cocina, detector mal ubicado", "revisar": "Detector de humo/calor: limpieza, fecha de caducidad, ubicación (cocina, baño), cableado y base; ver la sección PCI de la guía"}, "TA": {"evento": "Sabotaje / tamper", "sia": ["TA", "TR"], "cid": ["137"], "signif": "Tamper: apertura de tapa, arrancado de la base o manipulación", "pri": "Alta", "accion": "Verificar, llamar al cliente; si hay intrusión, avisar según consigna", "causa": "Tapa mal cerrada, tornillo flojo, detector caído, manipulación real", "revisar": "Tamper de la central, teclados, detectores y sirena: tapas bien cerradas, tornillos, bases fijadas, cableado del circuito antisabotaje"}, "TR": {"evento": "Sabotaje / tamper", "sia": ["TA", "TR"], "cid": ["137"], "signif": "Tamper: apertura de tapa, arrancado de la base o manipulación", "pri": "Alta", "accion": "Verificar, llamar al cliente; si hay intrusión, avisar según consigna", "causa": "Tapa mal cerrada, tornillo flojo, detector caído, manipulación real", "revisar": "Tamper de la central, teclados, detectores y sirena: tapas bien cerradas, tornillos, bases fijadas, cableado del circuito antisabotaje"}, "AT": {"evento": "Fallo de alimentación AC", "sia": ["AT", "AR"], "cid": ["301"], "signif": "Pérdida de corriente alterna (la central pasa a batería)", "pri": "Media", "accion": "Registrar; si dura, avisar al cliente; si es general, valorar aviso a mantenimiento", "causa": "Corte de luz en el local, enchufe o transformador desconectado, fusible", "revisar": "Alimentación de la central, transformador, fusible, enchufe, tensión de salida"}, "AR": {"evento": "Fallo de alimentación AC", "sia": ["AT", "AR"], "cid": ["301"], "signif": "Pérdida de corriente alterna (la central pasa a batería)", "pri": "Media", "accion": "Registrar; si dura, avisar al cliente; si es general, valorar aviso a mantenimiento", "causa": "Corte de luz en el local, enchufe o transformador desconectado, fusible", "revisar": "Alimentación de la central, transformador, fusible, enchufe, tensión de salida"}, "YT": {"evento": "Batería baja del sistema", "sia": ["YT", "YR"], "cid": ["302"], "signif": "Batería de la central baja", "pri": "Media", "accion": "Registrar y dar parte a mantenimiento para sustituirla", "causa": "Batería agotada o caducada, central sin AC durante horas, cargador defectuoso", "revisar": "Tensión de la batería en carga y sin carga, fecha de la batería, cargador de la central; sustituir si no mantiene la carga"}, "YR": {"evento": "Batería baja del sistema", "sia": ["YT", "YR"], "cid": ["302"], "signif": "Batería de la central baja", "pri": "Media", "accion": "Registrar y dar parte a mantenimiento para sustituirla", "causa": "Batería agotada o caducada, central sin AC durante horas, cargador defectuoso", "revisar": "Tensión de la batería en carga y sin carga, fecha de la batería, cargador de la central; sustituir si no mantiene la carga"}, "CL": {"evento": "Armado / desarmado por usuario", "sia": ["CL", "OP"], "cid": ["401"], "signif": "Armado (CL) o desarmado (OP) por un usuario concreto", "pri": "Baja", "accion": "Solo registrar (salvo fuera de horario o por usuario no esperado: entonces verificar según consigna)", "causa": "Uso normal", "revisar": "Nada, salvo que el horario o el usuario no cuadren: revisar calendario y códigos de usuario"}, "OP": {"evento": "Armado / desarmado por usuario", "sia": ["CL", "OP"], "cid": ["401"], "signif": "Armado (CL) o desarmado (OP) por un usuario concreto", "pri": "Baja", "accion": "Solo registrar (salvo fuera de horario o por usuario no esperado: entonces verificar según consigna)", "causa": "Uso normal", "revisar": "Nada, salvo que el horario o el usuario no cuadren: revisar calendario y códigos de usuario"}, "CA": {"evento": "Armado / desarmado automático", "sia": ["CA", "OA"], "cid": ["403"], "signif": "Armado/desarmado por horario automático", "pri": "Baja", "accion": "Solo registrar; si no se produce, revisar calendario", "causa": "Calendario mal programado, festivo no contemplado, hora de la central mal", "revisar": "Calendario y horarios de la central, hora/fecha, festivos"}, "OA": {"evento": "Armado / desarmado automático", "sia": ["CA", "OA"], "cid": ["403"], "signif": "Armado/desarmado por horario automático", "pri": "Baja", "accion": "Solo registrar; si no se produce, revisar calendario", "causa": "Calendario mal programado, festivo no contemplado, hora de la central mal", "revisar": "Calendario y horarios de la central, hora/fecha, festivos"}, "BB": {"evento": "Anulación de zona (bypass)", "sia": ["BB", "BU"], "cid": ["570"], "signif": "Una zona queda anulada (bypass)", "pri": "Media", "accion": "Registrar; verificar que la anulación es intencionada y temporal; si es zona crítica, avisar", "causa": "Anulación manual por el cliente, zona con fallo que se anula para poder armar", "revisar": "Qué zona se anuló y por qué, detector de esa zona, quitar la anulación cuando se repare"}, "BU": {"evento": "Anulación de zona (bypass)", "sia": ["BB", "BU"], "cid": ["570"], "signif": "Una zona queda anulada (bypass)", "pri": "Media", "accion": "Registrar; verificar que la anulación es intencionada y temporal; si es zona crítica, avisar", "causa": "Anulación manual por el cliente, zona con fallo que se anula para poder armar", "revisar": "Qué zona se anuló y por qué, detector de esa zona, quitar la anulación cuando se repare"}, "RP": {"evento": "Test periódico", "sia": ["RP"], "cid": ["602"], "signif": "Prueba periódica automática (latido de supervisión)", "pri": "Baja", "accion": "Solo registrar; si falta, aplicar el protocolo de fallo de comunicación (sección 2)", "causa": "La central no envía el test a tiempo, comunicación caída", "revisar": "Comunicación (sección 2), intervalo de test programado en la central"}};
+var EV_CID={"130": {"evento": "Alarma de intrusión por zona (genérica)", "sia": ["BA", "BR"], "cid": ["130"], "signif": "Alarma de robo en una zona", "pri": "Alta", "accion": "Verificar (doble señal si la hay, vídeo si está disponible), llamar al cliente, avisar a policía si se confirma o según consigna", "causa": "Intrusión real, detector mal ajustado, mascota, corriente de aire, vibración", "revisar": "Detector de esa zona (PIR, contacto, volumétrico): orientación, sensibilidad, lentes, suciedad; cableado y conexiones; zona bien definida en la central"}, "131": {"evento": "Alarma perimetral", "sia": ["BA", "BR"], "cid": ["131"], "signif": "Alarma en zona de perímetro (puertas, ventanas, valla)", "pri": "Alta", "accion": "Como la anterior; comprobar si es perímetro exterior o interior", "causa": "Contacto magnético desalineado, imán flojo, puerta/ventana que no cierra bien, detector exterior por lluvia o animales", "revisar": "Alineación imán-contacto y distancia, holgura de la puerta/ventana, estanqueidad del detector exterior, cableado del perímetro"}, "132": {"evento": "Alarma interior", "sia": ["BA", "BR"], "cid": ["132"], "signif": "Alarma en zona interior", "pri": "Alta", "accion": "Como la anterior", "causa": "PIR con campo de visión obstruido o con fuentes de calor (radiador, sol directo), mascotas", "revisar": "Ubicación y orientación del PIR, fuentes de calor en su campo, sensibilidad, lentes, modo mascota si procede"}, "133": {"evento": "Alarma 24 horas", "sia": ["BA", "BR"], "cid": ["133"], "signif": "Alarma en zona 24 h (siempre activa, p. ej. caja fuerte, almacén)", "pri": "Alta", "accion": "Verificar y avisar según consigna; no depende del armado", "causa": "Zona 24 h disparada por uso legítimo no comunicado, detector defectuoso", "revisar": "Tipo de zona programado (24 h), detector asignado, avisar al cliente de que esa zona no se desarma con el resto"}, "134": {"evento": "Entrada/salida con retardo", "sia": ["BA", "BR"], "cid": ["134"], "signif": "Alarma en zona de entrada/salida (puerta principal con retardo)", "pri": "Alta", "accion": "Verificar; si es al entrar, comprobar que el cliente desarmó a tiempo", "causa": "Retardo de entrada demasiado corto, teclado lejos de la puerta, cliente que no desarma", "revisar": "Tiempos de retardo de entrada/salida programados, ubicación del teclado, código de usuario, avisar al cliente del tiempo disponible"}, "120": {"evento": "Alarma de pánico", "sia": ["PA", "PR"], "cid": ["120"], "signif": "Alarma de pánico (botón, mando o tecla)", "pri": "Alta", "accion": "Avisar a policía según consigna (normalmente sin llamar antes al cliente si es pánico silencioso); seguir el protocolo de la CRA", "causa": "Pulsación accidental, botón deteriorado, mando con pila baja que se dispara", "revisar": "Botón/mando: pila, contactos, ubicación; si fue accidental, registrarlo y revisar la consigna con el cliente"}, "121": {"evento": "Coacción (duress)", "sia": ["HA"], "cid": ["121"], "signif": "Desarmado con código de coacción: el cliente desarma bajo amenaza", "pri": "Alta", "accion": "Tratar como atraco: avisar a policía según consigna, sin alertar al intruso; no llamar al cliente", "causa": "Código de coacción usado por error, cliente que confunde el código", "revisar": "Código de coacción programado y distinto del normal, formación al cliente, comprobar que la central lo reporta como coacción y no como desarmado normal"}, "122": {"evento": "Pánico silencioso / audible", "sia": ["PA", "PR"], "cid": ["122", "123"], "signif": "Pánico silencioso (122) o audible (123)", "pri": "Alta", "accion": "Silencioso: como pánico. Audible: sirena, verificar y avisar según consigna", "causa": "Igual que pánico", "revisar": "Igual que pánico; comprobar si el pánico es silencioso o audible en la programación"}, "123": {"evento": "Pánico silencioso / audible", "sia": ["PA", "PR"], "cid": ["122", "123"], "signif": "Pánico silencioso (122) o audible (123)", "pri": "Alta", "accion": "Silencioso: como pánico. Audible: sirena, verificar y avisar según consigna", "causa": "Igual que pánico", "revisar": "Igual que pánico; comprobar si el pánico es silencioso o audible en la programación"}, "110": {"evento": "Incendio", "sia": ["FA", "FR"], "cid": ["110"], "signif": "Alarma de fuego", "pri": "Alta", "accion": "Avisar a bomberos según consigna, verificar si hay humo/llama; no rearmar desde la CRA", "causa": "Incendio real, detector de humo sucio o caducado, vapor/cocina, detector mal ubicado", "revisar": "Detector de humo/calor: limpieza, fecha de caducidad, ubicación (cocina, baño), cableado y base; ver la sección PCI de la guía"}, "111": {"evento": "Humo / combustión / calor", "sia": ["FA", "FR"], "cid": ["111", "112", "114"], "signif": "Humo (111), combustión (112), calor (114)", "pri": "Alta", "accion": "Como incendio", "causa": "Detector sucio, polvo, insectos, temperatura ambiente alta", "revisar": "Limpieza del detector, sustitución si está caducado, ubicación alejada de fuentes de vapor y calor"}, "112": {"evento": "Humo / combustión / calor", "sia": ["FA", "FR"], "cid": ["111", "112", "114"], "signif": "Humo (111), combustión (112), calor (114)", "pri": "Alta", "accion": "Como incendio", "causa": "Detector sucio, polvo, insectos, temperatura ambiente alta", "revisar": "Limpieza del detector, sustitución si está caducado, ubicación alejada de fuentes de vapor y calor"}, "114": {"evento": "Humo / combustión / calor", "sia": ["FA", "FR"], "cid": ["111", "112", "114"], "signif": "Humo (111), combustión (112), calor (114)", "pri": "Alta", "accion": "Como incendio", "causa": "Detector sucio, polvo, insectos, temperatura ambiente alta", "revisar": "Limpieza del detector, sustitución si está caducado, ubicación alejada de fuentes de vapor y calor"}, "118": {"evento": "Prealarma de incendio", "sia": ["FA", "FR"], "cid": ["118"], "signif": "Prealarma (aviso previo, no alarma plena)", "pri": "Media", "accion": "Registrar y avisar al cliente/mantenimiento; vigilar si se repite", "causa": "Detector al límite, suciedad incipiente", "revisar": "Limpieza y test del detector, revisar si la central lo trata como prealarma o como alarma"}, "137": {"evento": "Sabotaje / tamper", "sia": ["TA", "TR"], "cid": ["137"], "signif": "Tamper: apertura de tapa, arrancado de la base o manipulación", "pri": "Alta", "accion": "Verificar, llamar al cliente; si hay intrusión, avisar según consigna", "causa": "Tapa mal cerrada, tornillo flojo, detector caído, manipulación real", "revisar": "Tamper de la central, teclados, detectores y sirena: tapas bien cerradas, tornillos, bases fijadas, cableado del circuito antisabotaje"}, "383": {"evento": "Sabotaje de sensor", "sia": ["TA", "TR"], "cid": ["383"], "signif": "Tamper de un sensor concreto", "pri": "Alta", "accion": "Como sabotaje", "causa": "Sensor desmontado, pila o base suelta", "revisar": "El sensor indicado en el evento: base, tamper y fijación"}, "382": {"evento": "Fallo de sensor / circuito", "sia": [], "cid": ["382", "370"], "signif": "Fallo de sensor (382) o del circuito de protección (370)", "pri": "Media", "accion": "Registrar y dar parte a mantenimiento; si es zona de alarma, vigilar", "causa": "Sensor defectuoso, cable cortado, resistencia de fin de línea (EOL) mal, humedad", "revisar": "Cableado de la zona, resistencia EOL, conexiones, sustituir el sensor si falla el test"}, "370": {"evento": "Fallo de sensor / circuito", "sia": [], "cid": ["382", "370"], "signif": "Fallo de sensor (382) o del circuito de protección (370)", "pri": "Media", "accion": "Registrar y dar parte a mantenimiento; si es zona de alarma, vigilar", "causa": "Sensor defectuoso, cable cortado, resistencia de fin de línea (EOL) mal, humedad", "revisar": "Cableado de la zona, resistencia EOL, conexiones, sustituir el sensor si falla el test"}, "371": {"evento": "Circuito abierto / cortocircuito", "sia": [], "cid": ["371", "372"], "signif": "Circuito de protección abierto (371) o en cortocircuito (372)", "pri": "Media", "accion": "Registrar y dar parte a mantenimiento", "causa": "Cable cortado o pelado, conexión suelta, humedad, roedores", "revisar": "Continuidad del circuito, conexiones en central y detectores, resistencia EOL, tramo de cable dañado"}, "372": {"evento": "Circuito abierto / cortocircuito", "sia": [], "cid": ["371", "372"], "signif": "Circuito de protección abierto (371) o en cortocircuito (372)", "pri": "Media", "accion": "Registrar y dar parte a mantenimiento", "causa": "Cable cortado o pelado, conexión suelta, humedad, roedores", "revisar": "Continuidad del circuito, conexiones en central y detectores, resistencia EOL, tramo de cable dañado"}, "350": {"evento": "Fallo de comunicación", "sia": [], "cid": ["350"], "signif": "La central no consigue comunicar con la CRA", "pri": "Alta", "accion": "Seguir el protocolo de fallo de comunicación (sección 2); no es una falsa alarma, es una pérdida de supervisión", "causa": "SIM sin datos, Ethernet caída, IP/puerto mal, router, DNS, firmware (ver sección 2)", "revisar": "Ver sección 2 completa antes de tocar la instalación"}, "351": {"evento": "Fallo de Telco / fallo al comunicar", "sia": [], "cid": ["351", "354"], "signif": "Fallo de la línea telefónica (351) o fallo al comunicar (354)", "pri": "Alta", "accion": "Como fallo de comunicación", "causa": "Línea RTC cortada o sin tono, línea sustituida por VoIP sin adaptar, comunicador sin cobertura", "revisar": "Línea telefónica, adaptador VoIP, comunicador GSM/IP, cobertura y SIM"}, "354": {"evento": "Fallo de Telco / fallo al comunicar", "sia": [], "cid": ["351", "354"], "signif": "Fallo de la línea telefónica (351) o fallo al comunicar (354)", "pri": "Alta", "accion": "Como fallo de comunicación", "causa": "Línea RTC cortada o sin tono, línea sustituida por VoIP sin adaptar, comunicador sin cobertura", "revisar": "Línea telefónica, adaptador VoIP, comunicador GSM/IP, cobertura y SIM"}, "301": {"evento": "Fallo de alimentación AC", "sia": ["AT", "AR"], "cid": ["301"], "signif": "Pérdida de corriente alterna (la central pasa a batería)", "pri": "Media", "accion": "Registrar; si dura, avisar al cliente; si es general, valorar aviso a mantenimiento", "causa": "Corte de luz en el local, enchufe o transformador desconectado, fusible", "revisar": "Alimentación de la central, transformador, fusible, enchufe, tensión de salida"}, "302": {"evento": "Batería baja del sistema", "sia": ["YT", "YR"], "cid": ["302"], "signif": "Batería de la central baja", "pri": "Media", "accion": "Registrar y dar parte a mantenimiento para sustituirla", "causa": "Batería agotada o caducada, central sin AC durante horas, cargador defectuoso", "revisar": "Tensión de la batería en carga y sin carga, fecha de la batería, cargador de la central; sustituir si no mantiene la carga"}, "309": {"evento": "Fallo en test de batería", "sia": [], "cid": ["309"], "signif": "La batería no pasa el test automático", "pri": "Media", "accion": "Registrar y dar parte a mantenimiento", "causa": "Batería envejecida", "revisar": "Test de batería en la central, sustitución de la batería"}, "320": {"evento": "Fallo de sirena / relé de sonido", "sia": [], "cid": ["320", "323"], "signif": "Fallo del relé de sonido (320) o del relé de alarma (323)", "pri": "Media", "accion": "Registrar y dar parte a mantenimiento; comprobar que la sirena suena en la próxima prueba", "causa": "Sirena defectuosa, cableado, fusible de sirena, salida de la central", "revisar": "Sirena y su cableado, fusible, salida programable, probar la sirena en el test"}, "323": {"evento": "Fallo de sirena / relé de sonido", "sia": [], "cid": ["320", "323"], "signif": "Fallo del relé de sonido (320) o del relé de alarma (323)", "pri": "Media", "accion": "Registrar y dar parte a mantenimiento; comprobar que la sirena suena en la próxima prueba", "causa": "Sirena defectuosa, cableado, fusible de sirena, salida de la central", "revisar": "Sirena y su cableado, fusible, salida programable, probar la sirena en el test"}, "401": {"evento": "Armado / desarmado por usuario", "sia": ["CL", "OP"], "cid": ["401"], "signif": "Armado (CL) o desarmado (OP) por un usuario concreto", "pri": "Baja", "accion": "Solo registrar (salvo fuera de horario o por usuario no esperado: entonces verificar según consigna)", "causa": "Uso normal", "revisar": "Nada, salvo que el horario o el usuario no cuadren: revisar calendario y códigos de usuario"}, "402": {"evento": "Armado / desarmado de grupo o partición", "sia": ["CL", "OP"], "cid": ["402"], "signif": "Armado/desarmado de un grupo o partición", "pri": "Baja", "accion": "Solo registrar", "causa": "Uso normal", "revisar": "Nada, salvo incoherencia de horarios: revisar particiones y grupos"}, "403": {"evento": "Armado / desarmado automático", "sia": ["CA", "OA"], "cid": ["403"], "signif": "Armado/desarmado por horario automático", "pri": "Baja", "accion": "Solo registrar; si no se produce, revisar calendario", "causa": "Calendario mal programado, festivo no contemplado, hora de la central mal", "revisar": "Calendario y horarios de la central, hora/fecha, festivos"}, "404": {"evento": "Tarde para armar / desarmar", "sia": [], "cid": ["404"], "signif": "No se armó o desarmó a la hora prevista", "pri": "Media", "accion": "Llamar al cliente para confirmar; registrar", "causa": "Cliente que se retrasa, calendario mal, central sin hora", "revisar": "Calendario, hora de la central, contacto con el cliente"}, "570": {"evento": "Anulación de zona (bypass)", "sia": ["BB", "BU"], "cid": ["570"], "signif": "Una zona queda anulada (bypass)", "pri": "Media", "accion": "Registrar; verificar que la anulación es intencionada y temporal; si es zona crítica, avisar", "causa": "Anulación manual por el cliente, zona con fallo que se anula para poder armar", "revisar": "Qué zona se anuló y por qué, detector de esa zona, quitar la anulación cuando se repare"}, "574": {"evento": "Anulación de grupo", "sia": ["BB", "BU"], "cid": ["574"], "signif": "Anulación de un grupo completo", "pri": "Media", "accion": "Como anulación de zona; más atención si es un grupo entero", "causa": "Como anulación de zona", "revisar": "Como anulación de zona, para todo el grupo"}, "602": {"evento": "Test periódico", "sia": ["RP"], "cid": ["602"], "signif": "Prueba periódica automática (latido de supervisión)", "pri": "Baja", "accion": "Solo registrar; si falta, aplicar el protocolo de fallo de comunicación (sección 2)", "causa": "La central no envía el test a tiempo, comunicación caída", "revisar": "Comunicación (sección 2), intervalo de test programado en la central"}, "601": {"evento": "Prueba manual", "sia": [], "cid": ["601"], "signif": "Prueba manual activada por el usuario o el técnico", "pri": "Baja", "accion": "Solo registrar", "causa": "Prueba realizada", "revisar": "Nada; es la prueba que se pide en el alta y en el mantenimiento"}, "603": {"evento": "Prueba periódica RF / de fuego", "sia": [], "cid": ["603", "604"], "signif": "Test periódico inalámbrico (603) o test de fuego (604)", "pri": "Baja", "accion": "Solo registrar", "causa": "Prueba realizada", "revisar": "Nada"}, "604": {"evento": "Prueba periódica RF / de fuego", "sia": [], "cid": ["603", "604"], "signif": "Test periódico inalámbrico (603) o test de fuego (604)", "pri": "Baja", "accion": "Solo registrar", "causa": "Prueba realizada", "revisar": "Nada"}};
+(function(){
+  var RESTORE_SIA={'BR':1,'PR':1,'FR':1,'TR':1,'AR':1,'YR':1,'BU':1};
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function priBadge(p){
+    var c=p==='Alta'?'pri-alta':(p==='Media'?'pri-media':'pri-baja');
+    return '<span class="tag '+c+'">'+esc(p)+'</span>';
+  }
+  function parse(raw){
+    var s=raw.toUpperCase().replace(/,/g,' ').replace(/;/g,' ').trim().replace(/\s+/g,' ');
+    if(!s)return null;
+    var m=s.match(/^([13])(\d{3})(\d{2})(\d{3})$/);
+    if(m)return {kind:'cid',code:m[2],restore:m[1]==='3',part:m[3],zone:m[4]};
+    var toks=s.split(' ');
+    var t0=toks[0], rest=toks.slice(1), code=null, kind=null, restore=false, part=null, zone=null;
+    m=t0.match(/^([ER])(\d{3})$/);
+    if(m){kind='cid';code=m[2];restore=(m[1]==='R');}
+    else if((m=t0.match(/^([13])-(\d{3})$/))){kind='cid';code=m[2];restore=(m[1]==='3');}
+    else if((m=t0.match(/^(\d{3})$/))){kind='cid';code=m[1];}
+    else if((m=t0.match(/^([A-Z]{2})(\d{2})(\d{3})$/))){kind='sia';code=m[1];part=m[2];zone=m[3];}
+    else if((m=t0.match(/^([A-Z]{2})(\d{1,3})$/))){kind='sia';code=m[1];zone=m[2];}
+    else if((m=t0.match(/^([A-Z]{2})$/))){kind='sia';code=m[1];}
+    else return {error:'formato'};
+    if(rest.length===1){zone=rest[0];}
+    else if(rest.length>=2){part=rest[0];zone=rest[1];}
+    if(kind==='sia'&&RESTORE_SIA[code])restore=true;
+    return {kind:kind,code:code,restore:restore,part:part,zone:zone};
+  }
+  function suggest(p){
+    var out=[];
+    if(p.kind==='cid'){
+      var hund=p.code.charAt(0);
+      Object.keys(EV_CID).forEach(function(k){if(k.charAt(0)===hund)out.push(k);});
+      out.sort();
+    }else{
+      Object.keys(EV_SIA).forEach(function(k){if(k.charAt(0)===p.code.charAt(0))out.push(k);});
+      out.sort();
+    }
+    return out.slice(0,8);
+  }
+  function render(){
+    var q=document.getElementById('evq'), res=document.getElementById('evres');
+    var p=parse(q.value);
+    if(!p){res.innerHTML='<p class="imgnote">Escribe un código SIA o Contact ID para descifrarlo.</p>';return;}
+    if(p.error){
+      res.innerHTML='<div class="warn"><strong>No reconozco ese formato.</strong> Prueba con un código SIA de 2 letras (BA, FA, PA, RP) o un código Contact ID de 3 cifras (130, 110, 602), con o sin zona (p. ej. E130 01 003).</div>';
+      return;
+    }
+    var row=(p.kind==='cid')?EV_CID[p.code]:EV_SIA[p.code];
+    if(!row){
+      var sug=suggest(p);
+      var h='<div class="warn"><strong>Código no está en la tabla de la guía.</strong> ';
+      h+='El código <code>'+esc(p.code)+'</code> ('+(p.kind==='cid'?'Contact ID':'SIA')+') no aparece en la tabla de eventos (sección 22). ';
+      h+='Busca en el manual de programación de esa central: algunos fabricantes reasignan códigos o usan códigos propios.</div>';
+      var sugList=sug.length?sug:['130','110','120','350','602'];
+      var sugLabel=sug.length?'Códigos parecidos en la tabla:':'Sin códigos parecidos; los más habituales en la tabla:';
+      h+='<p><b>'+sugLabel+'</b> '+sugList.map(function(k){return '<code>'+esc(k)+'</code>';}).join(', ')+'. Toca uno para probarlo:</p><p>';
+      sugList.forEach(function(k){h+='<button type="button" class="resetbtn evsug" data-code="'+esc(k)+'" style="margin:2px">'+esc(k)+'</button>';});
+      h+='</p>';
+      res.innerHTML=h;
+      res.querySelectorAll('.evsug').forEach(function(b){
+        b.addEventListener('click',function(){q.value=b.getAttribute('data-code');render();});
+      });
+      return;
+    }
+    var h='<table><tr><th>Campo</th><th>Resultado</th></tr>';
+    h+='<tr><td><b>Evento</b></td><td><b>'+esc(row.evento)+'</b>'+(p.restore?' — <b>restauración</b> (el evento anterior se cierra)':'')+'</td></tr>';
+    h+='<tr><td><b>Código SIA</b></td><td>'+esc(row.sia.join(' / ')||'—')+'</td></tr>';
+    h+='<tr><td><b>Código Contact ID</b></td><td>'+esc(row.cid.join(' / '))+'</td></tr>';
+    h+='<tr><td><b>Significado</b></td><td>'+esc(row.signif)+'</td></tr>';
+    h+='<tr><td><b>Prioridad</b></td><td>'+priBadge(row.pri)+'</td></tr>';
+    h+='<tr><td><b>Acción recomendada en CRA</b></td><td>'+esc(row.accion)+'</td></tr>';
+    h+='<tr><td><b>Causa técnica más probable</b></td><td>'+esc(row.causa)+'</td></tr>';
+    h+='<tr><td><b>Qué revisar</b></td><td>'+esc(row.revisar)+'</td></tr>';
+    if(p.part||p.zone){
+      h+='<tr><td><b>Zona / partición</b></td><td>'+(p.part?('Partición '+esc(p.part)):'')+(p.part&&p.zone?' · ':'')+(p.zone?('Zona '+esc(p.zone)):'')+'</td></tr>';
+    }
+    h+='</table><p class="imgnote">Prioridad y acción orientativas: manda la consigna de tu CRA. Ver la fila completa en la sección 22.</p>';
+    res.innerHTML=h;
+  }
+  document.getElementById('evgo').addEventListener('click',render);
+  document.getElementById('evq').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();render();}});
+  document.getElementById('evclear').addEventListener('click',function(){
+    document.getElementById('evq').value='';
+    document.getElementById('evres').innerHTML='';
+    document.getElementById('evq').focus();
+  });
+})();
+
+
+/* --- Filtro por síntoma v1.6 (pestaña Incidencias) --- */
+(function(){
+  var q=document.getElementById('incq');
+  if(!q)return;
+  var countEl=document.getElementById('inccount');
+  var nores=document.getElementById('incnores');
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  function apply(){
+    var v=norm(q.value.trim());
+    var shown=0,total=0;
+    document.querySelectorAll('.inc').forEach(function(el){
+      total++;
+      var hay=!v||norm(el.textContent).indexOf(v)>-1;
+      el.classList.toggle('hidden',!hay);
+      if(hay)shown++;
+    });
+    document.querySelectorAll('main section.card[data-tab="incidencias"]').forEach(function(sec){
+      var any=sec.querySelector('.inc:not(.hidden)');
+      sec.classList.toggle('hidden',!any&&!!v);
+    });
+    if(countEl)countEl.textContent=v?(shown+' de '+total+' incidencias'):'';
+    if(nores)nores.style.display=(v&&shown===0)?'block':'none';
+  }
+  q.addEventListener('input',apply);
+  q.addEventListener('search',apply);
+})();
+
 </script>
 </body></html>

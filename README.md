@@ -4,12 +4,12 @@ Guía de trabajo para una Central Receptora de Alarmas (CRA): centrales de intru
 
 ## Contenido
 
-- `centrales-alarmas-grabadores-guia.pdf` — Guía completa en PDF (44 páginas, v1.4), organizada por pestañas de colores.
-- `centrales-alarmas-1.4.apk` — App Android offline con la misma guía y buscador (paquete `es.guiacra.app`, v1.4, versionCode 5). Se instala encima de las versiones anteriores.
+- `centrales-alarmas-grabadores-guia.pdf` — Guía completa en PDF (66 páginas, v1.6), organizada por pestañas de colores.
+- `centrales-alarmas-1.6.apk` — App Android offline con la misma guía y buscador (paquete `es.guiacra.app`, v1.6, versionCode 7). Se instala encima de las versiones anteriores.
 - `centrales-alarmas.html` — La guía en HTML (misma versión que la APK). Las fotos están en `img/`.
 - `img/` — 48 fotos de ejemplo (centrales, teclados, grabadores, PCI y pantallas de programación).
 
-La guía está organizada en 7 pestañas diferenciadas por color: Centrales, Grabadores, Puertos, Manuales, Apps, PCI y Programación. En la app, el buscador busca en todas las pestañas a la vez.
+La guía está organizada en 9 pestañas diferenciadas por color: Centrales, Grabadores, Puertos, Manuales, Apps, PCI, Programación, CRA · Técnico e Incidencias. Cada ficha lleva el logo de su fabricante. En la app, el buscador busca en todas las pestañas a la vez, y la pestaña CRA · Técnico incluye un lector de eventos que descifra códigos SIA y Contact ID.
 
 ## Qué cubre
 
@@ -20,6 +20,8 @@ La guía está organizada en 7 pestañas diferenciadas por color: Centrales, Gra
 5. Apps de uso remoto (Ajax, Hik-Connect, DMSS, ConnectAlarm, Insite Gold, Risco, Total Connect, etc.).
 6. Centrales de PCI por fabricante y modelo, con parámetros, normativa RIPCI / EN 54 y manuales.
 7. Programación paso a paso con fotos: comunicación a la CRA, códigos de usuario y calendarios/horarios.
+8. CRA · Técnico (departamento técnico): tabla de eventos SIA y Contact ID con prioridad y acción, protocolo ante fallo de comunicación, checklist de alta de abonado y lector de eventos.
+9. Resolución de incidencias: 15 incidencias habituales con qué revisar y qué hacer en cada caso.
 
 ## Avisos
 

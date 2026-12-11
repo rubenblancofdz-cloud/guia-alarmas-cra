@@ -23,16 +23,37 @@ th{background:var(--acc2)}code{background:var(--acc2);padding:1px 5px;border-rad
 .tag{display:inline-block;background:var(--acc2);color:var(--acc);border-radius:6px;padding:1px 7px;font-size:12px;font-weight:700}
 footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 .hidden{display:none!important}#nores{color:var(--mut);text-align:center;padding:20px}figure{margin:12px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}figure img{display:block;width:100%;height:auto;cursor:zoom-in}figcaption{font-size:12.5px;color:var(--mut);padding:8px 10px;line-height:1.45}figcaption b{color:var(--text)}figcaption .src{display:block;font-size:11.5px;margin-top:2px}.figrow{display:flex;gap:10px;flex-wrap:wrap}.figrow figure{flex:1 1 280px}.figgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}.imgnote{font-size:12.5px;color:var(--mut)}#zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:10px}#zoom.open{display:flex}#zoom img{max-width:100%;max-height:100%;object-fit:contain}
+
+/* --- Pestañas v1.4 --- */
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1.5px solid var(--line);border-top:4px solid var(--tc,#0b5fa5);background:var(--card);color:var(--text);font-size:14px;font-weight:600;padding:8px 13px;border-radius:10px 10px 0 0;cursor:pointer;font-family:inherit;white-space:nowrap}
+.tab.active{background:var(--tc,#0b5fa5);color:#fff;border-color:var(--tc,#0b5fa5)}
+.tab .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--tc,#0b5fa5);margin-right:6px}
+.tab.active .dot{background:#fff}
+#subnav{display:flex;gap:6px;overflow-x:auto;padding:8px 0 0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#subnav::-webkit-scrollbar{display:none}
+#subnav button{flex:0 0 auto;font-size:12.5px;font-family:inherit;padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:var(--acc2);color:var(--acc);cursor:pointer;white-space:nowrap}
+#subnav:empty{display:none}
+.searchnote{font-size:12px;color:var(--mut);margin-top:6px}
 </style></head><body>
 <header><h1>Guía Alarmas CRA</h1>
 <p>Centrales de alarmas y grabadores — modelos, parámetros y puertos. Manuales de usuario, apps remotas y centrales de PCI. Programación paso a paso de comunicación, códigos y calendarios, con fotos de las pantallas. Guía completa, offline, con fotos de ejemplo de cada equipo.</p>
 <input id="q" type="search" placeholder="Buscar marca, modelo, puerto o programación… (ej.: Hikvision, 8000, Zafir, DLS, código de usuario, calendario)" autocomplete="off">
-<div id="count"></div></header>
-<nav>
-<a href="#p1">1 · Centrales</a><a href="#p1a">Clasificación</a><a href="#p2">Ajax · Hikvision · Dahua</a><a href="#p3">DSC · Paradox · Honeywell</a><a href="#p4">RISCO y resto</a><a href="#p5">Parámetros</a><a href="#p6">CRA</a><a href="#p7">2 · Grabadores</a><a href="#p8">Modelos grabadores</a><a href="#p9">Configurar grabador</a><a href="#p10">3 · Puertos</a><a href="#p11">Puertos centrales</a><a href="#p12">Seguridad y checklist</a><a href="#p13">13 · Manuales de usuario</a><a href="#p14">14 · Apps remotas</a><a href="#p15">15 · PCI: qué es</a><a href="#p16">16 · Centrales PCI</a><a href="#p17">17 · Parámetros PCI</a><a href="#p18">18 · Intrusión vs PCI</a><a href="#p19">19 · Comunicación paso a paso</a><a href="#p20">20 · Códigos de usuario</a><a href="#p21">21 · Calendarios</a>
-</nav>
+<div id="count"></div>
+<div class="tabs" id="tabs" role="tablist" aria-label="Secciones de la guía">
+<button class="tab active" data-tab="centrales" style="--tc:#0b5fa5" role="tab"><span class="dot"></span>Centrales</button>
+<button class="tab" data-tab="grabadores" style="--tc:#00897b" role="tab"><span class="dot"></span>Grabadores</button>
+<button class="tab" data-tab="puertos" style="--tc:#7b1fa2" role="tab"><span class="dot"></span>Puertos</button>
+<button class="tab" data-tab="manuales" style="--tc:#b26a00" role="tab"><span class="dot"></span>Manuales</button>
+<button class="tab" data-tab="apps" style="--tc:#2e7d32" role="tab"><span class="dot"></span>Apps</button>
+<button class="tab" data-tab="pci" style="--tc:#c62828" role="tab"><span class="dot"></span>PCI</button>
+<button class="tab" data-tab="programacion" style="--tc:#455a64" role="tab"><span class="dot"></span>Programación</button>
+</div>
+<div id="subnav" aria-label="Subsecciones"></div>
+<div class="searchnote" id="searchnote"></div></header>
 <main>
-<section class="card" data-search="introducción para quién es guía CRA instaladores técnicos">
+<section class="card" data-tab="centrales" data-search="introducción para quién es guía CRA instaladores técnicos">
 <h2>Para quién es esta guía</h2>
 <p>Para personal de CRA, instaladores y técnicos que necesitan en un solo documento: identificar una central o un grabador, saber qué hay que programar en cada caso y localizar en segundos el puerto que busca un equipo concreto.</p>
 <div class="warn"><strong>Aviso importante sobre puertos y claves.</strong> Los puertos de grabadores y cámaras citados son los valores por defecto de fábrica más extendidos. En centrales de alarma <strong>no existe un puerto universal hacia la CRA</strong>: la dirección IP y el puerto del receptor los facilita siempre la propia CRA. Nunca dejes claves por defecto ni abras puertos a Internet sin VPN o servicio P2P cifrado del fabricante.</div>
@@ -41,7 +62,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <p><strong>Conceptos que se repiten:</strong> <b>Zona</b>: cada detector o grupo de detectores con un mismo comportamiento. <b>Partición o área</b>: conjunto de zonas que se arma y desarma de forma independiente (ej.: vivienda y garaje). <b>Grado</b>: nivel de seguridad según la norma UNE-EN 50131-1. Determina tamper, supervisión, autonomía y vías de transmisión exigibles. <b>ATS</b>: sistema de transmisión de alarmas (EN 50136). Vía única o doble vía (DP2, DP3, DP4) según el grado y la normativa de la instalación. <b>P2P / nube</b>: conexión saliente cifrada del equipo a la nube del fabricante. Evita abrir puertos en el router y es la opción recomendada para acceso remoto.</p>
 </section>
 
-<section class="card" id="p1" data-search="centrales clasificación tecnología cableada inalámbrica híbrida autónoma grado UNE-EN 50131 INT/316/2011">
+<section class="card" id="p1" data-tab="centrales" data-search="centrales clasificación tecnología cableada inalámbrica híbrida autónoma grado UNE-EN 50131 INT/316/2011">
 <h2>1 · Centrales de alarma: clasificación completa</h2>
 <h3>Por tecnología de conexión de los detectores</h3>
 <table><tr><th>Tipo</th><th>Cómo funciona</th><th>Ventajas e inconvenientes</th></tr>
@@ -61,7 +82,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <p>Ethernet/LAN, WiFi, GPRS/2G (en desaparición), 3G/4G LTE (una o dos SIM), línea telefónica RTC/PSTN (legado, en extinción) y combinaciones doble vía: por ejemplo LAN principal + 4G de respaldo. En grado 2 conectado y en grado 3, programa siempre dos vías independientes cuando el equipo lo permita y verifica el failover en la puesta en marcha.</p>
 </section>
 
-<section class="card" id="p2" data-search="Ajax Hub Hub 2 Hub 2 Plus Hub Hybrid Hikvision AX PRO DS-PWA64-L-WE DS-PWA96-M-WE AX Hybrid PRO DS-PHA64 Dahua AirShield ARC3800H ARC">
+<section class="card" id="p2" data-tab="centrales" data-search="Ajax Hub Hub 2 Hub 2 Plus Hub Hybrid Hikvision AX PRO DS-PWA64-L-WE DS-PWA96-M-WE AX Hybrid PRO DS-PHA64 Dahua AirShield ARC3800H ARC">
 <h2>2 · Modelos por fabricante I: radio y ecosistemas con app</h2>
 <p class="imgnote">Fotos de ejemplo para identificar el equipo en el cliente. Toca una imagen para ampliarla.</p>
 <h3>Ajax Systems — inalámbrico Jeweller / Fibra cableado — Grado 2 (Fibra y gama Superior, grado 3 en modelos concretos)</h3>
@@ -88,7 +109,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 </table>
 </section>
 
-<section class="card" id="p3" data-search="DSC PowerSeries Neo HS2016 HS2032 HS2064 HS2128 PowerSeries Pro HS3032 HS3128 HS3248 PC1832 PC1864 Qolsys Paradox Spectra SP4000 SP5500 SP6000 SP7000 Magellan MG5000 MG5050 EVO192 EVOHD Honeywell Vista Galaxy Flex Dimension ProSeries PROA7">
+<section class="card" id="p3" data-tab="centrales" data-search="DSC PowerSeries Neo HS2016 HS2032 HS2064 HS2128 PowerSeries Pro HS3032 HS3128 HS3248 PC1832 PC1864 Qolsys Paradox Spectra SP4000 SP5500 SP6000 SP7000 Magellan MG5000 MG5050 EVO192 EVOHD Honeywell Vista Galaxy Flex Dimension ProSeries PROA7">
 <h2>3 · Modelos por fabricante II: cableado e híbrido clásico</h2>
 <h3>DSC (Johnson Controls / Tyco) — PowerG</h3>
 <table><tr><th>Modelo</th><th>Zonas</th><th>Características clave</th></tr>
@@ -113,7 +134,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 </table><div class="figrow"><figure><img src="img/honeywell-vista-6160.jpg" alt="Honeywell Vista-20P, teclado 6160: pantalla LCD verde con el estado, LED ARMED/READY y tec" loading="lazy"><figcaption><b>Honeywell Vista-20P, teclado 6160</b> — pantalla LCD verde con el estado, LED ARMED/READY y teclas STAY, AWAY, BYPASS y CODE. Es lo que ve el cliente al armar y desarmar. <span class="src">Foto: www.alertalarmsys.com</span></figcaption></figure><figure><img src="img/honeywell-galaxy-flex.jpg" alt="Honeywell Galaxy Flex: teclado con pantalla y teclas de grupo; se arma con la tecla A (tot" loading="lazy"><figcaption><b>Honeywell Galaxy Flex</b> — teclado con pantalla y teclas de grupo; se arma con la tecla A (total) o B (parcial) + código. <span class="src">Foto: www.manualslib.com</span></figcaption></figure></div>
 </section>
 
-<section class="card" id="p4" data-search="RISCO LightSYS ProSYS Plus Agility WiComm Texecom Premier Elite Veritas Pyronix Enforcer Euro Jablotron JA-100 Visonic PowerMaster PowerMax Bosch B4512 B5512 B8512G B9512G AMAX Vanderbilt SPC Vesta Bentel Ksenia Satel Integra">
+<section class="card" id="p4" data-tab="centrales" data-search="RISCO LightSYS ProSYS Plus Agility WiComm Texecom Premier Elite Veritas Pyronix Enforcer Euro Jablotron JA-100 Visonic PowerMaster PowerMax Bosch B4512 B5512 B8512G B9512G AMAX Vanderbilt SPC Vesta Bentel Ksenia Satel Integra">
 <h2>4 · Modelos por fabricante III: grado 3 y resto de gamas</h2>
 <table><tr><th>Fabricante / serie</th><th>Modelos tipo</th><th>Perfil y configuración</th></tr>
 <tr><td>RISCO Group</td><td>LightSYS+ (RP432), ProSYS Plus, Agility 4, WiComm Pro</td><td>LightSYS+ y ProSYS Plus: híbridas hasta 512 zonas y 32 particiones en gamas altas, bus rápido, IP/4G, muy orientadas a CRA y comercial. Agility/WiComm: radio residencial.</td></tr>
@@ -129,7 +150,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <div class="warn"><strong>Cómo elegir en 30 segundos:</strong><div class="figgrid"><figure><img src="img/risco-lightsys.jpg" alt="RISCO LightSYS+: teclado LCD con teclas de armado por grupos y lector de proximidad." loading="lazy"><figcaption><b>RISCO LightSYS+</b> — teclado LCD con teclas de armado por grupos y lector de proximidad. <span class="src">Foto: shop.sertek.ch</span></figcaption></figure><figure><img src="img/risco-agility.jpg" alt="RISCO Agility 4: kit radio con central, teclado inalámbrico y mandos; residencial y pequeñ" loading="lazy"><figcaption><b>RISCO Agility 4</b> — kit radio con central, teclado inalámbrico y mandos; residencial y pequeño comercio. <span class="src">Foto: esalbi.com</span></figcaption></figure><figure><img src="img/satel-integra.jpg" alt="Satel Integra, teclado INT-KLCD: pantalla LCD, teclas de armado total/día/noche y anulació" loading="lazy"><figcaption><b>Satel Integra, teclado INT-KLCD</b> — pantalla LCD, teclas de armado total/día/noche y anulación de zona. <span class="src">Foto: zabezpieczeniapoznan.pl</span></figcaption></figure><figure><img src="img/satel-versa.jpg" alt="Satel Versa, teclado VERSA-LCD: pantalla con el estado de zonas y particiones; armado tota" loading="lazy"><figcaption><b>Satel Versa, teclado VERSA-LCD</b> — pantalla con el estado de zonas y particiones; armado total, de día y de noche. <span class="src">Foto: elektronikadomowa.pl</span></figcaption></figure><figure><img src="img/visonic-powermaster.jpg" alt="Visonic PowerMaster 30: central radio PowerG con teclado integrado y pantalla." loading="lazy"><figcaption><b>Visonic PowerMaster 30</b> — central radio PowerG con teclado integrado y pantalla. <span class="src">Foto: shop.oeyes.de</span></figcaption></figure><figure><img src="img/bosch-amax-solution.jpg" alt="Bosch Solution 3000 (gama AMAX): kit con central, placa, teclado alfanumérico y detectores" loading="lazy"><figcaption><b>Bosch Solution 3000 (gama AMAX)</b> — kit con central, placa, teclado alfanumérico y detectores radio; gama media internacional. <span class="src">Foto: cctvmasters.com.au</span></figcaption></figure><figure><img src="img/bosch-g-series.jpg" alt="Bosch serie G (B9512G): central de misión crítica con teclado; banca y gobierno." loading="lazy"><figcaption><b>Bosch serie G (B9512G)</b> — central de misión crítica con teclado; banca y gobierno. <span class="src">Foto: a3aengenharia.com.br</span></figcaption></figure><figure><img src="img/texecom-premier-elite.jpg" alt="Texecom Premier Elite: teclado en acabado cromo satinado, con teclas de armado por áreas y" loading="lazy"><figcaption><b>Texecom Premier Elite</b> — teclado en acabado cromo satinado, con teclas de armado por áreas y pantalla LCD. <span class="src">Foto: shoocctv.co.uk</span></figcaption></figure><figure><img src="img/pyronix-enforcer.jpg" alt="Pyronix Enforcer V11: panel híbrido radio de 32 zonas, con pantalla y teclas de armado." loading="lazy"><figcaption><b>Pyronix Enforcer V11</b> — panel híbrido radio de 32 zonas, con pantalla y teclas de armado. <span class="src">Foto: alertelectrical.com</span></figcaption></figure><figure><img src="img/jablotron-ja100.jpg" alt="Jablotron JA-100 (JA-101K, interior): placa con bus y módulos; se programa con F-Link." loading="lazy"><figcaption><b>Jablotron JA-100 (JA-101K, interior)</b> — placa con bus y módulos; se programa con F-Link. <span class="src">Foto: www.vonmag.ro</span></figcaption></figure></div> vivienda sin obra → radio grado 2 (Ajax, AX PRO, AirShield, Agility). Comercio con cableado o que lo admite → híbrida (Neo, SP/MG, Flex, LightSYS+, Premier Elite). Establecimiento obligado grado 3 → Dimension, EVO, SPC, ProSYS Plus o Premier Elite de gama alta, con doble vía y detectores anti-enmascaramiento.</div>
 </section>
 
-<section class="card" id="p5" data-search="parámetros configuración zonas particiones usuarios tiempos entrada salida sirena PGM EOL DEOL ATZ NC NA coacción duress">
+<section class="card" id="p5" data-tab="centrales" data-search="parámetros configuración zonas particiones usuarios tiempos entrada salida sirena PGM EOL DEOL ATZ NC NA coacción duress">
 <h2>5 · Parámetros de configuración de una central</h2>
 <p>El orden importa: programa primero la estructura (zonas y particiones), después usuarios y tiempos, y al final las comunicaciones. Deja siempre constancia en la hoja de instalación.</p>
 <h3>Zonas — el parámetro que más se toca</h3>
@@ -149,7 +170,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 </ul>
 </section>
 
-<section class="card" id="p6" data-search="CRA comunicaciones Contact ID SIA DC-09 abonado receptor polling supervisión failover ISUP FlexC Sur-Gard">
+<section class="card" id="p6" data-tab="centrales" data-search="CRA comunicaciones Contact ID SIA DC-09 abonado receptor polling supervisión failover ISUP FlexC Sur-Gard">
 <h2>6 · Comunicaciones con CRA: protocolos y puesta en marcha</h2>
 <h3>Datos que te tiene que dar la CRA antes de programar</h3>
 <table><tr><th>Dato</th><th>Detalle</th></tr>
@@ -174,7 +195,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 </ol>
 </section>
 
-<section class="card" id="p7" data-search="grabadores DVR XVR HVR NVR NVR PoE VMS nube HD-CVI HD-TVI AHD Turbo HD">
+<section class="card" id="p7" data-tab="grabadores" data-search="grabadores DVR XVR HVR NVR NVR PoE VMS nube HD-CVI HD-TVI AHD Turbo HD">
 <h2>7 · Grabadores de vídeo: todos los tipos</h2>
 <table><tr><th>Tipo</th><th>Cámaras que acepta</th><th>Cómo funciona y cuándo elegirlo</th></tr>
 <tr><td><b>DVR</b></td><td>Analógicas por coaxial BNC: CVBS clásico y HD analógico AHD / HD-TVI (Turbo HD) / HD-CVI según marca</td><td>El grabador digitaliza y comprime la señal. Ideal si ya hay coaxial instalado o instalación pequeña y económica.</td></tr>
@@ -189,7 +210,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <p><b>Formatos HD sobre coaxial — no mezclar a ciegas.</b> HD-CVI es de Dahua, HD-TVI / Turbo HD es de Hikvision y AHD es un estándar abierto. Los grabadores pentahíbridos actuales detectan el formato automáticamente en cada entrada BNC, pero un grabador antiguo de una sola tecnología no aceptará cámaras de otra. Comprueba siempre formato, resolución máxima por canal y si añadir canales IP consume canales coaxiales.</p>
 </section>
 
-<section class="card" id="p8" data-search="Hikvision DS-71xx DS-72xx Turbo HD DS-76xx DS-77xx DS-96xx NVR Dahua XVR 5xxx NVR 4xxx NVR 5xxx Uniview NVR301 Ezviz Imou VIGI Reolink Provision Safire">
+<section class="card" id="p8" data-tab="grabadores" data-search="Hikvision DS-71xx DS-72xx Turbo HD DS-76xx DS-77xx DS-96xx NVR Dahua XVR 5xxx NVR 4xxx NVR 5xxx Uniview NVR301 Ezviz Imou VIGI Reolink Provision Safire">
 <h2>8 · Modelos de grabadores por fabricante</h2>
 <p class="imgnote">Fotos de ejemplo para identificar el grabador. Toca una imagen para ampliarla.</p>
 <h3>Hikvision</h3>
@@ -214,7 +235,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <div class="warn"><strong>Canales, resolución y ancho de banda mandan:</strong><div class="figrow"><figure><img src="img/uniview-nvr.jpg" alt="Uniview NVR: frontal con pantalla de estado; alternativa IP con ONVIF limpio." loading="lazy"><figcaption><b>Uniview NVR</b> — frontal con pantalla de estado; alternativa IP con ONVIF limpio. <span class="src">Foto: cn.uniview.com</span></figcaption></figure><figure><img src="img/bosch-divar.jpg" alt="Bosch DIVAR IP 5000: grabador IP compacto con frontal de discos y LED." loading="lazy"><figcaption><b>Bosch DIVAR IP 5000</b> — grabador IP compacto con frontal de discos y LED. <span class="src">Foto: www.search-manual.com</span></figcaption></figure></div> compra el grabador con al menos un 25% más de canales que las cámaras de hoy, resolución igual o superior a la de tus cámaras y, en NVR, ancho de banda de entrada suficiente para la suma de todos los streams principales.</div>
 </section>
 
-<section class="card" id="p9" data-search="configurar grabador paso a paso activación contraseña NTP disco duro IP fija P2P Hik-Connect DMSS ONVIF H.265 calendario grabación usuarios">
+<section class="card" id="p9" data-tab="grabadores" data-search="configurar grabador paso a paso activación contraseña NTP disco duro IP fija P2P Hik-Connect DMSS ONVIF H.265 calendario grabación usuarios">
 <h2>9 · Cómo configurar un grabador, paso a paso</h2>
 <h3>Puesta en marcha (orden recomendado)</h3>
 <ol>
@@ -235,7 +256,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <div class="warn"><strong>Error clásico:</strong> dejar el grabador grabando solo por movimiento sin probar cada cámara andando delante. Verifica detección, sensibilidad y máscara de privacidad cámara a cámara, de día y, si se puede, con la iluminación nocturna real.</div>
 <div class="figrow"><figure><img src="img/grabador-gui.jpg" alt="Captura de iVMS-4200, Network Settings: IP, máscara, puerta de enlace y puertos 8000 (serv" loading="lazy"><figcaption><b>Captura de iVMS-4200, Network Settings</b> — IP, máscara, puerta de enlace y puertos 8000 (servidor), 80 (HTTP) y 554 (RTSP) en un solo menú. <span class="src">Foto: www.cctvforum.com</span></figcaption></figure></div></section>
 
-<section class="card" id="p10" data-search="puertos grabadores cámaras Hikvision 80 443 554 8000 8443 7681 Dahua 37777 37778 1935 ONVIF RTSP SADP iVMS-4200 SmartPSS DMSS 192.168.1.64 192.168.1.108">
+<section class="card" id="p10" data-tab="puertos" data-search="puertos grabadores cámaras Hikvision 80 443 554 8000 8443 7681 Dahua 37777 37778 1935 ONVIF RTSP SADP iVMS-4200 SmartPSS DMSS 192.168.1.64 192.168.1.108">
 <h2>10 · Puertos de grabadores y cámaras por marca</h2>
 <p>Valores por defecto de fábrica. Si el instalador los cambió, manda el valor configurado, no esta tabla. Protocolo TCP salvo que se indique UDP.</p>
 <table><tr><th>Servicio</th><th>Hikvision</th><th>Dahua</th><th>Genérico / otros</th></tr>
@@ -260,7 +281,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <div class="warn"><strong>No hagas port forwarding de 80, 8000 o 37777 a Internet.</strong> Son los puertos más escaneados en CCTV. Usa la nube P2P del fabricante o una VPN (WireGuard, Tailscale o la del router) para el acceso directo.</div>
 </section>
 
-<section class="card" id="p11" data-search="puertos centrales CRA SIA DC-09 Contact ID IP nube Ajax Hik-Connect DMSS RISCO Cloud 443 80 8000 tabla maestra">
+<section class="card" id="p11" data-tab="puertos" data-search="puertos centrales CRA SIA DC-09 Contact ID IP nube Ajax Hik-Connect DMSS RISCO Cloud 443 80 8000 tabla maestra">
 <h2>11 · Puertos de centrales y tabla maestra combinada</h2>
 <h3>Centrales de alarma: qué puertos hay realmente</h3>
 <table><tr><th>Conexión</th><th>Puerto / detalle</th></tr>
@@ -282,7 +303,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <p><b>Nota:</b> en redes con doble NAT (router del operador + router propio) o CGNAT del operador móvil/fijo, el acceso directo por IP pública puede ser imposible aunque abras puertos. Otro motivo más para preferir P2P o VPN con salida.</p>
 </section>
 
-<section class="card" id="p13" data-search="manuales de usuario intrusión armar desarmar armado total parcial noche anular zona excluir zona cambiar código pitidos LED avería DSC Neo Paradox Honeywell Vista Galaxy RISCO Satel Versa Integra Hikvision AX Pro Ajax Visonic Bosch">
+<section class="card" id="p13" data-tab="manuales" data-search="manuales de usuario intrusión armar desarmar armado total parcial noche anular zona excluir zona cambiar código pitidos LED avería DSC Neo Paradox Honeywell Vista Galaxy RISCO Satel Versa Integra Hikvision AX Pro Ajax Visonic Bosch">
 <h2>13 · Manuales de usuario de centrales de intrusión (resumen práctico)</h2>
 <p>Esto es un resumen para el uso diario y para explicar al cliente por teléfono. No sustituye al manual oficial de cada modelo: ante cualquier duda, manda el manual oficial. Las secuencias entre corchetes son las habituales de cada fabricante; si el instalador las cambió, manda la programación real del equipo.</p>
 <h3>Lo que se repite en casi todas</h3>
@@ -314,7 +335,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <p><b>Dónde buscar el manual oficial:</b> web del fabricante (sección de soporte o descargas, buscando el modelo exacto) o ManualsLib (manualslib.es — buscar «marca modelo manual de usuario»). Enlaces verificados en esta guía: Guía de usuario DSC PowerSeries Neo V1.1 en docs.johnsoncontrols.com y Manual del usuario Paradox MG5000/MG5050/SP en manualslib.es. El resto de manuales se localizan por modelo en esas dos fuentes; no se enlazan URL concretas no verificadas.</p>
 </section>
 
-<section class="card" id="p14" data-search="apps uso remoto Ajax Security System Hik-Connect Hik-ProConnect DMSS Dahua ConnectAlarm DSC Paradox Insite Gold BlueEye RISCO iRISCO RisControl Total Connect Resideo Bosch RSC Satel Integra Control Perfecta Control PowerManage Visonic HomeControl Pyronix Texecom Connect">
+<section class="card" id="p14" data-tab="apps" data-search="apps uso remoto Ajax Security System Hik-Connect Hik-ProConnect DMSS Dahua ConnectAlarm DSC Paradox Insite Gold BlueEye RISCO iRISCO RisControl Total Connect Resideo Bosch RSC Satel Integra Control Perfecta Control PowerManage Visonic HomeControl Pyronix Texecom Connect">
 <h2>14 · Apps de uso remoto (usuario e instalador)</h2>
 <div class="warn"><strong>El acceso remoto no sustituye a la CRA.</strong> La app sirve para que el cliente arme, desarme y vea el estado. La CRA sigue recibiendo por su vía propia (Contact ID / SIA DC-09) y es la única que verifica y avisa a Policía. Si la app no conecta, la alarma a CRA puede seguir funcionando: son dos canales distintos.</div>
 <table><tr><th>App</th><th>Para qué central</th><th>Qué permite</th><th>Cómo se añade / qué necesita</th></tr>
@@ -334,7 +355,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <p><b>Reglas de red para todas:</b> el equipo sale a Internet por su nube (normalmente 443 saliente); no abras puertos entrantes. Si el cliente está detrás de CGNAT o doble NAT, la app P2P sigue funcionando y el acceso directo por IP no. Cambia siempre la contraseña de la nube y activa la verificación en dos pasos cuando la app la ofrezca.</p>
 </section>
 
-<section class="card" id="p15" data-search="PCI protección contra incendios central incendios eci equipo control indicación convencional analógica direccionable lazo punto zona área extinción EN 54 niveles acceso">
+<section class="card" id="p15" data-tab="pci" data-search="PCI protección contra incendios central incendios eci equipo control indicación convencional analógica direccionable lazo punto zona área extinción EN 54 niveles acceso">
 <h2>15 · Centrales de PCI (incendios): qué son y cómo se leen</h2>
 <p>Una central de PCI —en normativa, <b>equipo de control e indicación (e.c.i.)</b>— recibe las señales de detectores y pulsadores, decide si es alarma o avería, indica dónde ha saltado y gobierna sirenas, maniobras y la transmisión a la CRA o a bomberos. No es una central de intrusión: no se «arma» ni se «desarma»; está siempre vigilando.</p>
 <h3>Tipos</h3>
@@ -358,7 +379,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <div class="warn"><strong>En incendio, el silencio y el rearme se hacen en la central, en el edificio, por personal autorizado.</strong> No se rearma una central de PCI desde una app ni desde la CRA: hay que ver el punto, comprobar que no hay fuego y rearmar en el panel. La transmisión a CRA sí es remota; el rearme, no.</div>
 </section>
 
-<section class="card" id="p16" data-search="centrales PCI Bosch AVENAR FPA-5000 FPA-1200 Notifier NFS2-3030 NFS2-640 NFS-320 Siemens Cerberus PRO FC2020 FC2060 FC721 FC2040 Cofem Zafir Lyon Detnov CAD-250 CAD-150 Aguilera AE/SA-C1 AE/SA-C2 AE/SA-C8 AE-PX2 Esser IQ8Control Kilsen KSA-700 Ziton Inim SmartLoop Advanced MxPro 5 Kentec Hochiki Morley DXc">
+<section class="card" id="p16" data-tab="pci" data-search="centrales PCI Bosch AVENAR FPA-5000 FPA-1200 Notifier NFS2-3030 NFS2-640 NFS-320 Siemens Cerberus PRO FC2020 FC2060 FC721 FC2040 Cofem Zafir Lyon Detnov CAD-250 CAD-150 Aguilera AE/SA-C1 AE/SA-C2 AE/SA-C8 AE-PX2 Esser IQ8Control Kilsen KSA-700 Ziton Inim SmartLoop Advanced MxPro 5 Kentec Hochiki Morley DXc">
 <h2>16 · Centrales de PCI por fabricante y modelo</h2>
 <p class="imgnote">Fotos de ejemplo para identificar la central de incendios. Toca una imagen para ampliarla.</p>
 <h3>Bosch — AVENAR (LSN)</h3>
@@ -417,7 +438,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 </table><div class="figrow"><figure><img src="img/advanced-mxpro5.jpg" alt="Advanced MxPro 5: panel multiprotocolo (Apollo, Hochiki ESP) con pantalla y teclas de nive" loading="lazy"><figcaption><b>Advanced MxPro 5</b> — panel multiprotocolo (Apollo, Hochiki ESP) con pantalla y teclas de nivel de acceso. <span class="src">Foto: www.advancedco.com</span></figcaption></figure><figure><img src="img/morley-dxc.jpg" alt="Morley DXc: frontal con pantalla azul, rueda de navegación y teclado; 1–4 lazos en red DXc" loading="lazy"><figcaption><b>Morley DXc</b> — frontal con pantalla azul, rueda de navegación y teclado; 1–4 lazos en red DXcNET. <span class="src">Foto: dir.indiamart.com</span></figcaption></figure></div>
 </section>
 
-<section class="card" id="p17" data-search="parámetros PCI sensibilidad retardo evacuación extinción doble detección maniobras salidas relés niveles acceso rearme silencio anulación punto zona transmisión CRA Contact ID SIA DC-09 EN 54-21 Modbus RS232 RS485 Ethernet OPC BACnet">
+<section class="card" id="p17" data-tab="pci" data-search="parámetros PCI sensibilidad retardo evacuación extinción doble detección maniobras salidas relés niveles acceso rearme silencio anulación punto zona transmisión CRA Contact ID SIA DC-09 EN 54-21 Modbus RS232 RS485 Ethernet OPC BACnet">
 <h2>17 · Parámetros de configuración de una central PCI</h2>
 <h3>Parámetros que se programan en la puesta en marcha</h3>
 <table><tr><th>Parámetro</th><th>Qué es y criterio</th></tr>
@@ -442,7 +463,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <div class="warn"><strong>Transmisión de incendio a CRA:</strong> la norma de referencia es la UNE-EN 54-21 (transmisión de alarmas y avisos de fallo). La alarma debe llegar con el menor retardo posible (UNE 23007-14) y la vía debe estar supervisada: si se cae la comunicación, la CRA debe enterarse por el fallo de supervisión, no por la siguiente alarma que no llegue.</div>
 </section>
 
-<section class="card" id="p18" data-search="comparativa intrusión vs PCI normativa RIPCI RD 513/2017 RD 164/2025 UNE-EN 54 UNE 23007-14 CTE DB-SI mantenimiento empresas habilitadas">
+<section class="card" id="p18" data-tab="pci" data-search="comparativa intrusión vs PCI normativa RIPCI RD 513/2017 RD 164/2025 UNE-EN 54 UNE 23007-14 CTE DB-SI mantenimiento empresas habilitadas">
 <h2>18 · Intrusión vs PCI: comparativa rápida y normativa</h2>
 <table><tr><th>Concepto</th><th>Intrusión</th><th>PCI (incendios)</th></tr>
 <tr><td>Qué vigila</td><td>Accesos no autorizados (robo).</td><td>Humo, calor, llama y pulsadores manuales (fuego).</td></tr>
@@ -465,10 +486,10 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <h3>Fuentes de la ampliación v1.1</h3>
 <p>Guía de usuario DSC PowerSeries Neo V1.1 (Johnson Controls); Manual del usuario Paradox MG5000/MG5050/SP (ManualsLib); guía ConnectAlarm para DSC/TL280 (TVC / Johnson Controls); manual AVENAR FPA-5000/FPA-1200 Networking (Bosch, ManualsLib); ficha Detnov CAD-250 VESTA y Guía de configuración CAD-250 (Detnov / ManualsLib); ficha Cofem Zafir y manual DOCZFR (Cofem); catálogo Aguilera EASYDETECT SL (Aguilera); manual IQ8Control C/M doc. 798951.10.E0 (Esser by Honeywell); hojas de datos Siemens FC721, FC2020 y FC2060 (Siemens); manual de configuración Morley DX CONNEXION (Morley-IAS); fichas Notifier ONYX NFS-320/NFS2-640/NFS2-3030; RIPCI RD 513/2017 y UNE 23007-14. Los valores de modelo pueden variar por región y firmware: confirma siempre contra la ficha del equipo concreto antes de programar.</p>
 <p><i>Documento de consulta técnica. No sustituye a los manuales oficiales de cada fabricante, a la normativa vigente ni a las instrucciones de la CRA a la que se conecte cada instalación.</i></p>
-<p><span class="tag">Guía técnica — Diciembre 2026</span> · App v1.3 · Ampliación: manuales de usuario, apps remotas y centrales de PCI. Fotos de ejemplo de cada familia (v1.2).</p>
+<p><span class="tag">Guía técnica — Diciembre 2026</span> · App v1.4 · Ampliación: manuales de usuario, apps remotas y centrales de PCI. Fotos de ejemplo de cada familia (v1.2).</p>
 </section>
 
-<section class="card" id="p19" data-search="programacion paso a paso comunicacion CRA IP puerto cuenta abonado Contact ID SIA DC-09 DSC DLS TL280 Paradox Babyware IP150 Honeywell Vista Compass Risco Satel DLOADX Hikvision ARC Ajax SIA Bosch RPS Conettix">
+<section class="card" id="p19" data-tab="programacion" data-search="programacion paso a paso comunicacion CRA IP puerto cuenta abonado Contact ID SIA DC-09 DSC DLS TL280 Paradox Babyware IP150 Honeywell Vista Compass Risco Satel DLOADX Hikvision ARC Ajax SIA Bosch RPS Conettix">
 <h2>19 · Programación paso a paso: comunicación a la CRA (con fotos)</h2>
 <p class="imgnote">Antes de tocar nada: pide a la CRA por escrito la IP y el puerto del receptor (principal y respaldo), el formato (Contact ID o SIA DC-09), el número de abonado/cuenta y, si hay cifrado, la clave AES. Sin esos cuatro datos no se puede programar la comunicación. Las fotos son capturas reales del software o la app donde se rellenan esos campos; si la captura es de otra versión del software, los menús pueden cambiar de nombre: verifica en el manual de instalador de ese modelo.</p>
 <div class="warn"><strong>Regla de oro:</strong> programa primero en local, guarda, y haz la prueba al final: genera un evento de test (o una apertura/cierre) y comprueba en el software de la CRA que llega con el abonado, la partición y la hora correctos. Si no llega, no des la instalación por terminada.</div>
@@ -566,7 +587,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <p><b>Dahua AirShield/ARC, Visonic, Texecom y Pyronix:</b> la comunicación a CRA se programa en su app o software (DMSS, PowerManage, Texecom Connect, HomeControl+): cuenta, IP/puerto del receptor y formato SIA/Contact ID, igual que en las fichas anteriores. <b>Verificar en el manual de instalador de ese modelo</b> la ruta exacta del menú.</p>
 </section>
 
-<section class="card" id="p20" data-search="codigo usuario crear cambiar borrar maestro instalador coaccion duress DSC *5 Paradox Babyware Honeywell Vista Satel DLOADX Hikvision Ajax invitar usuario Risco Bosch RPS">
+<section class="card" id="p20" data-tab="programacion" data-search="codigo usuario crear cambiar borrar maestro instalador coaccion duress DSC *5 Paradox Babyware Honeywell Vista Satel DLOADX Hikvision Ajax invitar usuario Risco Bosch RPS">
 <h2>20 · Programación paso a paso: códigos de usuario (con foto)</h2>
 <figure><img src="img/prog-keypad-codigo.jpg" alt="Mano tecleando un código en un teclado de alarma con pantalla LCD que muestra ENTER CODE." loading="lazy"><figcaption><b>Teclado de alarma</b> — los códigos se crean desde el teclado (con el código maestro) o desde el software de PC. Nunca se teclea un código delante de quien no debe conocerlo. <span class="src">Foto: pinimg.com</span></figcaption></figure>
 <h3>Tipos de código (en casi todas las marcas)</h3>
@@ -599,7 +620,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 </ol>
 </section>
 
-<section class="card" id="p21" data-search="calendario horario programacion automatica armar desarmar automatico festivos dia noche temporizador DSC 601 602 603 604 Satel DLOADX Hikvision NVR grabacion schedule Ajax automatizacion Risco Paradox Babyware">
+<section class="card" id="p21" data-tab="programacion" data-search="calendario horario programacion automatica armar desarmar automatico festivos dia noche temporizador DSC 601 602 603 604 Satel DLOADX Hikvision NVR grabacion schedule Ajax automatizacion Risco Paradox Babyware">
 <h2>21 · Programación paso a paso: calendarios y horarios (con foto)</h2>
 <p class="imgnote">Un calendario mal programado es una falsa alarma segura: un armado automático un festivo, o un desarmado que no se hace porque el horario es de invierno. Programa siempre con el calendario laboral del cliente delante y anota los festivos.</p>
 
@@ -638,10 +659,10 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <li>Anota el horario en la hoja de entrega y avisa a la CRA si el armado automático genera aperturas/cierres que debe esperar.</li>
 </ol>
 <p><i>Fuentes de la ampliación v1.3: guía de instalación PowerSeries Neo (ManualsLib, secciones [300], [377], [380], [382], [601]-[604]); guía TL280/TL260W a central de monitoreo (TVC); manual IP150/IP150+ Paradox (ManualsLib, secciones [806], [810], [918]/[919], [2976]-[2983], [3070]); guía de programación Vista-20P/15P (Resideo, campos *41-*43, *48); manual de usuario AX PRO (Hikvision, ARC: SIA-DCS/ADM-CID, polling 10-3.888.000 s); soporte Ajax (Central receptora: SIA DC-09, AES-128, intervalo de test 1 min-24 h); manual de programación Satel Versa (DLOADX, reporte y temporizadores); guía de horario de grabación NVR Hikvision/Dahua (Menú → Cámara → Grabación → Calendario; hasta 8 periodos/día). Los valores pueden variar por región y firmware: confirma siempre contra el manual del equipo concreto antes de programar.</i></p>
-<p><span class="tag">Guía técnica — Diciembre 2026</span> · App v1.3 · Ampliación: programación paso a paso de comunicación, códigos de usuario y calendarios, con fotos de las pantallas.</p>
+<p><span class="tag">Guía técnica — Diciembre 2026</span> · App v1.4 · Ampliación: programación paso a paso de comunicación, códigos de usuario y calendarios, con fotos de las pantallas.</p>
 </section>
 
-<section class="card" id="p12" data-search="seguridad errores frecuentes checklist final abonado doble vía zonas etiqueta hora disco puertos abiertos SIM 2G fuentes">
+<section class="card" id="p12" data-tab="programacion" data-search="seguridad errores frecuentes checklist final abonado doble vía zonas etiqueta hora disco puertos abiertos SIM 2G fuentes">
 <h2>12 · Seguridad, errores frecuentes y checklist final</h2>
 <h3>Errores que más se ven en CRA y en campo</h3>
 <ul>
@@ -662,20 +683,56 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <h3>Fuentes consultadas</h3>
 <p>Orden INT/316/2011 y norma UNE-EN 50131-1 sobre grados de seguridad (BOE). Especificaciones de fabricantes y distribuidores para Ajax Hub 2 / Hub 2 Plus, Hikvision AX PRO DS-PWA64-L-WE y DS-PWA96, Dahua AirShield y XVR/NVR, DSC PowerSeries Neo y Pro, Paradox Spectra/Magellan/EVO, Honeywell Galaxy Flex y Dimension, RISCO LightSYS+ y ProSYS Plus. Manuales Hikvision de configuración de puertos (HTTP 80, RTSP 554, HTTPS 443, servidor 8000, SDK mejorado 8443, WebSocket 7681/7682) y manuales Dahua de puertos (TCP 37777, UDP 37778, HTTP 80, RTSP 554, HTTPS 443, RTMP 1935). Los datos de modelo pueden variar por región y firmware: confirma siempre contra la ficha del equipo concreto antes de programar.</p>
 <p><i>Documento de consulta técnica. No sustituye a los manuales oficiales de cada fabricante ni a las instrucciones de la CRA a la que se conecte cada instalación.</i></p>
-<p><span class="tag">Guía técnica — Diciembre 2026</span> · App v1.3 · Ampliación: manuales de usuario, apps remotas y centrales de PCI. Fotos de ejemplo de cada familia (v1.2).</p>
+<p><span class="tag">Guía técnica — Diciembre 2026</span> · App v1.4 · Ampliación: manuales de usuario, apps remotas y centrales de PCI. Fotos de ejemplo de cada familia (v1.2).</p>
 </section>
 <div id="nores" class="hidden">Sin resultados para esa búsqueda. Prueba con otra marca, modelo o puerto.</div>
 </main>
-<footer>Guía Alarmas CRA v1.3 — uso offline, con fotos. Los puertos son valores por defecto de fábrica; en centrales, la IP y el puerto del receptor los facilita siempre la CRA.</footer>
+<footer>Guía Alarmas CRA v1.4 — uso offline, por pestañas, con fotos. Los puertos son valores por defecto de fábrica; en centrales, la IP y el puerto del receptor los facilita siempre la CRA.</footer>
 <div id="zoom"><img id="zoomimg" alt="Imagen ampliada"></div>
 <script>
 var q=document.getElementById('q'),c=document.getElementById('count'),nores=document.getElementById('nores');
+var note=document.getElementById('searchnote'),subnav=document.getElementById('subnav');
+var activeTab='centrales';
 function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+function sections(){return Array.prototype.slice.call(document.querySelectorAll('main section.card'));}
+function buildSubnav(){
+  subnav.innerHTML='';
+  sections().filter(function(sec){return sec.getAttribute('data-tab')===activeTab;}).forEach(function(sec){
+    var h=sec.querySelector('h2');if(!h)return;
+    var b=document.createElement('button');b.type='button';b.textContent=h.textContent;
+    b.addEventListener('click',function(){sec.scrollIntoView({behavior:'smooth',block:'start'});});
+    subnav.appendChild(b);
+  });
+}
+function applyView(){
+  var v=norm(q.value.trim());
+  if(v){ /* búsqueda: ignora las pestañas, muestra coincidencias de TODOS los bloques */
+    subnav.innerHTML='';
+    note.textContent='Buscando en todas las pestañas. Borra la búsqueda para volver a la pestaña activa.';
+    return;
+  }
+  note.textContent='';
+  buildSubnav();
+  sections().forEach(function(sec){
+    sec.classList.toggle('hidden',sec.getAttribute('data-tab')!==activeTab);
+    sec.querySelectorAll('tbody tr').forEach(function(tr){tr.classList.remove('hidden');});
+  });
+}
+function showTab(tab){
+  activeTab=tab;
+  document.querySelectorAll('#tabs .tab').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-tab')===tab);});
+  q.value='';c.textContent='';
+  applyView();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('#tabs .tab').forEach(function(b){
+  b.addEventListener('click',function(){showTab(b.getAttribute('data-tab'));});
+});
 q.addEventListener('input',function(){
  var v=norm(q.value.trim());var shown=0,total=0;
  document.querySelectorAll('main section.card').forEach(function(sec){
    total++;
-   if(!v){sec.classList.remove('hidden');shown++;sec.querySelectorAll('tbody tr').forEach(function(tr){tr.classList.remove('hidden');});return;}
+   if(!v){shown++;sec.querySelectorAll('tbody tr').forEach(function(tr){tr.classList.remove('hidden');});return;}
    var hay=norm(sec.textContent).indexOf(v)>-1;
    sec.classList.toggle('hidden',!hay);if(hay)shown++;
    sec.querySelectorAll('tbody tr').forEach(function(tr){
@@ -685,7 +742,9 @@ q.addEventListener('input',function(){
  if(v){document.querySelectorAll('main section.card:not(.hidden) tbody tr.hidden').forEach(function(){});}
  c.textContent=v?('Mostrando '+shown+' de '+total+' secciones'):'';
  nores.classList.toggle('hidden',!(v&&shown===0));
+ applyView();
 });
+applyView();
 
 document.querySelectorAll('figure img').forEach(function(im){im.addEventListener('click',function(){document.getElementById('zoomimg').src=im.src;document.getElementById('zoom').classList.add('open');});});
 document.getElementById('zoom').addEventListener('click',function(){this.classList.remove('open');});

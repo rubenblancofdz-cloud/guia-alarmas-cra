@@ -4,10 +4,12 @@ Guía de trabajo para una Central Receptora de Alarmas (CRA): centrales de intru
 
 ## Contenido
 
-- `centrales-alarmas-grabadores-guia.pdf` — Guía completa en PDF (37 páginas, v1.3).
-- `centrales-alarmas-1.3.apk` — App Android offline con la misma guía y buscador (paquete `es.guiacra.app`, v1.3, versionCode 4). Se instala encima de las versiones anteriores.
+- `centrales-alarmas-grabadores-guia.pdf` — Guía completa en PDF (44 páginas, v1.4), organizada por pestañas de colores.
+- `centrales-alarmas-1.4.apk` — App Android offline con la misma guía y buscador (paquete `es.guiacra.app`, v1.4, versionCode 5). Se instala encima de las versiones anteriores.
 - `centrales-alarmas.html` — La guía en HTML (misma versión que la APK). Las fotos están en `img/`.
 - `img/` — 48 fotos de ejemplo (centrales, teclados, grabadores, PCI y pantallas de programación).
+
+La guía está organizada en 7 pestañas diferenciadas por color: Centrales, Grabadores, Puertos, Manuales, Apps, PCI y Programación. En la app, el buscador busca en todas las pestañas a la vez.
 
 ## Qué cubre
 

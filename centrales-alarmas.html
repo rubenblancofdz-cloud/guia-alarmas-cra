@@ -344,6 +344,223 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 <p><b>Dónde buscar el manual oficial:</b> web del fabricante (sección de soporte o descargas, buscando el modelo exacto) o ManualsLib (manualslib.es — buscar «marca modelo manual de usuario»). Enlaces verificados en esta guía: Guía de usuario DSC PowerSeries Neo V1.1 en docs.johnsoncontrols.com y Manual del usuario Paradox MG5000/MG5050/SP en manualslib.es. El resto de manuales se localizan por modelo en esas dos fuentes; no se enlazan URL concretas no verificadas.</p>
 </section>
 
+<section class="card" id="p32" data-tab="manuales" data-search="comandos básicos usuario armar desarmar anular zona bypass silenciar sirena resetear memoria alarma pánico coacción prueba sirena cambiar código chime timbre teclado app DSC Paradox Vista Galaxy RISCO Texecom Visonic Satel Pyronix Ajax Hikvision Dahua Bosch">
+<h2>32 · Comandos básicos de usuario (teclado y app)</h2>
+<p>Los comandos que de verdad se usan cada día: armar, desarmar, anular, silenciar y resetear. Solo nivel de <b>usuario</b>: no hay códigos de instalador ni de nivel 3 en esta guía.</p>
+<div class="warn"><strong>Cómo leer las secuencias.</strong> <span class="tag">✓ Verificado</span> = secuencia comprobada en el manual de usuario de esa familia. <span class="tag">⚠ Verificar en el manual</span> = no se pudo comprobar la tecla exacta: describe qué hace y desde dónde, pero confirma la secuencia en el manual oficial del modelo antes de explicarla al cliente. Si el instalador cambió las teclas o los modos, manda siempre la programación real del equipo. Los códigos que se teclean son los del usuario, nunca los de fábrica: si aún están los de fábrica, hay que cambiarlos.</div>
+<h3>Resumen: los 16 comandos básicos</h3>
+<table><tr><th>Comando</th><th>Qué hace</th><th>Desde dónde</th></tr>
+<tr><td><b>Armar total</b></td><td>Arma todas las zonas (perímetro e interiores). Se usa al salir de casa o del local.</td><td>Teclado, mando, tag o app</td></tr>
+<tr><td><b>Armar parcial / En casa</b></td><td>Arma solo el perímetro (puertas y ventanas) y deja apagados los interiores, para moverse por dentro.</td><td>Teclado, mando o app</td></tr>
+<tr><td><b>Armar noche</b></td><td>Como el parcial, pero con las zonas marcadas como «noche» activas (pasillo, planta baja).</td><td>Teclado o app</td></tr>
+<tr><td><b>Desarmar</b></td><td>Apaga la alarma y quita el armado. Se hace al entrar, dentro del tiempo de entrada.</td><td>Teclado, mando, tag o app</td></tr>
+<tr><td><b>Anular zona (bypass / omitir)</b></td><td>Deja una zona sin vigilar solo para ese armado. Nunca se anula una zona de fuego, pánico o 24 h salvo indicación del instalador.</td><td>Teclado o app</td></tr>
+<tr><td><b>Quitar anulación</b></td><td>Vuelve a vigilar una zona anulada. Al desarmar, las anulaciones normales se borran solas; las de 24 h hay que quitarlas a mano.</td><td>Teclado o app</td></tr>
+<tr><td><b>Silenciar alarma / sirena</b></td><td>Para la sirena (y el zumbador) cuando ha sonado. Desarmar con el código también la silencia.</td><td>Teclado o app</td></tr>
+<tr><td><b>Silenciar zumbador del teclado</b></td><td>Para los pitidos de avería o de aviso sin desarmar el sistema.</td><td>Teclado</td></tr>
+<tr><td><b>Resetear / borrar memoria de alarma</b></td><td>Tras una alarma, borra la memoria que muestra qué zona saltó y deja el teclado en reposo. Si el sistema pide reset de ingeniero, avisa al instalador.</td><td>Teclado</td></tr>
+<tr><td><b>Ver estado y memoria de alarma</b></td><td>Muestra qué zonas están abiertas, qué zona saltó en la última alarma y qué averías hay.</td><td>Teclado o app</td></tr>
+<tr><td><b>Armar con zona abierta</b></td><td>Arma anulando solo las zonas abiertas (forzado). Solo si el instalador lo permite.</td><td>Teclado o app</td></tr>
+<tr><td><b>Pánico</b></td><td>Dispara una alarma de pánico inmediata (con o sin sirena, según la programación). Avisar a la CRA de que es una prueba si se pulsa sin querer.</td><td>Teclado, mando o app</td></tr>
+<tr><td><b>Coacción</b></td><td>Desarma (o arma) de forma normal pero envía un aviso silencioso a la CRA. Solo si el instalador lo configuró.</td><td>Teclado</td></tr>
+<tr><td><b>Prueba de sirena / sistema</b></td><td>Comprueba sirena, zumbador y sensores sin avisar a la CRA. Avisar antes a la CRA para que no lo trate como alarma real.</td><td>Teclado</td></tr>
+<tr><td><b>Cambiar código de usuario</b></td><td>Cambia el código propio o, con el código maestro, el de otros usuarios. Nunca dejar 1234 / 0000.</td><td>Teclado</td></tr>
+<tr><td><b>Timbre (chime)</b></td><td>El teclado pita cuando se abre una puerta o ventana estando desarmado.</td><td>Teclado</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-dsc.png" alt="Logo de DSC" title="Logo de DSC"><span>DSC PowerSeries Neo y PowerSeries (PC1616 / PC1832 / PC1864)</span></div>
+<p><span class="tag">✓ Verificado</span> Manual de usuario PowerSeries Neo (Johnson Controls / DSC).</p>
+<table><tr><th>Comando</th><th>Secuencia</th></tr>
+<tr><td>Armar total</td><td><code>[código]</code> y tecla <b>[Away]</b>, o mantener <b>[Away]</b> 2 s (si está habilitado el armado rápido). Salir dentro del tiempo de salida.</td></tr>
+<tr><td>Armar parcial (Stay)</td><td>Mantener la tecla <b>[Stay]</b> 2 s (o teclear el código y no salir: el sistema pasa a Stay solo).</td></tr>
+<tr><td>Armar noche</td><td>Con el sistema armado, <code>[*][1]</code> cambia entre total, parcial y noche (si hay zonas de noche).</td></tr>
+<tr><td>Desarmar</td><td><code>[código]</code></td></tr>
+<tr><td>Anular zona</td><td><code>[*][1]</code> + código si lo pide + nº de zona de 3 dígitos (p. ej. 005) + <code>[#]</code>. <code>[9][9][8]</code> anula todas las abiertas.</td></tr>
+<tr><td>Quitar anulación</td><td>Repetir la zona en <code>[*][1]</code>; <code>[0][0][0]</code> quita todas. Al desarmar se borran las anulaciones normales; las de 24 h, a mano.</td></tr>
+<tr><td>Silenciar alarma / sirena</td><td><code>[código]</code> (desarma y silencia la sirena).</td></tr>
+<tr><td>Silenciar zumbador</td><td><code>[#]</code> para callar los pitidos de avería.</td></tr>
+<tr><td>Ver memoria de alarma</td><td><code>[*][3]</code> muestra la zona que saltó.</td></tr>
+<tr><td>Ver averías</td><td><code>[*][2]</code> muestra la avería (batería, red, tamper, radio, comunicación).</td></tr>
+<tr><td>Cambiar código</td><td><code>[*][5]</code> + código maestro + nº de usuario + <code>[1]</code> + nuevo código + <code>[#]</code>. Para borrar un usuario, pulsar <code>[*]</code> en vez del código nuevo.</td></tr>
+<tr><td>Prueba de sirena / sistema</td><td><code>[*][6]</code> + código maestro → menú de funciones de usuario → prueba del sistema. Avisar antes a la CRA.</td></tr>
+<tr><td>Pánico</td><td>Teclas de emergencia del teclado (fuego, auxilio y pánico), según el modelo. <span class="tag">⚠ Verificar en el manual</span> qué teclas lleva ese teclado.</td></tr>
+<tr><td>Coacción</td><td>Código de coacción configurado por el instalador: se teclea como un código normal y avisa en silencio a la CRA.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-paradox.png" alt="Logo de Paradox" title="Logo de Paradox"><span>Paradox Spectra SP y Magellan MG5000 / MG5050 (y EVO)</span></div>
+<p><span class="tag">✓ Verificado</span> Manual del usuario Magellan MG5000 / MG5050 / Spectra SP (Paradox / ManualsLib).</p>
+<table><tr><th>Comando</th><th>Secuencia</th></tr>
+<tr><td>Armar total</td><td><code>[ARM]</code> + <code>[código]</code> (y <code>[1]</code> o <code>[2]</code> si hay dos particiones).</td></tr>
+<tr><td>Armar parcial (Stay)</td><td><code>[STAY]</code> + <code>[código]</code></td></tr>
+<tr><td>Armar noche (Sleep)</td><td><code>[SLEEP]</code> + <code>[código]</code></td></tr>
+<tr><td>Desarmar</td><td><code>[OFF]</code> + <code>[código]</code></td></tr>
+<tr><td>Anular zona</td><td><code>[BYP]</code> + <code>[código]</code> + nº de zona de 2 dígitos (p. ej. 03) + <code>[ENTER]</code>. Pulsar <code>[ENTER]</code> sin zona anula todas las abiertas.</td></tr>
+<tr><td>Quitar anulación / recuperar</td><td>Repetir el nº de zona en <code>[BYP]</code>; para recuperar las anulaciones anteriores: <code>[BYP]</code> + código + <code>[BYP]</code> + <code>[ENTER]</code>. Al desarmar se borran.</td></tr>
+<tr><td>Silenciar alarma / sirena</td><td><code>[OFF]</code> + <code>[código]</code></td></tr>
+<tr><td>Ver memoria de alarma</td><td>Tecla <code>[MEM]</code></td></tr>
+<tr><td>Ver averías</td><td>Tecla <code>[TBL]</code></td></tr>
+<tr><td>Armar sin código (un toque)</td><td>Mantener <code>[ARM]</code>, <code>[STAY]</code> o <code>[SLEEP]</code> (solo si el instalador lo habilitó).</td></tr>
+<tr><td>Salida rápida (Fast Exit)</td><td>Con el sistema en Stay o Sleep, mantener <code>[OFF]</code>: abre el tiempo de salida sin desarmar.</td></tr>
+<tr><td>Coacción</td><td>Código de coacción: desarma y avisa en silencio a la CRA (lo configura el instalador).</td></tr>
+<tr><td>Cambiar código / pánico</td><td><span class="tag">⚠ Verificar en el manual</span> — las teclas de pánico y el cambio de código varían según el teclado (K636, K32, K37…); no se pudo comprobar la secuencia exacta para todos los modelos.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-honeywell.png" alt="Logo de Honeywell" title="Logo de Honeywell"><span>Honeywell / Resideo Vista (Vista-12 / 15P / 20P / 48)</span></div>
+<p><span class="tag">✓ Verificado</span> Guía de usuario Vista-15P / Vista-20P (Resideo, K5309).</p>
+<table><tr><th>Comando</th><th>Secuencia</th></tr>
+<tr><td>Armar total (Away)</td><td><code>[código] + [2]</code></td></tr>
+<tr><td>Armar parcial (Stay)</td><td><code>[código] + [3]</code></td></tr>
+<tr><td>Armar noche (Night-Stay)</td><td><code>[código] + [3] + [3]</code></td></tr>
+<tr><td>Armar máximo (sin retardo)</td><td><code>[código] + [4]</code></td></tr>
+<tr><td>Armar instantáneo</td><td><code>[código] + [7]</code> (sin retardo de entrada).</td></tr>
+<tr><td>Desarmar</td><td><code>[código] + [1]</code> (tecla OFF).</td></tr>
+<tr><td>Anular zona</td><td><code>[código] + [6] + nº de zona</code> de 2 dígitos (p. ej. 07). <code>[código] + [6] + [#]</code> anula todas las abiertas (si está habilitado).</td></tr>
+<tr><td>Quitar anulación</td><td>Se borra al desarmar. Para quitar una zona concreta, repetir la secuencia de anulación.</td></tr>
+<tr><td>Silenciar alarma / sirena</td><td><code>[código] + [1]</code>. Repetir <code>[código] + [1]</code> para borrar la memoria de alarma de la pantalla.</td></tr>
+<tr><td>Ver estado y zonas abiertas</td><td>Tecla <code>[*]</code> (READY): lista las zonas abiertas.</td></tr>
+<tr><td>Prueba de sirena / sensores</td><td><code>[código] + [5]</code> (TEST). Avisar antes a la CRA.</td></tr>
+<tr><td>Timbre (chime)</td><td><code>[código] + [9]</code> para activar o quitar el timbre.</td></tr>
+<tr><td>Pánico</td><td><code>[1] + [*]</code> o <code>[*] + [#]</code> o <code>[3] + [#]</code>, según el teclado (A/B/C).</td></tr>
+<tr><td>Cambiar código de usuario</td><td><code>[código maestro] + [8] + nº de usuario (2 dígitos) + nuevo código</code>. Para borrarlo: <code>[código maestro] + [8] + nº de usuario + [#] + [0]</code>.</td></tr>
+<tr><td>Coacción</td><td>Código de coacción (nivel 3): se teclea como un código normal y avisa en silencio a la CRA. Lo asigna el instalador o el maestro.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-honeywell.png" alt="Logo de Honeywell" title="Logo de Honeywell"><span>Honeywell Galaxy Flex y Dimension</span></div>
+<p><span class="tag">✓ Verificado</span> Resumen de la sección 13 de esta guía (manuales Galaxy Flex / Dimension).</p>
+<table><tr><th>Comando</th><th>Secuencia</th></tr>
+<tr><td>Armar total</td><td>Tecla <b>[A]</b> + <code>[código]</code> o tag.</td></tr>
+<tr><td>Armar parcial</td><td>Tecla <b>[B]</b> + <code>[código]</code> o tag.</td></tr>
+<tr><td>Desarmar / silenciar</td><td><code>[código]</code> o tag.</td></tr>
+<tr><td>Anular zona</td><td>Desde el menú de usuario del teclado (anulación de zona).</td></tr>
+<tr><td>Ver estado y registro</td><td>Registro de eventos consultable en el teclado.</td></tr>
+<tr><td>Cambiar código / resto de comandos</td><td><span class="tag">⚠ Verificar en el manual</span> — las rutas de menú varían entre Flex y Dimension.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-risco.png" alt="Logo de RISCO" title="Logo de RISCO"><span>RISCO LightSYS+ / ProSYS Plus / Agility 4</span></div>
+<p><span class="tag">✓ Verificado</span> Manual de usuario LightSYS / LightSYS Plus (RISCO / ManualsLib).</p>
+<table><tr><th>Comando</th><th>Secuencia</th></tr>
+<tr><td>Armar total</td><td><code>[código]</code> + tecla del candado cerrado (Away). Con armado rápido, solo la tecla Away.</td></tr>
+<tr><td>Armar parcial (Stay)</td><td><code>[código]</code> + tecla de la casa (Stay).</td></tr>
+<tr><td>Desarmar</td><td><code>[código]</code> + <code>[OK]</code> (en Elegant, tecla del candado abierto; en Slim, candado abierto y luego el código).</td></tr>
+<tr><td>Anular zona (una vez)</td><td><code>[código]</code> (sin OK) + tecla de anulación (flecha) → buscar la zona → tecla de la casa para marcarla <b>Y</b> → <code>[OK]</code>. Dura solo el siguiente armado.</td></tr>
+<tr><td>Anular zona (permanente)</td><td><code>[OK]</code> + código + <code>[OK]</code> → Actividades → Omitir → Zonas → Omisión permanente.</td></tr>
+<tr><td>Quitar anulación</td><td>Repetir el procedimiento de anulación sobre esa zona, o desde Actividades → Omitir.</td></tr>
+<tr><td>Silenciar alarma / sirena</td><td><code>[código]</code> + <code>[OK]</code> (desarmar silencia la alarma).</td></tr>
+<tr><td>Ver memoria de alarma</td><td><code>[código]</code> + <code>[OK]</code> muestra la memoria tras desarmar.</td></tr>
+<tr><td>Cambiar código</td><td>Desarmado: <code>[OK]</code> + código → Códigos/Tags → Definir → nº de usuario → <code>[OK]</code> → nuevo código.</td></tr>
+<tr><td>Coacción</td><td>Código de coacción + tecla de desarmar: desarma en silencio y avisa a la CRA.</td></tr>
+<tr><td>Pánico / fuego / médico</td><td>Mantener pulsadas a la vez las dos teclas de emergencia del teclado 2 s. <span class="tag">⚠ Verificar en el manual</span> qué pareja de teclas lleva ese teclado.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-texecom.png" alt="Logo de Texecom" title="Logo de Texecom"><span>Texecom Premier Elite</span></div>
+<p><span class="tag">✓ Verificado</span> Guía de usuario Premier Elite (Texecom, INS555).</p>
+<table><tr><th>Comando</th><th>Secuencia</th></tr>
+<tr><td>Armar total</td><td><code>[código]</code> y pulsar <code>[YES]</code> cuando pregunte «¿Armar el sistema?».</td></tr>
+<tr><td>Armar parcial (Part)</td><td><code>[código]</code> + <code>[PART]</code> + <code>[1]/[2]/[3]</code> para elegir el parcial + <code>[YES]</code> (o <code>[CHIME]</code> para armar en silencio).</td></tr>
+<tr><td>Armar un área</td><td><code>[código]</code> + <code>[AREA]</code> + nº de área <code>[1]–[8]</code> + <code>[YES]</code>.</td></tr>
+<tr><td>Desarmar</td><td><code>[código]</code> (+ <code>[YES]</code> si pregunta fuera del tiempo de entrada).</td></tr>
+<tr><td>Anular zona (omitir)</td><td><code>[código]</code> + <code>[OMIT]</code> + nº de zona + <code>[OMIT]</code> por cada zona + <code>[MENU]</code> y armar normal. Solo zonas marcadas como omitibles.</td></tr>
+<tr><td>Quitar anulación</td><td>Repetir el procedimiento de omisión sobre esa zona. Las zonas omitidas vuelven solas al desarmar.</td></tr>
+<tr><td>Silenciar alarma</td><td><code>[código]</code>: para las sirenas y muestra la zona que saltó.</td></tr>
+<tr><td>Resetear tras una alarma</td><td><code>[código]</code> para silenciar y ver la zona, y <code>[código]</code> + <code>[RESET]</code> para resetear. Si pide reset de ingeniero o anti-código, avisar al instalador o a la CRA.</td></tr>
+<tr><td>Timbre (chime)</td><td><code>[código]</code> + <code>[MENU]</code> + <code>[YES]</code> → «Editar zonas de timbre» → <code>[YES]</code> → nº de zonas → <code>[NO]</code> para cambiar la opción.</td></tr>
+<tr><td>Pánico</td><td>Mantener <code>[1]+[3]</code>, <code>[4]+[6]</code> o <code>[7]+[9]</code>.</td></tr>
+<tr><td>Cambiar código</td><td><code>[código]</code> + <code>[MENU]</code> + <code>[YES]</code> → «Cambiar código de usuario» → <code>[YES]</code> → nuevo código + <code>[YES]</code>.</td></tr>
+<tr><td>Ver registro de eventos</td><td><code>[código]</code> + <code>[MENU]</code> + <code>[YES]</code> + <code>[YES]</code>; desplazarse con las flechas y salir con <code>[RESET]</code> dos veces.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-visonic.png" alt="Logo de Visonic" title="Logo de Visonic"><span>Visonic PowerMaster 10 / 30 / 33 (y PowerMax)</span></div>
+<p><span class="tag">✓ Verificado</span> Guía de usuario PowerMaster-10/30 G2 (Visonic / JCI).</p>
+<table><tr><th>Comando</th><th>Secuencia</th></tr>
+<tr><td>Armar total (Away)</td><td>Tecla del candado cerrado + <code>[código]</code> o tag (si lo pide). Salir antes de que acabe el tiempo de salida.</td></tr>
+<tr><td>Armar en casa (Home)</td><td>Tecla de la casa con persona + <code>[código]</code> o tag (si lo pide).</td></tr>
+<tr><td>Desarmar</td><td>Tecla del candado abierto + <code>[código]</code> o tag, antes de que acabe el tiempo de entrada.</td></tr>
+<tr><td>Armar con zona abierta (forzado)</td><td>Tecla de armado + <code>[código]</code> para callar el zumbador de protesta y armar con esa zona abierta.</td></tr>
+<tr><td>Anular zona</td><td>Desarmado: tecla Siguiente hasta «AJUSTES DE USUARIO» → <code>[OK]</code> → código maestro → «ANULAR ZONA» → <code>[OK]</code> → buscar la zona y pulsar <code>[OK]</code> para anularla → tecla de armado y <code>[OK]</code> para salir. Se borra al desarmar.</td></tr>
+<tr><td>Silenciar alarma / sirena</td><td>Desarmar (candado abierto + código) para la sirena.</td></tr>
+<tr><td>Ver memoria de alarma</td><td>Tras desarmar, la pantalla muestra MEMORY: la memoria se borra al volver a armar.</td></tr>
+<tr><td>Cambiar código</td><td>Menú «AJUSTES DE USUARIO» (código maestro) → «CÓDIGOS DE USUARIO» → elegir usuario → nuevo código.</td></tr>
+<tr><td>Coacción</td><td>Código de coacción en vez del código normal: desarma y avisa en silencio a la CRA.</td></tr>
+<tr><td>Pánico / fuego</td><td>Mantener la tecla de emergencia ≈2 s. <span class="tag">⚠ Verificar en el manual</span> qué tecla lleva ese teclado (panel, KP-160 o KP-140/141).</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-satel.png" alt="Logo de Satel" title="Logo de Satel"><span>Satel Versa e Integra</span></div>
+<p><span class="tag">✓ Verificado</span> Manual de usuario Versa / Integra (Satel). Las teclas de modo de armado son teclas con símbolo según el teclado (LCD, LED o táctil): la estructura de la secuencia está verificada, la tecla exacta de cada modelo hay que confirmarla en su manual.</p>
+<table><tr><th>Comando</th><th>Secuencia</th></tr>
+<tr><td>Armar total</td><td><code>[código]</code> + tecla de armado total.</td></tr>
+<tr><td>Armar de día</td><td><code>[código]</code> + tecla de armado de día.</td></tr>
+<tr><td>Armar de noche</td><td><code>[código]</code> + tecla de armado de noche.</td></tr>
+<tr><td>Armar sin retardo</td><td>Mantener la tecla de modo de armado unos 3 s al armar.</td></tr>
+<tr><td>Desarmar / borrar alarma</td><td><code>[código]</code> + tecla de desarmar.</td></tr>
+<tr><td>Anular zona (inhibir)</td><td>Menú de usuario: <code>[código]</code> → <code>[4]</code> Anulaciones → <code>[41#]</code> Inhibir. En Integra, al armar con zonas violadas se pueden anular con la tecla <code>[4]</code> y confirmar con <code>[1]</code>.</td></tr>
+<tr><td>Quitar anulación</td><td>Menú de usuario → <code>[4]</code> Anulaciones (inhibir / aislar) y quitar la zona.</td></tr>
+<tr><td>Silenciar alarma / sirena</td><td><code>[código]</code> + tecla de desarmar.</td></tr>
+<tr><td>Ver estado del sistema</td><td>Menú de usuario → <code>[7#]</code> Estado del sistema.</td></tr>
+<tr><td>Ver registro de eventos</td><td>Menú de usuario → <code>[5#]</code> Registro de eventos (solo teclado LCD).</td></tr>
+<tr><td>Prueba de zona / sirena</td><td>Menú de usuario → <code>[9]</code> Pruebas → <code>[91#]</code> Prueba de zona, <code>[92#]</code> Prueba de salida. Avisar antes a la CRA.</td></tr>
+<tr><td>Cambiar código</td><td>Menú de usuario: <code>[código]</code> → <code>[1#]</code> Cambiar código.</td></tr>
+<tr><td>Reset del sistema (tras alarma verificada)</td><td>Solo el instalador (función SYSTEM RESET): si tras una alarma verificada no se puede armar, avisar al instalador.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-pyronix.png" alt="Logo de Pyronix" title="Logo de Pyronix"><span>Pyronix Enforcer (V11 / Enforcer X)</span></div>
+<p><span class="tag">✓ Verificado</span> Guía de usuario Enforcer V11 / Enforcer X (Pyronix / ManualsLib).</p>
+<table><tr><th>Comando</th><th>Secuencia</th></tr>
+<tr><td>Armar total (nivel A)</td><td><code>[código]</code> → elegir el área en pantalla → tecla <b>[a]</b> (nivel A) → tecla de confirmación. Con mando: botón de armado.</td></tr>
+<tr><td>Armar parcial (niveles B / C)</td><td><code>[código]</code> → área → tecla <b>[b]</b> (nivel B) o <b>[c]</b> (nivel C) → tecla de confirmación.</td></tr>
+<tr><td>Desarmar</td><td>Entrar (empieza el tiempo de entrada) → <code>[código]</code> o tag → tecla de confirmación.</td></tr>
+<tr><td>Anular zona (omitir entradas)</td><td>Menú Master Manager → «Omitir entradas» (opción 1). Solo entradas marcadas como omitibles.</td></tr>
+<tr><td>Silenciar alarma / sirena</td><td>Desarmar con el código. Tras una alarma, el rearme solo se hace en el teclado.</td></tr>
+<tr><td>Timbre (chime)</td><td>Tecla <b>[c]</b> en el teclado (también selecciona el nivel C al armar).</td></tr>
+<tr><td>Cambiar código</td><td>Menú Master Manager → «Cambiar códigos» (opción 4): usuarios, tags y mandos.</td></tr>
+<tr><td>Pánico / fuego desde teclado</td><td>Botones de ataque personal y de fuego del teclado. <span class="tag">⚠ Verificar en el manual</span> la duración de la pulsación en ese modelo.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-ajax.png" alt="Logo de Ajax" title="Logo de Ajax"><span>Ajax Hub / Hub 2 / Hub 2 Plus / Hub Hybrid</span></div>
+<p><span class="tag">App — sin secuencia de teclas</span> Todo se hace desde la app Ajax Security System, el teclado KeyPad, el mando SpaceControl o el botón Button.</p>
+<table><tr><th>Comando</th><th>Cómo se hace</th></tr>
+<tr><td>Armar total / parcial / nocturno</td><td>En la app, botón de armado y elegir el modo (por grupos). En el KeyPad, código + botón de armado; en el mando, botón de armado.</td></tr>
+<tr><td>Desarmar</td><td>En la app, botón de desarmado; en el KeyPad, código + botón de desarmado; en el mando, botón de desarmado.</td></tr>
+<tr><td>Anular un detector</td><td>En la app, abrir la ficha del detector y anularlo (queda anulado hasta que se quite o se rearme, según la configuración).</td></tr>
+<tr><td>Silenciar alarma</td><td>Desarmar desde la app o el KeyPad.</td></tr>
+<tr><td>Ver estado y memoria</td><td>En la app: estado del hub, zonas abiertas y registro de eventos.</td></tr>
+<tr><td>Pánico</td><td>Botón Button (pulsación configurada) o botón de pánico en la app.</td></tr>
+<tr><td>Coacción</td><td>Código de coacción configurable en la app: desarma y avisa en silencio a la CRA.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-hikvision.png" alt="Logo de Hikvision" title="Logo de Hikvision"><span>Hikvision AX PRO / AX Hybrid PRO</span></div>
+<p><span class="tag">App — sin secuencia de teclas</span> Todo se hace desde la app Hik-Connect o desde el teclado de la central.</p>
+<table><tr><th>Comando</th><th>Cómo se hace</th></tr>
+<tr><td>Armar total / parcial / por áreas</td><td>En la app Hik-Connect (armado total, parcial o por áreas) o desde el teclado de la central.</td></tr>
+<tr><td>Desarmar</td><td>En la app o desde el teclado con el código de usuario.</td></tr>
+<tr><td>Anular zona</td><td>Desde la app: abrir la zona y anularla para ese armado.</td></tr>
+<tr><td>Silenciar alarma</td><td>Desarmar desde la app o el teclado.</td></tr>
+<tr><td>Ver estado y memoria</td><td>En la app: estado de zonas, alarmas y registro de eventos, con foto de la PIRCAM si saltó.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-dahua.png" alt="Logo de Dahua" title="Logo de Dahua"><span>Dahua AirShield (ARC3800H / ARC)</span></div>
+<p><span class="tag">App — sin secuencia de teclas</span> Todo se hace desde la app DMSS.</p>
+<table><tr><th>Comando</th><th>Cómo se hace</th></tr>
+<tr><td>Armar total / parcial</td><td>En la app DMSS: armar total o parcial (por áreas, según la configuración).</td></tr>
+<tr><td>Desarmar</td><td>En la app DMSS con el usuario y la clave de la cuenta.</td></tr>
+<tr><td>Anular zona</td><td>Desde la app: abrir la zona y anularla para ese armado.</td></tr>
+<tr><td>Silenciar alarma / ver estado</td><td>Desarmar desde la app; el estado y el registro se ven en la app.</td></tr>
+</table>
+
+<div class="brandhead"><img class="brandlogo" src="img/logo-bosch.png" alt="Logo de Bosch" title="Logo de Bosch"><span>Bosch AMAX y serie B/G</span></div>
+<p><span class="tag">⚠ Verificar en el manual</span> No se pudo comprobar la tecla exacta de cada modelo (AMAX 2100/3000/4000 y serie B/G): los comandos son los habituales de la familia, pero hay que confirmar la secuencia en el manual oficial del modelo.</p>
+<table><tr><th>Comando</th><th>Cómo se hace (genérico)</th></tr>
+<tr><td>Armar total / parcial</td><td>Desde el teclado con el código de usuario, eligiendo armado total o parcial.</td></tr>
+<tr><td>Desarmar</td><td>Desde el teclado con el código de usuario, dentro del tiempo de entrada.</td></tr>
+<tr><td>Anular zona</td><td>Desde el menú del teclado (anulación de zona), solo para ese armado.</td></tr>
+<tr><td>Silenciar alarma / sirena</td><td>Desarmar con el código de usuario.</td></tr>
+<tr><td>Ver estado y memoria</td><td>En el teclado, menú de estado / registro de eventos.</td></tr>
+<tr><td>Cambiar código</td><td>Desde el menú de usuario del teclado (código maestro).</td></tr>
+</table>
+
+<p><b>Reglas de oro al explicar un comando por teléfono:</b> 1) que el cliente teclee el código despacio y espere el tono de confirmación; 2) si suena un tono de rechazo, pulsar [#] (o la tecla de cancelar de ese teclado) y volver a empezar; 3) nunca anular una zona de fuego, pánico o 24 h; 4) tras una alarma real o una falsa alarma, anotar la zona y la hora antes de resetear; 5) si el sistema pide reset de ingeniero o anti-código, no insistir: avisar al instalador o a la CRA.</p>
+</section>
+
+
 <section class="card" id="p14" data-tab="apps" data-search="apps uso remoto Ajax Security System Hik-Connect Hik-ProConnect DMSS Dahua ConnectAlarm DSC Paradox Insite Gold BlueEye RISCO iRISCO RisControl Total Connect Resideo Bosch RSC Satel Integra Control Perfecta Control PowerManage Visonic HomeControl Pyronix Texecom Connect">
 <h2>14 · Apps de uso remoto (usuario e instalador)</h2>
 <div class="warn"><strong>El acceso remoto no sustituye a la CRA.</strong> La app sirve para que el cliente arme, desarme y vea el estado. La CRA sigue recibiendo por su vía propia (Contact ID / SIA DC-09) y es la única que verifica y avisa a Policía. Si la app no conecta, la alarma a CRA puede seguir funcionando: son dos canales distintos.</div>
@@ -1102,7 +1319,7 @@ footer{color:var(--mut);font-size:12px;padding:0 14px 30px}
 </section>
 <div id="nores" class="hidden">Sin resultados para esa búsqueda. Prueba con otra marca, modelo o puerto.</div>
 </main>
-<footer>Guía Alarmas CRA v1.6 — uso offline, por pestañas, con fotos. Los puertos son valores por defecto de fábrica; en centrales, la IP y el puerto del receptor los facilita siempre la CRA.</footer>
+<footer>Guía Alarmas CRA v1.7 — uso offline, por pestañas, con fotos. Los puertos son valores por defecto de fábrica; en centrales, la IP y el puerto del receptor los facilita siempre la CRA.</footer>
 <div id="zoom"><img id="zoomimg" alt="Imagen ampliada"></div>
 <script>
 var q=document.getElementById('q'),c=document.getElementById('count'),nores=document.getElementById('nores');
